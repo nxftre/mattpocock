@@ -1,1 +1,170 @@
-LS0tDQpuYW1lOiBwcg0KZGVzY3JpcHRpb246ICLnlKjkuo7mkrDlhpkgUFIg5q2j5paH44CC6YCC55So5LqO55So5oi36KaB5rGC6LW36I2J44CB5pS55YaZ5oiW5pS56L+bIFBSIOato+aWh++8jOaIluW4jOacmyBQUiDmm7Tkvr/kuo7lrqHpmIXml7bjgIIiDQptZXRhZGF0YToNCiAgY3JlZGl0czoNCiAgICBza2lsbDogc2hvdy1tZQ0KICAgIGF1dGhvcjogRGV4IEhvcnRoeQ0KICAgIG9yZ2FuaXNhdGlvbjogSHVtYW5sYXllcg0KICAgIHVybDogImh0dHBzOi8vZ2l0aHViLmNvbS9odW1hbmxheWVyL3NraWxscy9ibG9iL21haW4vcGx1Z2lucy9zaG93LW1lL3NraWxscy9zaG93LW1lL1NLSUxMLm1kIg0KLS0tDQoNCuS9v+eUqOS7peS4i+aooeadv+aSsOWGmSBQUiDmraPmlofvvJoNCg0KYGBgbWFya2Rvd24NCiMjIFN1bW1hcnkNCg0KPGRpYWdyYW0sIGRpZmYtc2tldGNoLCBvciB0cmVlPg0KDQojIyBFdmlkZW5jZQ0KDQotICoqQmVmb3JlOioqIDxzY3JlZW5zaG90L291dHB1dC9mYWlsaW5nIHRlc3QgcnVuPg0KICAqKkFmdGVyOioqIDxzY3JlZW5zaG90L291dHB1dC9wYXNzaW5nIHRlc3QgcnVuPg0KDQojIyBNZXJnZSBEYW5nZXINCg0KKipEb29yOioqIDxvbmUtd2F5IG9yIHR3by13YXk+DQoNCjxvcHRpb25hbDogZGVzY3JpcHRpb24+DQoNCioqQmxhc3QgUmFkaXVzOioqIDxvbmUtd29yZCBkZXNjcmlwdGlvbj4NCg0KPG9wdGlvbmFsOiBwb3RlbnRpYWwgcmFtaWZpY2F0aW9ucyBvZiBtZXJnZT4NCmBgYA0KDQojIyDlkITpg6jliIYNCg0K6Lez6L+H5omA5pyJ5byA5Zy655m977yM5L+d5oyB5paH5a2X566A55+t44CC5L2/55SoIGBHTE9TU0FSWS5tZGAg5Lit55So5oi35omA5Zyo6aKG5Z+f55qE6K+t6KiA44CCDQoNCiMjIyDmkZjopoENCg0K6YCJ5oup6IO95riF5qWa6KGo6L6+6KaB54K555qE5pyA5bCP6KeG5Zu+44CCDQoNCi0g5L2/55So5Lyq5Luj56CB5bGV56S66YC76L6R5oiW566X5rOV77yaDQoNCmBgYHRleHQNCm9uKHNhdmUpDQogIGlmIGNvbnRlbnQgaXMgdW5jaGFuZ2VkDQogICAgcmV0dXJuIGNhY2hlZCByZXN1bHQNCiAgd3JpdGUgbmV3IGNvbnRlbnQNCiAgcmV0dXJuIGZyZXNoIHJlc3VsdA0KYGBgDQoNCi0g5L2/55So6LCD55So5qCR5bGV56S66L+Q6KGM5pe25o6n5Yi25rWB77yaDQoNCmBgYHRleHQNCnN1Ym1pdEZvcm0NCiAgY3JlYXRlU2Vzc2lvbg0KICAgIHBlcnNpc3RQcm9tcHQNCiAgICBsYXVuY2hBZ2VudA0KICBuYXZpZ2F0ZVRvU2Vzc2lvbg0KYGBgDQoNCi0g5L2/55So57uE5Lu25qCR5bGV56S6IFVJIOe7k+aehO+8jOW5tuWMheWQq+mHjeimgeeahOeKtuaAgeS4juaooeWdl+i+ueeVjO+8mg0KDQpgYGB0ZXh0DQo8U2Vzc2lvblBhZ2U+IChhcHBzL2V4YW1wbGUvc3JjL3JvdXRlcy9zZXNzaW9uLnRzeCkNCiAgdXNlU2Vzc2lvbkV2ZW50cygpDQogIDxTZXNzaW9uVG9vbGJhcj4NCiAgICA8UnVuU2tpbGxCdXR0b24+IChwYWNrYWdlcy91aSkNCmBgYA0KDQotIOS9v+eUqOa1heWxguaWh+S7tuagkeWxleekuuaWh+S7tuiBjOi0o+aIluWkp+iMg+WbtOmHjeaehO+8mg0KDQpgYGB0ZXh0DQpzcmMvDQrilJzilIDilIAgY29tbWFuZHMvICAgICAgICMgcGFyc2VzIHVzZXIgYWN0aW9ucw0K4pSc4pSA4pSAIHNlc3Npb25zLyAgICAgICAjIG93bnMgc2Vzc2lvbiBzdGF0ZQ0K4pSU4pSA4pSAIHRyYW5zcG9ydC8gICAgICAjIHNlbmRzIEFQSSByZXF1ZXN0cw0KYGBgDQoNCi0g5L2/55SoIE1lcm1haWQg5bGV56S657uE5Lu25Lqk5LqS44CB5o6n5Yi25rWB5oiW5pWw5o2u5rWB77yaDQoNCmBgYG1lcm1haWQNCnNlcXVlbmNlRGlhZ3JhbQ0KICAgIHBhcnRpY2lwYW50IFVzZXINCiAgICBwYXJ0aWNpcGFudCBVSQ0KICAgIHBhcnRpY2lwYW50IERhZW1vbg0KICAgIFVzZXItPj5VSTogY2hvb3NlIGNvbW1hbmQNCiAgICBVSS0+PkRhZW1vbjogc2VuZCBleHBhbmRlZCBwcm9tcHQNCiAgICBEYWVtb24tLT4+VUk6IHN0cmVhbSByZXN1bHQNCmBgYA0KDQotIOW9k+imgeeCueWcqOS6juWFt+S9k+WPmOWMlu+8jOiAjOWRqOi+uee7k+aehOW3sue7j+WtmOWcqOaXtu+8jOS9v+eUqCBgZGlmZmDjgILorqkgZGlmZiDnmoTlvaLnirbljLnphY3kuLvpopjjgIINCg0K5a+55LqO57uE5Lu25Y+Y5pu077yaDQoNCmBgYGRpZmYNCiA8U2Vzc2lvblBhZ2U+DQogICB1c2VTZXNzaW9uRXZlbnRzKCkNCiAgIDxTZXNzaW9uVG9vbGJhcj4NCisgICAgPFJ1blNraWxsQnV0dG9uIC8+DQogICA8U2Vzc2lvblRpbWVsaW5lPg0KKyAgICA8U2tpbGxSZXN1bHRDYXJkIC8+DQpgYGANCg0K5a+55LqO5paH5Lu25biD5bGA5Y+Y5pu077yaDQoNCmBgYGRpZmYNCiBzcmMvDQog4pSc4pSA4pSAIGNvbW1hbmRzLw0KK+KUgiAgIOKUlOKUgOKUgCBzaG93LW1lLnRzICAgICAgICMgZXhwYW5kcyB0aGUgc2xhc2ggY29tbWFuZA0KIOKUnOKUgOKUgCBzZXNzaW9ucy8NCi3ilJTilIDilIAgdHJhbnNwb3J0LnRzDQor4pSU4pSA4pSAIHRyYW5zcG9ydC8NCisgICAg4pSc4pSA4pSAIGNsaWVudC50cw0KKyAgICDilJTilIDilIAgc3RyZWFtLnRzDQpgYGANCg0K5a+55LqO6LCD55So5qCR5oiW6LCD55So5qCI5Y+Y5pu077yaDQoNCmBgYGRpZmYNCiBzdWJtaXRGb3JtDQogICBjcmVhdGVTZXNzaW9uDQogICAgIHBlcnNpc3RQcm9tcHQNCisgICAgZXhwYW5kU2tpbGxNZW50aW9uDQogICAgIGxhdW5jaEFnZW50DQotICBuYXZpZ2F0ZVRvU2Vzc2lvbg0KKyAgbmF2aWdhdGVUb1Nlc3Npb24NCisgICAgc3Vic2NyaWJlVG9FdmVudHMNCmBgYA0KDQrlr7nkuo7nirbmgIHmiJbmjqfliLbmtYHlj5jmm7TvvJoNCg0KYGBgZGlmZg0KIG9uKHNhdmUpDQotICB3cml0ZSBjb250ZW50DQorICBpZiBjb250ZW50IGlzIHVuY2hhbmdlZA0KKyAgICByZXR1cm4gY2FjaGVkIHJlc3VsdA0KKyAgd3JpdGUgbmV3IGNvbnRlbnQNCisgIGludmFsaWRhdGUgY2FjaGUNCmBgYA0KDQotIOW9k+Wkp+mDqOWIhuWGheWuuemDveaYr+aWsOeahOOAgeecgeeVpeS4iuS4i+aWh+S8muaOqeebluiBjOi0o+aIlumhuuW6j++8jOaIluiAheeUqOaIt+mcgOimgeS4gOS4quWPr+WkjeWItueahOebruagh+W9oueKtuaXtu+8jOWxleekuuWujOaVtOS7o+eggeWdl++8mg0KDQpgYGB0cw0KZnVuY3Rpb24gZXhwYW5kU2tpbGwoY29tbWFuZDogc3RyaW5nKTogc3RyaW5nIHsNCiAgY29uc3Qgc2tpbGxOYW1lID0gY29tbWFuZC5zbGljZSgxKTsNCiAgcmV0dXJuIGB1c2UgdGhlICR7c2tpbGxOYW1lfSBza2lsbGA7DQp9DQpgYGANCg0KIyMjIyDmjIflvJUNCg0K5oqK5q+P5Liq5Y+v6KeG5YyW5pS+5Zyo5a6D5omA5pSv5oyB55qE566A55+t5paH5a2X5peB6L6544CC5Y+q5L+d55WZ5Zue562U55So5oi35b2T5YmN6Zeu6aKY5oiW6Kej5Yaz5b2T5YmN6K6o6K6654K55omA6ZyA55qE6LCD55So44CB5paH5Lu244CBcHJvcHPjgIHnirbmgIHlkozovrnnlYzjgIINCg0K5L2g5Y+v5Lul5L2/55So5YW25Lit5LiA56eN77yM5Lmf5Y+v5Lul5L2/55So5aSa56eN77yM5L2G6YCa5bi45LiN5aSq5Y+v6IO95YWo6YOo5L2/55So44CC6K+36Ieq6KGM5Yik5pat77yM5LiN6KaB6K6p55So5oi35om/5Y+X6L+H5aSa5L+h5oGv44CCDQoNCiMjIyDor4Hmja4NCg0K5o+Q5L6b6IO96K+B5piO5Y+Y5pu05pyJ5pWI55qE5YW35L2T6K+B5o2u77yM5bm25bGV56S6IGJlZm9yZSDlkowgYWZ0ZXLjgIINCg0K5aaC5p6c546v5aKD5bey5YeG5aSH5aW95LiU5Y+Y5pu05raJ5Y+K6KeG6KeJ5pWI5p6c77yM5oiq5Zu+5pivIFMtdGllciDor4Hmja7jgIINCg0K5omn6KGM57uT5p6c5pivIEEtdGllciDor4Hmja7vvIzkvovlpoLmtYvor5Xnu5PmnpzjgIFjb25zb2xlIG91dHB1dOOAguS9v+eUqOS8quS7o+eggeWxleekuueOsOWcqOS8muWksei0peWSjOS8mumAmui/h+eahOWHhuehrua1i+ivleOAgg0KDQojIyMg5ZCI5bm26aOO6ZmpDQoNCuivtOaYjui/meaYryBvbmUtd2F5IGRvb3Ig6L+Y5pivIHR3by13YXkgZG9vcuOAgnR3by13YXkgZG9vciDlj6/ku6XpgIDlm57vvIzkvYYgb25lLXdheSBkb29yIOS4jeihjOOAguWbnua7muaIkOacrOS9jueahCBQUiDpo47pmanmm7TkvY7jgILmtonlj4rnoLTlnY/mgKfmk43kvZzmiJbpmr7ku6XpgIbovazlhrPnrZbnmoTlj5jmm7TlsZ7kuo4gb25lLXdheSBkb29y44CCDQoNCkJsYXN0IFJhZGl1cyDmmK/ov5nkuKogUFIg5byV5YWl55qE5Y+Y5pu05Y+v6IO96YCg5oiQ55qE5b2x5ZON5oiW5L2c55So6IyD5Zu044CC6ICD6JmR5omA5pyJ5Y+v6IO95oCn77yM5L6L5aaCIGxheW91dCBzaGlmdOOAgWNvbnN1bWVyIGJyZWFrYWdl44CBbW9iaWxlIHJlc3BvbnNpdmVuZXNzIOetieOAgg0K
+---
+name: pr
+description: "用于撰写 PR 正文。适用于用户要求起草、改写或改进 PR 正文，或希望 PR 更便于审阅时。"
+metadata:
+  credits:
+    skill: show-me
+    author: Dex Horthy
+    organisation: Humanlayer
+    url: "https://github.com/humanlayer/skills/blob/main/plugins/show-me/skills/show-me/SKILL.md"
+---
+
+使用以下模板撰写 PR 正文：
+
+```markdown
+## Summary
+
+<diagram, diff-sketch, or tree>
+
+## Evidence
+
+- **Before:** <screenshot/output/failing test run>
+  **After:** <screenshot/output/passing test run>
+
+## Merge Danger
+
+**Door:** <one-way or two-way>
+
+<optional: description>
+
+**Blast Radius:** <one-word description>
+
+<optional: potential ramifications of merge>
+```
+
+## 各部分
+
+跳过所有开场白，保持文字简短。使用 `GLOSSARY.md` 中用户所在领域的语言。
+
+### 摘要
+
+选择能清楚表达要点的最小视图。
+
+- 使用伪代码展示逻辑或算法：
+
+```text
+on(save)
+  if content is unchanged
+    return cached result
+  write new content
+  return fresh result
+```
+
+- 使用调用树展示运行时控制流：
+
+```text
+submitForm
+  createSession
+    persistPrompt
+    launchAgent
+  navigateToSession
+```
+
+- 使用组件树展示 UI 结构，并包含重要的状态与模块边界：
+
+```text
+<SessionPage> (apps/example/src/routes/session.tsx)
+  useSessionEvents()
+  <SessionToolbar>
+    <RunSkillButton> (packages/ui)
+```
+
+- 使用浅层文件树展示文件职责或大范围重构：
+
+```text
+src/
+├── commands/       # parses user actions
+├── sessions/       # owns session state
+└── transport/      # sends API requests
+```
+
+- 使用 Mermaid 展示组件交互、控制流或数据流：
+
+```mermaid
+sequenceDiagram
+    participant User
+    participant UI
+    participant Daemon
+    User->>UI: choose command
+    UI->>Daemon: send expanded prompt
+    Daemon-->>UI: stream result
+```
+
+- 当要点在于具体变化，而周边结构已经存在时，使用 `diff`。让 diff 的形状匹配主题。
+
+对于组件变更：
+
+```diff
+ <SessionPage>
+   useSessionEvents()
+   <SessionToolbar>
++    <RunSkillButton />
+   <SessionTimeline>
++    <SkillResultCard />
+```
+
+对于文件布局变更：
+
+```diff
+ src/
+ ├── commands/
++│   └── show-me.ts       # expands the slash command
+ ├── sessions/
+-└── transport.ts
++└── transport/
++    ├── client.ts
++    └── stream.ts
+```
+
+对于调用树或调用栈变更：
+
+```diff
+ submitForm
+   createSession
+     persistPrompt
++    expandSkillMention
+     launchAgent
+-  navigateToSession
++  navigateToSession
++    subscribeToEvents
+```
+
+对于状态或控制流变更：
+
+```diff
+ on(save)
+-  write content
++  if content is unchanged
++    return cached result
++  write new content
++  invalidate cache
+```
+
+- 当大部分内容都是新的、省略上下文会掩盖职责或顺序，或者用户需要一个可复制的目标形状时，展示完整代码块：
+
+```ts
+function expandSkill(command: string): string {
+  const skillName = command.slice(1);
+  return `use the ${skillName} skill`;
+}
+```
+
+#### 指引
+
+把每个可视化放在它所支持的简短文字旁边。只保留回答用户当前问题或解决当前讨论点所需的调用、文件、props、状态和边界。
+
+你可以使用其中一种，也可以使用多种，但通常不太可能全部使用。请自行判断，不要让用户承受过多信息。
+
+### 证据
+
+提供能证明变更有效的具体证据，并展示 before 和 after。
+
+如果环境已准备好且变更涉及视觉效果，截图是 S-tier 证据。
+
+执行结果是 A-tier 证据，例如测试结果、console output。使用伪代码展示现在会失败和会通过的准确测试。
+
+### 合并风险
+
+说明这是 one-way door 还是 two-way door。two-way door 可以退回，但 one-way door 不行。回滚成本低的 PR 风险更低。涉及破坏性操作或难以逆转决策的变更属于 one-way door。
+
+Blast Radius 是这个 PR 引入的变更可能造成的影响或作用范围。考虑所有可能性，例如 layout shift、consumer breakage、mobile responsiveness 等。

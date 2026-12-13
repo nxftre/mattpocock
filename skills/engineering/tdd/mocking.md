@@ -1,1 +1,60 @@
-IyDkvZXml7bkvb/nlKggTW9jaw0KDQrlj6rlnKggKipzeXN0ZW0gYm91bmRhcmllcyoqIG1vY2vvvJoNCg0KLSBFeHRlcm5hbCBBUElz77yIcGF5bWVudOOAgWVtYWlsIOetie+8iQ0KLSBEYXRhYmFzZXPvvIjmnInml7blj6/ku6XvvJvkvJjlhYggdGVzdCBEQu+8iQ0KLSBUaW1lL3JhbmRvbW5lc3MNCi0gRmlsZSBzeXN0ZW3vvIjmnInml7bvvIkNCg0K5LiN6KaBIG1vY2vvvJoNCg0KLSDkvaDoh6rlt7HnmoQgY2xhc3Nlcy9tb2R1bGVzDQotIEludGVybmFsIGNvbGxhYm9yYXRvcnMNCi0g5Lu75L2V5L2g5o6n5Yi255qE5Lic6KW/DQoNCiMjIOS4uuWPryBNb2NrIOaAp+iAjOiuvuiuoQ0KDQrlnKggc3lzdGVtIGJvdW5kYXJpZXMg5aSE77yM6K6+6K6h5a655piTIG1vY2sg55qEIGludGVyZmFjZXPvvJoNCg0KKioxLiBVc2UgZGVwZW5kZW5jeSBpbmplY3Rpb24qKg0KDQrkvKDlhaUgZXh0ZXJuYWwgZGVwZW5kZW5jaWVz77yM6ICM5LiN5piv5Zyo5YaF6YOo5Yib5bu677yaDQoNCmBgYHR5cGVzY3JpcHQNCi8vIEVhc3kgdG8gbW9jaw0KZnVuY3Rpb24gcHJvY2Vzc1BheW1lbnQob3JkZXIsIHBheW1lbnRDbGllbnQpIHsNCiAgcmV0dXJuIHBheW1lbnRDbGllbnQuY2hhcmdlKG9yZGVyLnRvdGFsKTsNCn0NCg0KLy8gSGFyZCB0byBtb2NrDQpmdW5jdGlvbiBwcm9jZXNzUGF5bWVudChvcmRlcikgew0KICBjb25zdCBjbGllbnQgPSBuZXcgU3RyaXBlQ2xpZW50KHByb2Nlc3MuZW52LlNUUklQRV9LRVkpOw0KICByZXR1cm4gY2xpZW50LmNoYXJnZShvcmRlci50b3RhbCk7DQp9DQpgYGANCg0KKioyLiBQcmVmZXIgU0RLLXN0eWxlIGludGVyZmFjZXMgb3ZlciBnZW5lcmljIGZldGNoZXJzKioNCg0K5Li65q+P5LiqIGV4dGVybmFsIG9wZXJhdGlvbiDliJvlu7rlhbfkvZMgZnVuY3Rpb27vvIzogIzkuI3mmK/kuIDkuKrluKYgY29uZGl0aW9uYWwgbG9naWMg55qE5rOb55SoIGZ1bmN0aW9u77yaDQoNCmBgYHR5cGVzY3JpcHQNCi8vIEdPT0Q6IEVhY2ggZnVuY3Rpb24gaXMgaW5kZXBlbmRlbnRseSBtb2NrYWJsZQ0KY29uc3QgYXBpID0gew0KICBnZXRVc2VyOiAoaWQpID0+IGZldGNoKGAvdXNlcnMvJHtpZH1gKSwNCiAgZ2V0T3JkZXJzOiAodXNlcklkKSA9PiBmZXRjaChgL3VzZXJzLyR7dXNlcklkfS9vcmRlcnNgKSwNCiAgY3JlYXRlT3JkZXI6IChkYXRhKSA9PiBmZXRjaCgnL29yZGVycycsIHsgbWV0aG9kOiAnUE9TVCcsIGJvZHk6IGRhdGEgfSksDQp9Ow0KDQovLyBCQUQ6IE1vY2tpbmcgcmVxdWlyZXMgY29uZGl0aW9uYWwgbG9naWMgaW5zaWRlIHRoZSBtb2NrDQpjb25zdCBhcGkgPSB7DQogIGZldGNoOiAoZW5kcG9pbnQsIG9wdGlvbnMpID0+IGZldGNoKGVuZHBvaW50LCBvcHRpb25zKSwNCn07DQpgYGANCg0KU0RLIGFwcHJvYWNoIOaEj+WRs+edgO+8mg0KDQotIOavj+S4qiBtb2NrIOi/lOWbnuS4gOS4quWFt+S9kyBzaGFwZQ0KLSBUZXN0IHNldHVwIOS4reS4jemcgOimgSBjb25kaXRpb25hbCBsb2dpYw0KLSDmm7TlrrnmmJPnnIvlh7ogdGVzdCDop6blj5Hkuoblk6rkupsgZW5kcG9pbnRzDQotIOavj+S4qiBlbmRwb2ludCDpg73mnIkgdHlwZSBzYWZldHkNCg==
+# 何时使用 Mock
+
+只在 **system boundaries** mock：
+
+- External APIs（payment、email 等）
+- Databases（有时可以；优先 test DB）
+- Time/randomness
+- File system（有时）
+
+不要 mock：
+
+- 你自己的 classes/modules
+- Internal collaborators
+- 任何你控制的东西
+
+## 为可 Mock 性而设计
+
+在 system boundaries 处，设计容易 mock 的 interfaces：
+
+**1. Use dependency injection**
+
+传入 external dependencies，而不是在内部创建：
+
+```typescript
+// Easy to mock
+function processPayment(order, paymentClient) {
+  return paymentClient.charge(order.total);
+}
+
+// Hard to mock
+function processPayment(order) {
+  const client = new StripeClient(process.env.STRIPE_KEY);
+  return client.charge(order.total);
+}
+```
+
+**2. Prefer SDK-style interfaces over generic fetchers**
+
+为每个 external operation 创建具体 function，而不是一个带 conditional logic 的泛用 function：
+
+```typescript
+// GOOD: Each function is independently mockable
+const api = {
+  getUser: (id) => fetch(`/users/${id}`),
+  getOrders: (userId) => fetch(`/users/${userId}/orders`),
+  createOrder: (data) => fetch('/orders', { method: 'POST', body: data }),
+};
+
+// BAD: Mocking requires conditional logic inside the mock
+const api = {
+  fetch: (endpoint, options) => fetch(endpoint, options),
+};
+```
+
+SDK approach 意味着：
+
+- 每个 mock 返回一个具体 shape
+- Test setup 中不需要 conditional logic
+- 更容易看出 test 触发了哪些 endpoints
+- 每个 endpoint 都有 type safety

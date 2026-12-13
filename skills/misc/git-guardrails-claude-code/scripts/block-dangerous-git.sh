@@ -1,1 +1,25 @@
-IyEvYmluL2Jhc2gNCg0KSU5QVVQ9JChjYXQpDQpDT01NQU5EPSQoZWNobyAiJElOUFVUIiB8IGpxIC1yICcudG9vbF9pbnB1dC5jb21tYW5kJykNCg0KREFOR0VST1VTX1BBVFRFUk5TPSgNCiAgImdpdCBwdXNoIg0KICAiZ2l0IHJlc2V0IC0taGFyZCINCiAgImdpdCBjbGVhbiAtZmQiDQogICJnaXQgY2xlYW4gLWYiDQogICJnaXQgYnJhbmNoIC1EIg0KICAiZ2l0IGNoZWNrb3V0IFwuIg0KICAiZ2l0IHJlc3RvcmUgXC4iDQogICJwdXNoIC0tZm9yY2UiDQogICJyZXNldCAtLWhhcmQiDQopDQoNCmZvciBwYXR0ZXJuIGluICIke0RBTkdFUk9VU19QQVRURVJOU1tAXX0iOyBkbw0KICBpZiBlY2hvICIkQ09NTUFORCIgfCBncmVwIC1xRSAiJHBhdHRlcm4iOyB0aGVuDQogICAgZWNobyAiQkxPQ0tFRDogJyRDT01NQU5EJyBtYXRjaGVzIGRhbmdlcm91cyBwYXR0ZXJuICckcGF0dGVybicuIFRoZSB1c2VyIGhhcyBwcmV2ZW50ZWQgeW91IGZyb20gZG9pbmcgdGhpcy4iID4mMg0KICAgIGV4aXQgMg0KICBmaQ0KZG9uZQ0KDQpleGl0IDANCg==
+#!/bin/bash
+
+INPUT=$(cat)
+COMMAND=$(echo "$INPUT" | jq -r '.tool_input.command')
+
+DANGEROUS_PATTERNS=(
+  "git push"
+  "git reset --hard"
+  "git clean -fd"
+  "git clean -f"
+  "git branch -D"
+  "git checkout \."
+  "git restore \."
+  "push --force"
+  "reset --hard"
+)
+
+for pattern in "${DANGEROUS_PATTERNS[@]}"; do
+  if echo "$COMMAND" | grep -qE "$pattern"; then
+    echo "BLOCKED: '$COMMAND' matches dangerous pattern '$pattern'. The user has prevented you from doing this." >&2
+    exit 2
+  fi
+done
+
+exit 0

@@ -1,1 +1,5 @@
-aW50ZXJmYWNlOg0KICBkaXNwbGF5X25hbWU6ICLlpI3nm5giDQogIHNob3J0X2Rlc2NyaXB0aW9uOiAi5a+55LiA5qyhIGNvZGluZyBzZXNzaW9uIOWBmiByZXRyb3NwZWN0aXZlIg0KcG9saWN5Og0KICBhbGxvd19pbXBsaWNpdF9pbnZvY2F0aW9uOiBmYWxzZQ0K
+interface:
+  display_name: "复盘"
+  short_description: "对一次 coding session 做 retrospective"
+policy:
+  allow_implicit_invocation: false

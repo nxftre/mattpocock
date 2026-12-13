@@ -1,1 +1,105 @@
-IyDotoXlh7rojIPlm7TnmoTnn6Xor4blupMNCg0KUmVwbyDkuK3nmoQgYC5vdXQtb2Ytc2NvcGUvYCDnm67lvZXkv53lrZjooqvmi5Lnu50gZmVhdHVyZSByZXF1ZXN0cyDnmoTmjIHkuYXorrDlvZXjgILlroPmnInkuKTkuKrnlKjpgJTvvJoNCg0KMS4gKipJbnN0aXR1dGlvbmFsIG1lbW9yeSoq77ya6K6w5b2V5Li65LuA5LmI5p+Q5LiqIGZlYXR1cmUg6KKr5ouS57ud77yM6YG/5YWNIGlzc3VlIOWFs+mXreWQjueQhueUseS4ouWksQ0KMi4gKipEZWR1cGxpY2F0aW9uKirvvJrlvZPmlrAgaXNzdWUg5LiO5pei5b6A5ouS57ud5Yy56YWN5pe277yMc2tpbGwg5Y+v5Lul5oyH5Ye65LmL5YmN55qE5Yaz562W77yM6ICM5LiN5piv6YeN5paw5LqJ6K66DQoNCiMjIOebruW9lee7k+aehA0KDQpgYGANCi5vdXQtb2Ytc2NvcGUvDQrilJzilIDilIAgZGFyay1tb2RlLm1kDQrilJzilIDilIAgcGx1Z2luLXN5c3RlbS5tZA0K4pSU4pSA4pSAIGdyYXBocWwtYXBpLm1kDQpgYGANCg0K5q+P5LiqKirmpoLlv7UqKuS4gOS4quaWh+S7tu+8jOiAjOS4jeaYr+avj+S4qiBpc3N1ZSDkuIDkuKrmlofku7bjgILlpJrkuKror7fmsYLlkIzkuIDku7bkuovnmoQgaXNzdWVzIOW9kuWFpeWQjOS4gOS4quaWh+S7tuOAgg0KDQojIyDmlofku7bmoLzlvI8NCg0K5paH5Lu25bqU6K+l55So6L275p2+44CB5Y+v6K+755qE6aOO5qC857yW5YaZ77yM5pu05YOP55+tIGRlc2lnbiBkb2N1bWVudO+8jOiAjOS4jeaYryBkYXRhYmFzZSBlbnRyeeOAguS9v+eUqOauteiQveOAgWNvZGUgc2FtcGxlcyDlkowgZXhhbXBsZXPvvIzorqnnrKzkuIDmrKHnnIvliLDlroPnmoTkurrkuZ/og73nkIbop6PnkIbnlLHjgIINCg0KYGBgbWFya2Rvd24NCiMgRGFyayBNb2RlDQoNClRoaXMgcHJvamVjdCBkb2VzIG5vdCBzdXBwb3J0IGRhcmsgbW9kZSBvciB1c2VyLWZhY2luZyB0aGVtaW5nLg0KDQojIyBXaHkgdGhpcyBpcyBvdXQgb2Ygc2NvcGUNCg0KVGhlIHJlbmRlcmluZyBwaXBlbGluZSBhc3N1bWVzIGEgc2luZ2xlIGNvbG9yIHBhbGV0dGUgZGVmaW5lZCBpbg0KYFRoZW1lQ29uZmlnYC4gU3VwcG9ydGluZyBtdWx0aXBsZSB0aGVtZXMgd291bGQgcmVxdWlyZToNCg0KLSBBIHRoZW1lIGNvbnRleHQgcHJvdmlkZXIgd3JhcHBpbmcgdGhlIGVudGlyZSBjb21wb25lbnQgdHJlZQ0KLSBQZXItY29tcG9uZW50IHRoZW1lLWF3YXJlIHN0eWxlIHJlc29sdXRpb24NCi0gQSBwZXJzaXN0ZW5jZSBsYXllciBmb3IgdXNlciB0aGVtZSBwcmVmZXJlbmNlcw0KDQpUaGlzIGlzIGEgc2lnbmlmaWNhbnQgYXJjaGl0ZWN0dXJhbCBjaGFuZ2UgdGhhdCBkb2Vzbid0IGFsaWduIHdpdGggdGhlDQpwcm9qZWN0J3MgZm9jdXMgb24gY29udGVudCBhdXRob3JpbmcuIFRoZW1pbmcgaXMgYSBjb25jZXJuIGZvciBkb3duc3RyZWFtDQpjb25zdW1lcnMgd2hvIGVtYmVkIG9yIHJlZGlzdHJpYnV0ZSB0aGUgb3V0cHV0Lg0KDQpgYGB0cw0KLy8gVGhlIGN1cnJlbnQgVGhlbWVDb25maWcgaW50ZXJmYWNlIGlzIG5vdCBkZXNpZ25lZCBmb3IgcnVudGltZSBzd2l0Y2hpbmc6DQppbnRlcmZhY2UgVGhlbWVDb25maWcgew0KICBjb2xvcnM6IENvbG9yUGFsZXR0ZTsgLy8gc2luZ2xlIHBhbGV0dGUsIHJlc29sdmVkIGF0IGJ1aWxkIHRpbWUNCiAgZm9udHM6IEZvbnRTdGFjazsNCn0NCmBgYA0KDQojIyBQcmlvciByZXF1ZXN0cw0KDQotICM0MjogIkFkZCBkYXJrIG1vZGUgc3VwcG9ydCINCi0gIzg3OiAiTmlnaHQgdGhlbWUgZm9yIGFjY2Vzc2liaWxpdHkiDQotICMxMzQ6ICJEYXJrIHRoZW1lIG9wdGlvbiINCmBgYA0KDQojIyMg5ZG95ZCN5paH5Lu2DQoNCuS4uuamguW/teS9v+eUqOeugOefreOAgeaPj+i/sOaAp+eahCBrZWJhYi1jYXNlIOWQjeensO+8mmBkYXJrLW1vZGUubWRg44CBYHBsdWdpbi1zeXN0ZW0ubWRg44CBYGdyYXBocWwtYXBpLm1kYOOAguaWh+S7tuWQjeW6lOivpei2s+Wkn+a4heaZsO+8jOiuqea1j+iniOebruW9leeahOS6uuS4jeeUqOaJk+W8gOaWh+S7tuS5n+iDveefpemBk+iiq+aLkue7neeahOaYr+S7gOS5iOOAgg0KDQojIyMg5pKw5YaZ55CG55SxDQoNCueQhueUseW6lOivpeacieWunui0qOWGheWuue+8jOS4jeaYr+KAnHdlIGRvbid0IHdhbnQgdGhpc+KAne+8jOiAjOaYr+S4uuS7gOS5iOOAguWlveeahOeQhueUseS8muW8leeUqO+8mg0KDQotIFByb2plY3Qgc2NvcGUgb3IgcGhpbG9zb3Boee+8iOKAnFRoaXMgcHJvamVjdCBmb2N1c2VzIG9uIFg7IHRoZW1pbmcgaXMgYSBkb3duc3RyZWFtIGNvbmNlcm7igJ3vvIkNCi0gVGVjaG5pY2FsIGNvbnN0cmFpbnRz77yI4oCcU3VwcG9ydGluZyB0aGlzIHdvdWxkIHJlcXVpcmUgWSwgd2hpY2ggY29uZmxpY3RzIHdpdGggb3VyIFogYXJjaGl0ZWN0dXJl4oCd77yJDQotIFN0cmF0ZWdpYyBkZWNpc2lvbnPvvIjigJxXZSBjaG9zZSB0byB1c2UgQSBpbnN0ZWFkIG9mIEIgYmVjYXVzZS4uLuKAne+8iQ0KDQrnkIbnlLHlupTor6XmjIHkuYXjgILpgb/lhY3lvJXnlKjkuLTml7bmg4XlhrXvvIjigJx3ZSdyZSB0b28gYnVzeSByaWdodCBub3figJ3vvInvvJvpgqPkuI3mmK/nnJ/mraPmi5Lnu53vvIzogIzmmK/lu7bmnJ/jgIINCg0KIyMg5L2V5pe25qOA5p+lIGAub3V0LW9mLXNjb3BlL2ANCg0K5ZyoIHRyaWFnZSDmnJ/pl7TvvIhTdGVwIDE6IEdhdGhlciBjb250ZXh077yJ77yM6K+75Y+WIGAub3V0LW9mLXNjb3BlL2Ag5Lit55qE5omA5pyJ5paH5Lu244CC6K+E5Lyw5pawIGlzc3VlIOaXtu+8mg0KDQotIOajgOafpeivt+axguaYr+WQpuWMuemFjeeOsOaciSBvdXQtb2Ytc2NvcGUgY29uY2VwdA0KLSDljLnphY3kvp3mja7mmK8gY29uY2VwdCBzaW1pbGFyaXR577yM5LiN5pivIGtleXdvcmTvvJvigJxuaWdodCB0aGVtZeKAnSDljLnphY0gYGRhcmstbW9kZS5tZGANCi0g5aaC5p6c5Yy56YWN77yM5ZCRIG1haW50YWluZXIg5oyH5Ye677ya4oCcVGhpcyBpcyBzaW1pbGFyIHRvIGAub3V0LW9mLXNjb3BlL2RhcmstbW9kZS5tZGAuIFdlIHJlamVjdGVkIHRoaXMgYmVmb3JlIGJlY2F1c2UgW3JlYXNvbl0uIERvIHlvdSBzdGlsbCBmZWVsIHRoZSBzYW1lIHdheT/igJ0NCg0KTWFpbnRhaW5lciDlj6/og73kvJrvvJoNCg0KLSAqKkNvbmZpcm0qKu+8muaWsCBpc3N1ZSDooqvmt7vliqDliLDnjrDmnInmlofku7bnmoQg4oCcUHJpb3IgcmVxdWVzdHPigJ0gbGlzdO+8jOeEtuWQjuWFs+mXrQ0KLSAqKlJlY29uc2lkZXIqKu+8muWIoOmZpOaIluabtOaWsCBvdXQtb2Ytc2NvcGUg5paH5Lu277yM5bm26K6pIGlzc3VlIOi1sOato+W4uCB0cmlhZ2UNCi0gKipEaXNhZ3JlZSoq77yaaXNzdWVzIOebuOWFs+S9huS4jeWQjO+8jOe7p+e7reato+W4uCB0cmlhZ2UNCg0KIyMg5L2V5pe25YaZ5YWlIGAub3V0LW9mLXNjb3BlL2ANCg0K5Y+q5pyJ5b2T5LiA5LiqICoqZW5oYW5jZW1lbnQqKu+8iOS4jeaYryBidWfvvInooqsq5ouS57udKuS4uiBgd29udGZpeGAg5pe25omN5YaZ44CC6L+Z5a+5IGVuaGFuY2VtZW50IFBScyDkuI7lr7kgaXNzdWVzIOWujOWFqOmAgueUqO+8muiiq+aLkue7neeahCBQUiDorrDlvZXlnKjov5nph4zvvIzov5nmoLflkIzmoLfnmoTor7fmsYLlsLHkuI3kvJrkvZzkuLrmlrDku6PnoIHlho3mrKHlh7rnjrDjgIINCg0K5b2T5p+Q5LqL5Zug5Li6Kirlt7Lnu4/lrp7njrAqKuiAjOiiqyBjbG9zZSDkuLogYHdvbnRmaXhgIOaXtu+8jCoq5LiN6KaBKirlhpnlnKjov5nph4zjgILpgqPmmK/kuIDkuKrlt7LmnoTlu7rnmoQgZmVhdHVyZe+8jOiAjOS4jeaYr+iiq+aLkue7neeahCBmZWF0dXJl77yb6K6w5b2V5a6D5Lya6K6pIGRlZHVwIOajgOafpeiiq+mUmeivr+aLkue7neaxoeafk+OAguebuOWPje+8jGNsb3NpbmcgY29tbWVudCDlupTmjIflkJHor6UgZmVhdHVyZSDlt7Lnu4/lrZjlnKjnmoTkvY3nva7jgIINCg0K5rWB56iL77yaDQoNCjEuIE1haW50YWluZXIg5Yaz5a6a5p+Q5LiqIGZlYXR1cmUgcmVxdWVzdCDkuI3lnKjojIPlm7TlhoUNCjIuIOajgOafpeaYr+WQpuW3suacieWMuemFjeeahCBgLm91dC1vZi1zY29wZS9gIOaWh+S7tg0KMy4g5aaC5p6c5pyJ77ya5oqK5pawIGlzc3VlIOi/veWKoOWIsCDigJxQcmlvciByZXF1ZXN0c+KAnSBsaXN0DQo0LiDlpoLmnpzmsqHmnInvvJrnlKggY29uY2VwdCBuYW1l44CBZGVjaXNpb27jgIFyZWFzb24g5ZKM56ys5LiA5LiqIHByaW9yIHJlcXVlc3Qg5Yib5bu65paw5paH5Lu2DQo1LiDlnKggaXNzdWUg5LiK5Y+R5biDIGNvbW1lbnTvvIzop6Pph4rlhrPnrZblubbmj5DliLAgYC5vdXQtb2Ytc2NvcGUvYCDmlofku7YNCjYuIOS9v+eUqCBgd29udGZpeGAgbGFiZWwg5YWz6ZetIGlzc3VlDQoNCiMjIOabtOaWsOaIluWIoOmZpCBvdXQtb2Ytc2NvcGUg5paH5Lu2DQoNCuWmguaenCBtYWludGFpbmVyIOaUueWPmOS6huWvueaXouW+gOaLkue7nSBjb25jZXB0IOeahOeci+azle+8mg0KDQotIOWIoOmZpCBgLm91dC1vZi1zY29wZS9gIOaWh+S7tg0KLSBTa2lsbCDkuI3pnIDopoHph43mlrDmiZPlvIDml6cgaXNzdWVz77yb5a6D5Lus5piv5Y6G5Y+y6K6w5b2VDQotIOinpuWPkemHjeaWsOiAg+iZkeeahOaWsCBpc3N1ZSDnu6fnu63mraPluLggdHJpYWdlDQo=
+# 超出范围的知识库
+
+Repo 中的 `.out-of-scope/` 目录保存被拒绝 feature requests 的持久记录。它有两个用途：
+
+1. **Institutional memory**：记录为什么某个 feature 被拒绝，避免 issue 关闭后理由丢失
+2. **Deduplication**：当新 issue 与既往拒绝匹配时，skill 可以指出之前的决策，而不是重新争论
+
+## 目录结构
+
+```
+.out-of-scope/
+├── dark-mode.md
+├── plugin-system.md
+└── graphql-api.md
+```
+
+每个**概念**一个文件，而不是每个 issue 一个文件。多个请求同一件事的 issues 归入同一个文件。
+
+## 文件格式
+
+文件应该用轻松、可读的风格编写，更像短 design document，而不是 database entry。使用段落、code samples 和 examples，让第一次看到它的人也能理解理由。
+
+```markdown
+# Dark Mode
+
+This project does not support dark mode or user-facing theming.
+
+## Why this is out of scope
+
+The rendering pipeline assumes a single color palette defined in
+`ThemeConfig`. Supporting multiple themes would require:
+
+- A theme context provider wrapping the entire component tree
+- Per-component theme-aware style resolution
+- A persistence layer for user theme preferences
+
+This is a significant architectural change that doesn't align with the
+project's focus on content authoring. Theming is a concern for downstream
+consumers who embed or redistribute the output.
+
+```ts
+// The current ThemeConfig interface is not designed for runtime switching:
+interface ThemeConfig {
+  colors: ColorPalette; // single palette, resolved at build time
+  fonts: FontStack;
+}
+```
+
+## Prior requests
+
+- #42: "Add dark mode support"
+- #87: "Night theme for accessibility"
+- #134: "Dark theme option"
+```
+
+### 命名文件
+
+为概念使用简短、描述性的 kebab-case 名称：`dark-mode.md`、`plugin-system.md`、`graphql-api.md`。文件名应该足够清晰，让浏览目录的人不用打开文件也能知道被拒绝的是什么。
+
+### 撰写理由
+
+理由应该有实质内容，不是“we don't want this”，而是为什么。好的理由会引用：
+
+- Project scope or philosophy（“This project focuses on X; theming is a downstream concern”）
+- Technical constraints（“Supporting this would require Y, which conflicts with our Z architecture”）
+- Strategic decisions（“We chose to use A instead of B because...”）
+
+理由应该持久。避免引用临时情况（“we're too busy right now”）；那不是真正拒绝，而是延期。
+
+## 何时检查 `.out-of-scope/`
+
+在 triage 期间（Step 1: Gather context），读取 `.out-of-scope/` 中的所有文件。评估新 issue 时：
+
+- 检查请求是否匹配现有 out-of-scope concept
+- 匹配依据是 concept similarity，不是 keyword；“night theme” 匹配 `dark-mode.md`
+- 如果匹配，向 maintainer 指出：“This is similar to `.out-of-scope/dark-mode.md`. We rejected this before because [reason]. Do you still feel the same way?”
+
+Maintainer 可能会：
+
+- **Confirm**：新 issue 被添加到现有文件的 “Prior requests” list，然后关闭
+- **Reconsider**：删除或更新 out-of-scope 文件，并让 issue 走正常 triage
+- **Disagree**：issues 相关但不同，继续正常 triage
+
+## 何时写入 `.out-of-scope/`
+
+只有当一个 **enhancement**（不是 bug）被*拒绝*为 `wontfix` 时才写。这对 enhancement PRs 与对 issues 完全适用：被拒绝的 PR 记录在这里，这样同样的请求就不会作为新代码再次出现。
+
+当某事因为**已经实现**而被 close 为 `wontfix` 时，**不要**写在这里。那是一个已构建的 feature，而不是被拒绝的 feature；记录它会让 dedup 检查被错误拒绝污染。相反，closing comment 应指向该 feature 已经存在的位置。
+
+流程：
+
+1. Maintainer 决定某个 feature request 不在范围内
+2. 检查是否已有匹配的 `.out-of-scope/` 文件
+3. 如果有：把新 issue 追加到 “Prior requests” list
+4. 如果没有：用 concept name、decision、reason 和第一个 prior request 创建新文件
+5. 在 issue 上发布 comment，解释决策并提到 `.out-of-scope/` 文件
+6. 使用 `wontfix` label 关闭 issue
+
+## 更新或删除 out-of-scope 文件
+
+如果 maintainer 改变了对既往拒绝 concept 的看法：
+
+- 删除 `.out-of-scope/` 文件
+- Skill 不需要重新打开旧 issues；它们是历史记录
+- 触发重新考虑的新 issue 继续正常 triage

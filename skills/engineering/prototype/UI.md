@@ -1,1 +1,112 @@
-IyBVSSDljp/lnosNCg0K5Zyo5Y2V5LiA6Lev55Sx5LiK55Sf5oiQKirlh6Dnp43lt67lvILlvojlpKfnmoQgVUkgdmFyaWF0aW9ucyoq77yM5bm26YCa6L+H5rWu5Yqo5bqV5qCP5YiH5o2i44CC55So5oi35Zyo5rWP6KeI5Zmo6YeM5p2l5Zue5YiH5o2iIHZhcmlhbnRz77yM6YCJ5Lit5LiA5Liq77yI5oiW5LuO5q+P5Liq6YeM6Z2i5YG35LiA6YOo5YiG77yJ77yM54S25ZCO5oqK5YW25L2Z6YOo5YiG5Lii5o6J44CCDQoNCuWmguaenOmXrumimOaYryBsb2dpYy9zdGF0Ze+8jOiAjOS4jeaYr+S4nOilv+W6lOivpemVv+S7gOS5iOagt++8jOi/meaYr+mUmeivr+WIhuaUr+OAguS9v+eUqCBbTE9HSUMubWRdKExPR0lDLm1kKeOAgg0KDQojIyDkvZXml7bpgILlkIjov5nkuKrlvaLnirYNCg0KLSAiV2hhdCBzaG91bGQgdGhpcyBwYWdlIGxvb2sgbGlrZT8iDQotICJJIHdhbnQgdG8gc2VlIGEgZmV3IG9wdGlvbnMgZm9yIHRoaXMgZGFzaGJvYXJkIGJlZm9yZSBjb21taXR0aW5nLiINCi0gIlRyeSBhIGRpZmZlcmVudCBsYXlvdXQgZm9yIHRoZSBzZXR0aW5ncyBzY3JlZW4uIg0KLSDku7vkvZXnlKjmiLfljp/mnKzopoHoirHkuIDlpKnlnKjohJHlrZDph4zmr5TovoPkuInkuKrmqKHns4ogbW9ja3VwcyDnmoTmg4XlhrXjgIINCg0KIyMg5Lik56eNIHN1Yi1zaGFwZe+8muW8uueDiOS8mOWFiCBzdWItc2hhcGUgQQ0KDQrlvZMgVUkgcHJvdG90eXBlICoq6LS0552A5bqU55So5YW25LuW6YOo5YiG6L+Q6KGMKirml7bkvJrmm7TlrrnmmJPliKTmlq3vvJrnnJ/lrp4gaGVhZGVy44CB55yf5a6eIHNpZGViYXLjgIHnnJ/lrp4gZGF0YeOAgeecn+WuniBkZW5zaXR544CC5LiA5Liq54us56uL55qEIHRocm93YXdheSByb3V0ZSDmmK/nnJ/nqbrnjq/looPvvJvmr4/kuKogdmFyaWFudCDljZXnnIvpg73ov5jooYzjgILlj6ropoHmnInlkIjnkIbnmoTnjrDmnInpobXpnaLlj6/ku6Xmib/ovb0gdmFyaWFudHPvvIzpu5jorqTpgInmi6kgc3ViLXNoYXBlIEHjgILlj6rmnIkgcHJvdG90eXBlIOehruWunuayoeaciemZhOi/keW9kuWuv+aXtu+8jOaJjeS9v+eUqCBzdWItc2hhcGUgQuOAgg0KDQojIyMgU3ViLXNoYXBlIEHvvJrosIPmlbTnjrDmnInpobXpnaLvvIjpppbpgInvvIkNCg0K6Lev55Sx5bey57uP5a2Y5Zyo44CCVmFyaWFudHMg5riy5p+T5ZyoKirlkIzkuIDot6/nlLEqKuS4iu+8jOmAmui/hyBgP3ZhcmlhbnQ9YCBVUkwgc2VhcmNoIHBhcmFtIGdhdGXjgILnjrDmnIkgZGF0YSBmZXRjaGluZ+OAgXBhcmFtc+OAgWF1dGgg6YO95L+d55WZ77yb5Y+q5pu/5o2iIHJlbmRlcmluZ+OAgui/meaYr+m7mOiupOmAieaLqe+8jOmZpOmdnuacieaYjuehrueQhueUseS4jeeUqOOAgg0KDQrlpoLmnpwgcHJvdG90eXBlIOeahOS4nOilv+i/mOayoeaciemhtemdou+8jOS9hiroh6rnhLbkvJrlrZjlnKjkuo7mn5DkuKrpobXpnaLlhoXpg6gq77yIZGFzaGJvYXJkIOaWsCBzZWN0aW9u44CBc2V0dGluZ3Mgc2NyZWVuIOaWsCBjYXJk44CB546w5pyJIGZsb3cg55qE5pawIHN0ZXDvvInvvIzku43nhLbnrpcgc3ViLXNoYXBlIEHjgILmioogdmFyaWFudHMgbW91bnQg5YiwIGhvc3QgcGFnZSDlhoXjgIINCg0KIyMjIFN1Yi1zaGFwZSBC77ya5LiA5Liq5paw6aG16Z2i77yI5pyA5ZCO5omL5q6177yJDQoNCuWPquacieiiqyBwcm90b3R5cGUg55qE5Lic6KW/56Gu5a6e5rKh5pyJ546w5pyJ6aG16Z2i5Y+v5pS+5pe25omN55So77yM5L6L5aaC5YWo5paw55qE6aG25bGCIHN1cmZhY2XvvIzmiJbml6Dms5XlkIjnkIbltYzlhaXku7vkvZXlnLDmlrnnmoQgZmxvd+OAgg0KDQrmjInnhafpobnnm67njrDmnIkgcm91dGluZyBjb252ZW50aW9uIOWIm+W7uuS4gOS4qiAqKnRocm93YXdheSByb3V0ZSoq77yb5LiN6KaB5Y+R5piO5paw55qE6aG25bGC57uT5p6E44CC5ZG95ZCN6KaB5piO5pi+5pivIHByb3RvdHlwZe+8iOS+i+WmguWcqCBwYXRoIOaIliBmaWxlbmFtZSDkuK3ljIXlkKsgYHByb3RvdHlwZWDvvInjgILlkIzmoLfkvb/nlKggYD92YXJpYW50PWAgcGF0dGVybuOAgg0KDQrlnKjlhrPlrpogc3ViLXNoYXBlIEIg5YmNIHNhbml0eS1jaGVja++8muecn+eahOayoeacieeOsOaciemhtemdouWPr+S7peW1jOWFpeWQl++8n+epuui3r+eUseS8mumakOiXjyBwb3B1bGF0ZWQgcGFnZSDmiY3og73mmrTpnLLnmoQgZGVzaWduIHByb2JsZW1z44CCDQoNCuS4pOenjSBzdWItc2hhcGVzIOmDveS9v+eUqOebuOWQjOeahOa1ruWKqOW6leagj+OAgg0KDQojIyDmtYHnqIsNCg0KIyMjIDEuIOmZiOi/sOmXrumimOW5tumAieWumiBODQoNCum7mOiupOWBmiAqKjMgdmFyaWFudHMqKuOAgui2hei/hyA1IOS4quWwseS4jeWGjeaYryByYWRpY2FsbHkgZGlmZmVyZW5077yM6ICM5pivIG5vaXNl77yb5pyA5aSaIDUg5Liq44CCDQoNCuWcqCBwcm90b3R5cGUg5omA5Zyo5L2N572u5oiW5paH5Lu26aG26YOoIGNvbW1lbnQg5YaZ5LiA6KGM6K6h5YiS77yaDQoNCj4gIlRocmVlIHZhcmlhbnRzIG9mIHRoZSBzZXR0aW5ncyBwYWdlLCBzd2l0Y2hhYmxlIHZpYSBgP3ZhcmlhbnQ9YCwgb24gdGhlIGV4aXN0aW5nIGAvc2V0dGluZ3NgIHJvdXRlLiINCg0K5peg6K6655So5oi35piv5ZCm5Zyo5peB6L655Y+N6aaI77yM6L+Z6YO95pyJ5pWI44CCDQoNCiMjIyAyLiDnlJ/miJDmiKrnhLbkuI3lkIznmoQgdmFyaWFudHMNCg0K6LW36I2J5q+P5LiqIHZhcmlhbnTvvIzlubbopoHmsYLlroPku6zmu6HotrPvvJoNCg0KLSDnrKblkIjpobXpnaLnm67nmoTlkozlj6/orr/pl67mlbDmja7jgIINCi0g56ym5ZCI6aG555uuIGNvbXBvbmVudCBsaWJyYXJ5IC8gc3R5bGluZyBzeXN0ZW3vvIhUYWlsd2luZENTU+OAgXNoYWRjbuOAgU1VSeOAgXBsYWluIENTUyDnrYnvvInjgIINCi0g5pyJ5riF5pmwIGV4cG9ydGVkIGNvbXBvbmVudCBuYW1l77yM5L6L5aaCIGBWYXJpYW50QWDjgIFgVmFyaWFudEJg44CBYFZhcmlhbnRDYOOAgg0KDQpWYXJpYW50cyDlv4XpobsqKue7k+aehOS4jeWQjCoq77ya5LiN5ZCMIGxheW91dOOAgeS4jeWQjCBpbmZvcm1hdGlvbiBoaWVyYXJjaHnjgIHkuI3lkIwgcHJpbWFyeSBhZmZvcmRhbmNl77yM6ICM5LiN5Y+q5piv6aKc6Imy5LiN5ZCM44CC5LiJ5Liq56iN5b6u6LCD6L+H55qEIGNhcmQgZ3JpZHMg5LiN5pivIFVJIHByb3RvdHlwZe+8jOaYryB3YWxscGFwZXLjgILlpoLmnpzkuKTkuKogZHJhZnRzIOWkquWDj++8jOaYjuehruimgeaxgiDigJxkbyBub3QgdXNlIGEgY2FyZCBncmlk4oCdIOWQjumHjeWBmuWFtuS4reS4gOS4quOAgg0KDQojIyMgMy4g5oqK5a6D5Lus5Liy6IGU6LW35p2lDQoNCuWcqOi3r+eUseS4iuWIm+W7uuS4gOS4qiBzd2l0Y2hlciBjb21wb25lbnTvvJoNCg0KYGBgdHN4DQovLyBwc2V1ZG8tY29kZSwgYWRhcHQgdG8gdGhlIHByb2plY3QncyBmcmFtZXdvcmsNCmNvbnN0IHZhcmlhbnQgPSBzZWFyY2hQYXJhbXMuZ2V0KCd2YXJpYW50JykgPz8gJ0EnOw0KcmV0dXJuICgNCiAgPD4NCiAgICB7dmFyaWFudCA9PT0gJ0EnICYmIDxWYXJpYW50QSB7Li4uZGF0YX0gLz59DQogICAge3ZhcmlhbnQgPT09ICdCJyAmJiA8VmFyaWFudEIgey4uLmRhdGF9IC8+fQ0KICAgIHt2YXJpYW50ID09PSAnQycgJiYgPFZhcmlhbnRDIHsuLi5kYXRhfSAvPn0NCiAgICA8UHJvdG90eXBlU3dpdGNoZXIgdmFyaWFudHM9e1snQScsJ0InLCdDJ119IGN1cnJlbnQ9e3ZhcmlhbnR9IC8+DQogIDwvPg0KKTsNCmBgYA0KDQrlr7kgc3ViLXNoYXBlIEHvvIhleGlzdGluZyBwYWdl77yJ77ya5L+d55WZIHN3aXRjaGVyIOS4iuaWueaJgOaciSBleGlzdGluZyBkYXRhIGZldGNoaW5n77yb5Y+q5pyJIHJlbmRlcmVkIHN1YnRyZWUg6ZqPIHZhcmlhbnQg5pS55Y+Y44CCDQoNCuWvuSBzdWItc2hhcGUgQu+8iG5ldyBwYWdl77yJ77yaYC9wcm90b3R5cGUvPG5hbWU+YCDkuIvnmoQgdGhyb3dhd2F5IHJvdXRlIG1vdW50IOWQjOS4gOS4qiBzd2l0Y2hlcuOAgg0KDQojIyMgNC4g5p6E5bu65rWu5YqoIHN3aXRjaGVyDQoNCuWxj+W5leW6lemDqOWxheS4reeahCBmaXhlZC1wb3NpdGlvbiDlsI8gYmFy77yM5YyF5ZCr5LiJ6YOo5YiG77yaDQoNCi0gKipMZWZ0IGFycm93KirvvJrliIfliLDkuIrkuIDkuKogdmFyaWFudO+8iOW+queOr++8ieOAgg0KLSAqKlZhcmlhbnQgbGFiZWwqKu+8muaYvuekuuW9k+WJjSB2YXJpYW50IGtlee+8m+WmguaenCB2YXJpYW50IGV4cG9ydCDkuoYgbmFtZe+8jOS5n+S4gOi1t+aYvuekuuOAguS+i+WmgiBgQiAoU2lkZWJhciBsYXlvdXQpYOOAgg0KLSAqKlJpZ2h0IGFycm93KirvvJrliIfliLDkuIvkuIDkuKogdmFyaWFudO+8iOW+queOr++8ieOAgg0KDQpCZWhhdmlvdXLvvJoNCg0KLSDngrnlh7sgYXJyb3cg5pu05pawIFVSTCBzZWFyY2ggcGFyYW3vvIjkvb/nlKggZnJhbWV3b3JrIHJvdXRlcu+8mk5leHQg55SoIGByb3V0ZXIucmVwbGFjZWDvvIxSZWFjdCBSb3V0ZXIg55SoIGBuYXZpZ2F0ZWAg562J77yJ77yM6K6pIHZhcmlhbnQg5Y+v5YiG5Lqr5LiUIHJlbG9hZC1zdGFibGXjgIINCi0gS2V5Ym9hcmTvvJpg4oaQYCDlkowgYOKGkmAgYXJyb3cga2V5cyDkuZ/og73liIfmjaLjgILlvZMgZm9jdXMg5ZyoIGA8aW5wdXQ+YOOAgWA8dGV4dGFyZWE+YCDmiJYgYFtjb250ZW50ZWRpdGFibGVdYCDlhoXml7bkuI3opoHmi6bmiKogYXJyb3cga2V5c+OAgg0KLSDop4bop4nkuIropoHlkozpobXpnaLljLrliIblvIDvvIjkvovlpoIgaGlnaC1jb250cmFzdCBwaWxs44CBc3VidGxlIHNoYWRvd++8ie+8jOiuqeWug+aYjuaYvuS4jeaYr+iiq+ivhOS8sOiuvuiuoeeahOS4gOmDqOWIhuOAgg0KLSDlnKggcHJvZHVjdGlvbiBidWlsZHMg5Lit6ZqQ6JeP77yb55SoIGBwcm9jZXNzLmVudi5OT0RFX0VOViAhPT0gJ3Byb2R1Y3Rpb24nYCDmiJbnrYnku7fmo4Dmn6UgZ2F0Ze+8jOmBv+WFjSBzdHJheSBwcm90b3R5cGUgbWVyZ2Ug5oqKIGJhciDlj5Hnu5nnlKjmiLfjgIINCg0K5oqKIHN3aXRjaGVyIOaUvui/m+WNleS4qiBzaGFyZWQgY29tcG9uZW5077yM6K6p5Lik56eNIHN1Yi1zaGFwZXMg6YO96IO95aSN55So44CC5pS+5Zyo6aG555uuIHNoYXJlZCBVSSDmiYDlnKjkvY3nva7jgIINCg0KIyMjIDUuIOS6pOe7meWvueaWuQ0KDQrnu5nlh7ogVVJM77yI5Lul5Y+KIGA/dmFyaWFudD1gIGtleXPvvInjgILnlKjmiLfkvJrlnKjmlrnkvr/ml7bliIfmjaLjgILmnIDmnInku7flgLznmoTlj43ppojpgJrluLjmmK8gKioiSSB3YW50IHRoZSBoZWFkZXIgZnJvbSBCIHdpdGggdGhlIHNpZGViYXIgZnJvbSBDIioq77yM6YKj5omN5piv5LuW5Lus55yf5q2j5oOz6KaB55qE6K6+6K6h44CCDQoNCiMjIyA2LiDmjZXojrfnrZTmoYjlubbmuIXnkIYNCg0K5LiA5pem5p+Q5LiqIHZhcmlhbnQg6IOc5Ye677yMY2FwdHVyZSBhbnN3ZXLvvIjlk6rkuKrog5zlh7rku6Xlj4rkuLrku4DkuYjvvInvvIzlho3mjIkgW1NLSUxMXShTS0lMTC5tZCkg5o+P6L+w55qE5pa55byPIGNhcHR1cmUgcHJvdG90eXBl44CC5oqKIHdpbm5lciDmipjov5vnnJ/lrp4gY29kZe+8jOWFtuS9meWGheWuueenu+WIsCB0aHJvd2F3YXkgYnJhbmNo77yM5LiN6KaB6L+b5YWlIG1haW7vvJoNCg0KLSAqKlN1Yi1zaGFwZSBBKirvvJrmioogd2lubmVyIOaKmOi/myBleGlzdGluZyBwYWdl77yb5LuOIG1haW4g5Lit56e76ZmkIGxvc2luZyB2YXJpYW50cyDlkowgc3dpdGNoZXLjgIINCi0gKipTdWItc2hhcGUgQioq77ya5oqKIHdpbm5pbmcgdmFyaWFudCDmj5DljYfkuLogcmVhbCByb3V0Ze+8m+S7jiBtYWluIOS4reenu+mZpCB0aHJvd2F3YXkgcm91dGUg5ZKMIHN3aXRjaGVy44CCDQoNCuWujOaVtCB2YXJpYW50cyDpm4blkIjmmK8gcHJpbWFyeSBzb3VyY2XvvIzlupTov5vlhaUgdGhyb3dhd2F5IGJyYW5jaO+8jOiAjOS4jeaYr+Weg+Wcvuahtu+8m+eVmeWcqCBtYWluIGJyYW5jaCDnmoQgdmFyaWFudCBjb21wb25lbnRzIOWSjCBzd2l0Y2hlciDkvJrov4XpgJ/ohZDng4Llubbor6/lr7zkuIvkuIDkvY3or7vogIXjgIINCg0KIyMg5Y+N5qih5byPDQoNCi0gKipWYXJpYW50cyDlj6rlnKjpopzoibLmiJbmlofmoYjkuIrkuI3lkIzjgIIqKiDpgqPmmK8gdHdlYWvvvIzkuI3mmK8gcHJvdG90eXBl44CC55yf5q2j55qEIHZhcmlhbnRzIOS8muWcqOe7k+aehOS4iuS6kuebuOS4jeWQjOaEj+OAgg0KLSAqKlZhcmlhbnRzIOS5i+mXtOWFseS6q+WkquWkmuS7o+eggeOAgioqIOWFseS6qyBgPEhlYWRlcj5gIOWPr+S7pe+8m+WFseS6qyBgPExheW91dD5gIOS8muegtOWdj+ebrueahOOAguavj+S4qiB2YXJpYW50IOmDveW6lOivpeWPr+S7peaJlOaOiSBsYXlvdXTjgIINCi0gKirmioogdmFyaWFudHMg5o6l5Yiw55yf5a6eIG11dGF0aW9uc+OAgioqIFJlYWQtb25seSBwcm90b3R5cGVzIOayoemXrumimOOAguWmguaenOafkOS4qiB2YXJpYW50IOmcgOimgSBtdXRhdGXvvIzmjIflkJEgc3R1Yu+8m+mXrumimOaYryDigJx3aGF0IHNob3VsZCB0aGlzIGxvb2sgbGlrZeKAne+8jOS4jeaYryDigJxkb2VzIHRoZSBiYWNrZW5kIHdvcmvigJ3jgIINCi0gKirnm7TmjqXmioogcHJvdG90eXBlIOaPkOWNh+WIsCBwcm9kdWN0aW9u44CCKiogVmFyaWFudCBjb2RlIOaYr+WcqCBwcm90b3R5cGUgY29uc3RyYWludHMg5LiL5YaZ55qE77yI5pegIHRlc3Rz44CB5pyA5bCRIGVycm9yIGhhbmRsaW5n77yJ44CC5oqY6L+b55yf5a6e5a6e546w5pe26KaB6YeN5paw5q2j56Gu5a6e546w44CCDQo=
+# UI 原型
+
+在单一路由上生成**几种差异很大的 UI variations**，并通过浮动底栏切换。用户在浏览器里来回切换 variants，选中一个（或从每个里面偷一部分），然后把其余部分丢掉。
+
+如果问题是 logic/state，而不是东西应该长什么样，这是错误分支。使用 [LOGIC.md](LOGIC.md)。
+
+## 何时适合这个形状
+
+- "What should this page look like?"
+- "I want to see a few options for this dashboard before committing."
+- "Try a different layout for the settings screen."
+- 任何用户原本要花一天在脑子里比较三个模糊 mockups 的情况。
+
+## 两种 sub-shape：强烈优先 sub-shape A
+
+当 UI prototype **贴着应用其他部分运行**时会更容易判断：真实 header、真实 sidebar、真实 data、真实 density。一个独立的 throwaway route 是真空环境；每个 variant 单看都还行。只要有合理的现有页面可以承载 variants，默认选择 sub-shape A。只有 prototype 确实没有附近归宿时，才使用 sub-shape B。
+
+### Sub-shape A：调整现有页面（首选）
+
+路由已经存在。Variants 渲染在**同一路由**上，通过 `?variant=` URL search param gate。现有 data fetching、params、auth 都保留；只替换 rendering。这是默认选择，除非有明确理由不用。
+
+如果 prototype 的东西还没有页面，但*自然会存在于某个页面内部*（dashboard 新 section、settings screen 新 card、现有 flow 的新 step），仍然算 sub-shape A。把 variants mount 到 host page 内。
+
+### Sub-shape B：一个新页面（最后手段）
+
+只有被 prototype 的东西确实没有现有页面可放时才用，例如全新的顶层 surface，或无法合理嵌入任何地方的 flow。
+
+按照项目现有 routing convention 创建一个 **throwaway route**；不要发明新的顶层结构。命名要明显是 prototype（例如在 path 或 filename 中包含 `prototype`）。同样使用 `?variant=` pattern。
+
+在决定 sub-shape B 前 sanity-check：真的没有现有页面可以嵌入吗？空路由会隐藏 populated page 才能暴露的 design problems。
+
+两种 sub-shapes 都使用相同的浮动底栏。
+
+## 流程
+
+### 1. 陈述问题并选定 N
+
+默认做 **3 variants**。超过 5 个就不再是 radically different，而是 noise；最多 5 个。
+
+在 prototype 所在位置或文件顶部 comment 写一行计划：
+
+> "Three variants of the settings page, switchable via `?variant=`, on the existing `/settings` route."
+
+无论用户是否在旁边反馈，这都有效。
+
+### 2. 生成截然不同的 variants
+
+起草每个 variant，并要求它们满足：
+
+- 符合页面目的和可访问数据。
+- 符合项目 component library / styling system（TailwindCSS、shadcn、MUI、plain CSS 等）。
+- 有清晰 exported component name，例如 `VariantA`、`VariantB`、`VariantC`。
+
+Variants 必须**结构不同**：不同 layout、不同 information hierarchy、不同 primary affordance，而不只是颜色不同。三个稍微调过的 card grids 不是 UI prototype，是 wallpaper。如果两个 drafts 太像，明确要求 “do not use a card grid” 后重做其中一个。
+
+### 3. 把它们串联起来
+
+在路由上创建一个 switcher component：
+
+```tsx
+// pseudo-code, adapt to the project's framework
+const variant = searchParams.get('variant') ?? 'A';
+return (
+  <>
+    {variant === 'A' && <VariantA {...data} />}
+    {variant === 'B' && <VariantB {...data} />}
+    {variant === 'C' && <VariantC {...data} />}
+    <PrototypeSwitcher variants={['A','B','C']} current={variant} />
+  </>
+);
+```
+
+对 sub-shape A（existing page）：保留 switcher 上方所有 existing data fetching；只有 rendered subtree 随 variant 改变。
+
+对 sub-shape B（new page）：`/prototype/<name>` 下的 throwaway route mount 同一个 switcher。
+
+### 4. 构建浮动 switcher
+
+屏幕底部居中的 fixed-position 小 bar，包含三部分：
+
+- **Left arrow**：切到上一个 variant（循环）。
+- **Variant label**：显示当前 variant key；如果 variant export 了 name，也一起显示。例如 `B (Sidebar layout)`。
+- **Right arrow**：切到下一个 variant（循环）。
+
+Behaviour：
+
+- 点击 arrow 更新 URL search param（使用 framework router：Next 用 `router.replace`，React Router 用 `navigate` 等），让 variant 可分享且 reload-stable。
+- Keyboard：`←` 和 `→` arrow keys 也能切换。当 focus 在 `<input>`、`<textarea>` 或 `[contenteditable]` 内时不要拦截 arrow keys。
+- 视觉上要和页面区分开（例如 high-contrast pill、subtle shadow），让它明显不是被评估设计的一部分。
+- 在 production builds 中隐藏；用 `process.env.NODE_ENV !== 'production'` 或等价检查 gate，避免 stray prototype merge 把 bar 发给用户。
+
+把 switcher 放进单个 shared component，让两种 sub-shapes 都能复用。放在项目 shared UI 所在位置。
+
+### 5. 交给对方
+
+给出 URL（以及 `?variant=` keys）。用户会在方便时切换。最有价值的反馈通常是 **"I want the header from B with the sidebar from C"**，那才是他们真正想要的设计。
+
+### 6. 捕获答案并清理
+
+一旦某个 variant 胜出，capture answer（哪个胜出以及为什么），再按 [SKILL](SKILL.md) 描述的方式 capture prototype。把 winner 折进真实 code，其余内容移到 throwaway branch，不要进入 main：
+
+- **Sub-shape A**：把 winner 折进 existing page；从 main 中移除 losing variants 和 switcher。
+- **Sub-shape B**：把 winning variant 提升为 real route；从 main 中移除 throwaway route 和 switcher。
+
+完整 variants 集合是 primary source，应进入 throwaway branch，而不是垃圾桶；留在 main branch 的 variant components 和 switcher 会迅速腐烂并误导下一位读者。
+
+## 反模式
+
+- **Variants 只在颜色或文案上不同。** 那是 tweak，不是 prototype。真正的 variants 会在结构上互相不同意。
+- **Variants 之间共享太多代码。** 共享 `<Header>` 可以；共享 `<Layout>` 会破坏目的。每个 variant 都应该可以扔掉 layout。
+- **把 variants 接到真实 mutations。** Read-only prototypes 没问题。如果某个 variant 需要 mutate，指向 stub；问题是 “what should this look like”，不是 “does the backend work”。
+- **直接把 prototype 提升到 production。** Variant code 是在 prototype constraints 下写的（无 tests、最少 error handling）。折进真实实现时要重新正确实现。

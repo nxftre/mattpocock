@@ -1,1 +1,223 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaA0KIw0KIyBBIHdpemFyZCB3YWxrcyBhIGh1bWFuIHRocm91Z2ggYSBtYW51YWwgcHJvY2VkdXJlLCBzdGVwIGJ5IHN0ZXAuDQojIEdlbmVyYXRlZCBieSB0aGUgL3dpemFyZCBza2lsbC4NCiMNCiMgRXZlcnl0aGluZyBhYm92ZSB0aGUgIlNUQUdFUyIgbWFya2VyIGlzIHRoZSB3aXphcmQgbGlicmFyeTogZG8gbm90IGhhbmQtZWRpdA0KIyBpdC4gQXV0aG9yIHRoZSBwZXItc3RlcCBzdGFnZXMgYmVsb3cgdGhlIG1hcmtlci4NCg0Kc2V0IC1ldW8gcGlwZWZhaWwNCg0KIyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIANCiMgV2l6YXJkIGxpYnJhcnk6IGRlbGlnaHRmdWwsIGNvbnNpc3RlbnQgVVgsIGlkZW50aWNhbCBhY3Jvc3MgZXZlcnkgd2l6YXJkLg0KIyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIANCg0KaWYgW1sgLXQgMSBdXSAmJiBjb21tYW5kIC12IHRwdXQgPi9kZXYvbnVsbCAyPiYxICYmIFtbICIkKHRwdXQgY29sb3JzIDI+L2Rldi9udWxsIHx8IGVjaG8gMCkiIC1nZSA4IF1dOyB0aGVuDQogIEJPTEQ9JCh0cHV0IGJvbGQpOyBESU09JCh0cHV0IGRpbSk7IFJFU0VUPSQodHB1dCBzZ3IwKQ0KICBCTFVFPSQodHB1dCBzZXRhZiA0KTsgR1JFRU49JCh0cHV0IHNldGFmIDIpOyBZRUxMT1c9JCh0cHV0IHNldGFmIDMpDQplbHNlDQogIEJPTEQ9IiI7IERJTT0iIjsgUkVTRVQ9IiI7IEJMVUU9IiI7IEdSRUVOPSIiOyBZRUxMT1c9IiINCmZpDQoNCiMgQXV0aG9yIHNldHMgdGhpcyBhdCB0aGUgdG9wIG9mIHRoZSBzdGFnZXMgc2VjdGlvbi4NClRPVEFMX1NUQUdFUz0wDQoNCl9TVEFHRV9JTkRFWD0wDQpFTlZfRklMRT0iJHtFTlZfRklMRTotLmVudn0iDQpXUklUVEVOX0VOVj0oKSAgICAjIEtFWXMgd3JpdHRlbiB0byBFTlZfRklMRSB0aGlzIHJ1bg0KV1JJVFRFTl9TRUNSRVQ9KCkgIyBzZWNyZXQgTkFNRXMgc2V0IHRoaXMgcnVuDQpTS0lQUEVEPSgpICAgICAgICAjIHRoaW5ncyB3ZSBjb3VsZG4ndCBkbyAoZS5nLiBnaCBtaXNzaW5nKQ0KDQojIF9jbGVhciB3aXBlcyB0aGUgdGVybWluYWwgc28gb25seSB0aGUgY3VycmVudCBzdGVwIGlzIG9uIHNjcmVlbi4gTm8tb3Agd2hlbg0KIyBvdXRwdXQgaXNuJ3QgYSB0ZXJtaW5hbCwgc28gcGlwZWQgbG9ncyBzdGF5IHJlYWRhYmxlLg0KX2NsZWFyKCkgew0KICBbWyAtdCAxIF1dIHx8IHJldHVybiAwDQogIGlmIGNvbW1hbmQgLXYgdHB1dCA+L2Rldi9udWxsIDI+JjEgJiYgdHB1dCBjbGVhciAyPi9kZXYvbnVsbDsgdGhlbiByZXR1cm4gMDsgZmkNCiAgcHJpbnRmICdcMDMzWzJKXDAzM1szSlwwMzNbSCcNCn0NCg0KIyBiYW5uZXIgIlRpdGxlIiBzaG93cyB0aGUgb3BlbmluZyBmcmFtZTogd2hhdCB0aGlzIHdpemFyZCBkb2VzLg0KYmFubmVyKCkgew0KICBfY2xlYXINCiAgcHJpbnRmICdcbiVzJXMgICVzJXNcbicgIiRCT0xEIiAiJEJMVUUiICIkMSIgIiRSRVNFVCINCiAgcHJpbnRmICclcyAgJXMgc3RhZ2VzJXNcblxuJyAiJERJTSIgIiRUT1RBTF9TVEFHRVMiICIkUkVTRVQiDQogIHByaW50ZiAnJXMgIFlvdSBkcml2ZSB0aGUgYnJvd3NlcjsgdGhpcyB3aXphcmQgdGVsbHMgeW91IGV4YWN0bHkgd2hhdCB0byBkbyBhbmRcbicgIiRESU0iDQogIHByaW50ZiAnICBjYXB0dXJlcyB0aGUgdmFsdWVzIHlvdSBjb3B5IGJhY2suIFN0b3AgYW55IHRpbWUgd2l0aCBDdHJsLUMgYW5kIHJlLXJ1blxuJw0KICBwcmludGYgJyAgbGF0ZXIsIHNpbmNlIGl0IHJlbWVtYmVycyB2YWx1ZXMgYWxyZWFkeSBzYXZlZC4lc1xuJyAiJFJFU0VUIg0KICBwYXVzZSAiUmVhZHkgdG8gc3RhcnQ/Ig0KfQ0KDQojIHN0YWdlICJOYW1lIiBjbGVhcnMgdGhlIHNjcmVlbiwgdGhlbiBhbm5vdW5jZXMgYSBzdGFnZSBhbmQgc2hvd3MgcHJvZ3Jlc3MuDQojIENsZWFyaW5nIGtlZXBzIG9ubHkgdGhlIGN1cnJlbnQgc3RlcCBvbiBzY3JlZW4uDQpzdGFnZSgpIHsNCiAgX2NsZWFyDQogIF9TVEFHRV9JTkRFWD0kKChfU1RBR0VfSU5ERVggKyAxKSkNCiAgcHJpbnRmICdcbiVzJXPilrggU3RhZ2UgJXMvJXMgwrcgJXMlc1xuJyBcDQogICAgIiRCT0xEIiAiJEJMVUUiICIkX1NUQUdFX0lOREVYIiAiJFRPVEFMX1NUQUdFUyIgIiQxIiAiJFJFU0VUIg0KfQ0KDQojIHNheSAiLi4uIiBwcmludHMgYSBwbGFpbiBpbnN0cnVjdGlvbiBsaW5lLg0Kc2F5KCkgIHsgcHJpbnRmICcgICVzXG4nICIkMSI7IH0NCiMgc3RlcCAiLi4uIiBpcyBhIG51bWJlcmVkLWZlZWxpbmcgYWN0aW9uIHRoZSBodW1hbiB0YWtlcyBpbiB0aGUgYnJvd3Nlci4NCnN0ZXAoKSB7IHByaW50ZiAnICAlc+KAoiVzICVzXG4nICIkQkxVRSIgIiRSRVNFVCIgIiQxIjsgfQ0Kbm90ZSgpIHsgcHJpbnRmICcgICVzJXMlc1xuJyAiJERJTSIgIiQxIiAiJFJFU0VUIjsgfQ0Kd2FybigpIHsgcHJpbnRmICcgICVz4pqgICVzJXNcbicgIiRZRUxMT1ciICIkMSIgIiRSRVNFVCI7IH0NCg0KIyBvcGVuX3VybCBVUkwgb3BlbnMgaXQgaW4gdGhlIGh1bWFuJ3MgYnJvd3NlciwgY3Jvc3MtcGxhdGZvcm0gaW5jbC4gV1NMLg0Kb3Blbl91cmwoKSB7DQogIGxvY2FsIHVybD0iJDEiDQogIHByaW50ZiAnICAlc+KGlyBvcGVuaW5nJXMgJXNcbicgIiRHUkVFTiIgIiRSRVNFVCIgIiR1cmwiDQogIHsgaWYgICBjb21tYW5kIC12IHdzbHZpZXcgICAgID4vZGV2L251bGwgMj4mMTsgdGhlbiB3c2x2aWV3ICIkdXJsIg0KICAgIGVsaWYgY29tbWFuZCAtdiBleHBsb3Jlci5leGUgPi9kZXYvbnVsbCAyPiYxOyB0aGVuIGV4cGxvcmVyLmV4ZSAiJHVybCINCiAgICBlbGlmIGNvbW1hbmQgLXYgeGRnLW9wZW4gICAgPi9kZXYvbnVsbCAyPiYxOyB0aGVuIHhkZy1vcGVuICIkdXJsIg0KICAgIGVsaWYgY29tbWFuZCAtdiBvcGVuICAgICAgICA+L2Rldi9udWxsIDI+JjE7IHRoZW4gb3BlbiAiJHVybCINCiAgICBlbHNlIGZhbHNlOyBmaQ0KICB9ID4vZGV2L251bGwgMj4mMSB8fCB3YXJuICJjb3VsZG4ndCBvcGVuIGEgYnJvd3Nlciwgc28gdmlzaXQgaXQgbWFudWFsbHk6ICR1cmwiDQp9DQoNCiMgcGF1c2UgIm1zZyIgd2FpdHMgZm9yIHRoZSBodW1hbiB0byBjb25maXJtIHRoZXkndmUgZG9uZSB0aGUgbWFudWFsIHBhcnQuDQpwYXVzZSgpIHsNCiAgcHJpbnRmICcgICVzJXMlcyAnICIkRElNIiAiJHsxOi1QcmVzcyBFbnRlciB0byBjb250aW51ZX0iICIkUkVTRVQiDQogIHJlYWQgLXIgXyB8fCB0cnVlDQp9DQoNCiMgY29uZmlybSAicXVlc3Rpb24iIGlzIGEgeS9OIGdhdGU7IHJldHVybnMgc3VjY2VzcyBvbiB5ZXMuDQpjb25maXJtKCkgew0KICBsb2NhbCByZXBseT0iIg0KICBwcmludGYgJyAgJXM/ICVzIFt5L05dICcgIiRZRUxMT1ciICIkMSINCiAgcmVhZCAtciByZXBseSB8fCB0cnVlDQogIFtbICIkcmVwbHkiID1+IF5bWXldIF1dDQp9DQoNCiMgX2V4aXN0aW5nIEtFWTogY3VycmVudCB2YWx1ZSBvZiBLRVkgaW4gRU5WX0ZJTEUsIGlmIGFueSwgd2l0aCB3cml0ZV9lbnYncyBzaW5nbGUNCiMgcXVvdGVzIG9yIGEgcGxhaW4gZG90ZW52IGRvdWJsZS1xdW90ZWQgdmFsdWUgdW5kb25lLg0KX2V4aXN0aW5nKCkgew0KICBbWyAtZiAiJEVOVl9GSUxFIiBdXSB8fCByZXR1cm4gMQ0KICBsb2NhbCBsaW5lIHZhbHVlIHNxPSInXFwnJyI7IGxpbmU9JChncmVwIC1FICJeJHsxfT0iICIkRU5WX0ZJTEUiIHwgdGFpbCAtbjEpIHx8IHJldHVybiAxDQogIHZhbHVlPSIke2xpbmUjKj19Ig0KICBpZiBbWyAiJHZhbHVlIiA9PSBcJypcJyBdXTsgdGhlbiB2YWx1ZT0iJHt2YWx1ZToxOiR7I3ZhbHVlfS0yfSI7IHZhbHVlPSIke3ZhbHVlLy8iJHNxIi9cJ30iDQogIGVsaWYgW1sgIiR2YWx1ZSIgPT0gXCIqXCIgXV07IHRoZW4NCiAgICB2YWx1ZT0iJHt2YWx1ZToxOiR7I3ZhbHVlfS0yfSINCiAgICBbWyAiJHZhbHVlIiA9PSAqW1xcXCRcIl0qIF1dICYmIHJldHVybiAxICAgIyBlc2NhcGVzLCAkIG9yICI6IGNhbid0IGRlY29kZSBzYWZlbHk7IGFzayBhZ2Fpbg0KICBmaQ0KICBwcmludGYgJyVzJyAiJHZhbHVlIg0KfQ0KDQojIGFzayBLRVkgIlByb21wdCIgcmVhZHMgYSB2YWx1ZSBpbnRvICRLRVkuIE9mZmVycyB0aGUgZXhpc3RpbmcgLmVudiB2YWx1ZSBhcw0KIyBhIGRlZmF1bHQgb24gcmUtcnVucyAoRW50ZXIga2VlcHMgaXQpLiBWaXNpYmxlIGlucHV0IChub24tc2VjcmV0KSwgZWRpdGVkDQojIHdpdGggUmVhZGxpbmUuIEZhaWxzIGF0IEVPRiB3aXRoIG5vIGlucHV0Lg0KYXNrKCkgew0KICBsb2NhbCBrZXk9IiQxIiBwcm9tcHQ9IiQyIiBjdXJyZW50IGlucHV0IHM9JCdcMDAxJyBlPSQnXDAwMicgcCByYz0wDQogIGN1cnJlbnQ9JChfZXhpc3RpbmcgIiRrZXkiIHx8IHRydWUpDQogICMgUmVhZGxpbmUgbmVlZHMgdGhlIGNvbG91ciBjb2RlcyB3cmFwcGVkIGluIFwwMDEuLlwwMDIgdG8gcGxhY2UgdGhlIGN1cnNvci4NCiAgcD0iICAkcyRCT0xEJGUkcHJvbXB0JHMkUkVTRVQkZSAiDQogIFtbIC1uICIkY3VycmVudCIgXV0gJiYgcCs9IiRzJERJTSRlW0VudGVyIGtlZXBzIGN1cnJlbnRdJHMkUkVTRVQkZSAiDQogIHJlYWQgLWUgLXIgLXAgIiRwIiBpbnB1dCB8fCByYz0xDQogIGlmICgoIHJjICkpICYmIFtbIC16ICIkaW5wdXQiIF1dOyB0aGVuIHJldHVybiAxOyBmaQ0KICBbWyAteiAiJGlucHV0IiAmJiAtbiAiJGN1cnJlbnQiIF1dICYmIGlucHV0PSIkY3VycmVudCINCiAgcHJpbnRmIC12ICIka2V5IiAnJXMnICIkaW5wdXQiDQp9DQoNCiMgYXNrX3NlY3JldCBLRVkgIlByb21wdCIgaXMgbGlrZSBhc2ssIGJ1dCBpbnB1dCBpcyBoaWRkZW4uDQphc2tfc2VjcmV0KCkgew0KICBsb2NhbCBrZXk9IiQxIiBwcm9tcHQ9IiQyIiBjdXJyZW50IGlucHV0IHJjPTANCiAgY3VycmVudD0kKF9leGlzdGluZyAiJGtleSIgfHwgdHJ1ZSkNCiAgaWYgW1sgLW4gIiRjdXJyZW50IiBdXTsgdGhlbg0KICAgIHByaW50ZiAnICAlcyVzJXMgJXNbRW50ZXIga2VlcHMgY3VycmVudF0lcyAnICIkQk9MRCIgIiRwcm9tcHQiICIkUkVTRVQiICIkRElNIiAiJFJFU0VUIg0KICBlbHNlDQogICAgcHJpbnRmICcgICVzJXMlcyAnICIkQk9MRCIgIiRwcm9tcHQiICIkUkVTRVQiDQogIGZpDQogIHJlYWQgLXJzIGlucHV0IHx8IHJjPTENCiAgcHJpbnRmICdcbicNCiAgaWYgKCggcmMgKSkgJiYgW1sgLXogIiRpbnB1dCIgXV07IHRoZW4gcmV0dXJuIDE7IGZpDQogIFtbIC16ICIkaW5wdXQiICYmIC1uICIkY3VycmVudCIgXV0gJiYgaW5wdXQ9IiRjdXJyZW50Ig0KICBwcmludGYgLXYgIiRrZXkiICclcycgIiRpbnB1dCINCn0NCg0KIyB3cml0ZV9lbnYgS0VZIFZBTFVFIHVwc2VydHMgS0VZPSdWQUxVRScgaW50byBFTlZfRklMRSAocmVwbGFjZXMgYW55IGV4aXN0aW5nDQojIGxpbmUpIGFuZCBzZXRzICRLRVkuIElkZW1wb3RlbnQuIENyZWF0ZXMgRU5WX0ZJTEUgYXQgbW9kZSAwNjAwOyB3cml0ZXMgdGhyb3VnaA0KIyBhIHN5bWxpbmsgYW5kIGtlZXBzIGFuIGV4aXN0aW5nIGZpbGUncyBtb2RlLg0Kd3JpdGVfZW52KCkgew0KICBsb2NhbCBrZXk9IiQxIiB2YWx1ZT0iJDIiIHRtcCBzcT0iJ1xcJyciDQogIFtbIC1lICIkRU5WX0ZJTEUiIF1dIHx8ICh1bWFzayAwNzcgJiYgOiA+ICIkRU5WX0ZJTEUiKQ0KICB0bXA9JChta3RlbXApDQogIGdyZXAgLXZFICJeJHtrZXl9PSIgIiRFTlZfRklMRSIgPiAiJHRtcCIgfHwgdHJ1ZQ0KICBwcmludGYgIiVzPSclcydcbiIgIiRrZXkiICIke3ZhbHVlLy9cJy8kc3F9IiA+PiAiJHRtcCINCiAgY2F0ICIkdG1wIiA+ICIkRU5WX0ZJTEUiDQogIHJtIC1mICIkdG1wIg0KICBwcmludGYgLXYgIiRrZXkiICclcycgIiR2YWx1ZSINCiAgV1JJVFRFTl9FTlYrPSgiJGtleSIpDQogIHByaW50ZiAnICAlc+KckyB3cm90ZSVzICVzIOKGkiAlc1xuJyAiJEdSRUVOIiAiJFJFU0VUIiAiJGtleSIgIiRFTlZfRklMRSINCn0NCg0KIyBzZXRfc2VjcmV0IE5BTUUgVkFMVUUgc2V0cyBhIEdpdEh1YiBBY3Rpb25zIHJlcG8gc2VjcmV0IHZpYSBnaC4gRmFsbHMgYmFjaw0KIyB0byBhIHdhcm5pbmcgKGFuZCByZWNvcmRzIGl0KSBpZiBnaCBpcyB1bmF2YWlsYWJsZSBvciB1bmF1dGhlbnRpY2F0ZWQuDQpzZXRfc2VjcmV0KCkgew0KICBsb2NhbCBuYW1lPSIkMSIgdmFsdWU9IiQyIg0KICBpZiBjb21tYW5kIC12IGdoID4vZGV2L251bGwgMj4mMSAmJiBnaCBhdXRoIHN0YXR1cyA+L2Rldi9udWxsIDI+JjE7IHRoZW4NCiAgICBpZiBwcmludGYgJyVzJyAiJHZhbHVlIiB8IGdoIHNlY3JldCBzZXQgIiRuYW1lIiA+L2Rldi9udWxsIDI+JjE7IHRoZW4NCiAgICAgIFdSSVRURU5fU0VDUkVUKz0oIiRuYW1lIikNCiAgICAgIHByaW50ZiAnICAlc+KckyBzZXQlcyBHaXRIdWIgc2VjcmV0ICVzXG4nICIkR1JFRU4iICIkUkVTRVQiICIkbmFtZSINCiAgICAgIHJldHVybg0KICAgIGZpDQogIGZpDQogIFNLSVBQRUQrPSgiR2l0SHViIHNlY3JldCAkbmFtZSAoc2V0IGl0IG1hbnVhbGx5OiBnaCBzZWNyZXQgc2V0ICRuYW1lKSIpDQogIHdhcm4gInNraXBwZWQgR2l0SHViIHNlY3JldCAkbmFtZTogZ2ggbm90IHJlYWR5OyBzZXQgaXQgbGF0ZXIiDQp9DQoNCiMgc2V0X3ZhciBOQU1FIFZBTFVFIHNldHMgYSBHaXRIdWIgQWN0aW9ucyByZXBvIHZhcmlhYmxlIChub24tc2VjcmV0KS4NCnNldF92YXIoKSB7DQogIGxvY2FsIG5hbWU9IiQxIiB2YWx1ZT0iJDIiDQogIGlmIGNvbW1hbmQgLXYgZ2ggPi9kZXYvbnVsbCAyPiYxICYmIGdoIGF1dGggc3RhdHVzID4vZGV2L251bGwgMj4mMTsgdGhlbg0KICAgIGlmIGdoIHZhcmlhYmxlIHNldCAiJG5hbWUiIC0tYm9keSAiJHZhbHVlIiA+L2Rldi9udWxsIDI+JjE7IHRoZW4NCiAgICAgIHByaW50ZiAnICAlc+KckyBzZXQlcyBHaXRIdWIgdmFyaWFibGUgJXNcbicgIiRHUkVFTiIgIiRSRVNFVCIgIiRuYW1lIg0KICAgICAgcmV0dXJuDQogICAgZmkNCiAgZmkNCiAgU0tJUFBFRCs9KCJHaXRIdWIgdmFyaWFibGUgJG5hbWUiKQ0KICB3YXJuICJza2lwcGVkIEdpdEh1YiB2YXJpYWJsZSAkbmFtZSwgZ2ggbm90IHJlYWR5OyBzZXQgaXQgbGF0ZXIiDQp9DQoNCiMgZmluaXNoIGNsZWFycywgdGhlbiBzaG93cyBhIGNsb3Npbmcgc3VtbWFyeSBvZiBldmVyeXRoaW5nIGNvbmZpZ3VyZWQuDQpmaW5pc2goKSB7DQogIF9jbGVhcg0KICBwcmludGYgJ1xuJXMlcyAg4pyTIFNldHVwIGNvbXBsZXRlJXNcbicgIiRCT0xEIiAiJEdSRUVOIiAiJFJFU0VUIg0KICAoKCAkeyNXUklUVEVOX0VOVltAXX0gKSkgICAgJiYgbm90ZSAid3JvdGUgJHsjV1JJVFRFTl9FTlZbQF19IHZhbHVlKHMpIHRvICRFTlZfRklMRTogJHtXUklUVEVOX0VOVlsqXX0iDQogICgoICR7I1dSSVRURU5fU0VDUkVUW0BdfSApKSAmJiBub3RlICJzZXQgJHsjV1JJVFRFTl9TRUNSRVRbQF19IEdpdEh1YiBzZWNyZXQocyk6ICR7V1JJVFRFTl9TRUNSRVRbKl19Ig0KICBpZiAoKCAkeyNTS0lQUEVEW0BdfSApKTsgdGhlbg0KICAgIHByaW50ZiAnXG4nOyB3YXJuICJzdGlsbCB0byBkbyBieSBoYW5kOiINCiAgICBmb3IgcyBpbiAiJHtTS0lQUEVEW0BdfSI7IGRvIG5vdGUgIiAgLSAkcyI7IGRvbmUNCiAgZmkNCiAgcHJpbnRmICdcbicNCn0NCg0KIyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIANCiMgU1RBR0VTOiBhdXRob3IgdGhpcyBzZWN0aW9uLiBPbmUgc3RhZ2UoKSBwZXIgc3RlcCB0aGUgaHVtYW4gdGFrZXMuDQojIFJlcGxhY2UgdGhlIGV4YW1wbGUgYmVsb3cuIFNldCBUT1RBTF9TVEFHRVMgdG8gbWF0Y2ggdGhlIHN0YWdlcyB5b3Ugd3JpdGUuDQojIEtlZXAgZXZlcnkgc3RhZ2UgaW5zaWRlIHJ1bl93aXphcmQgYW5kIHRoZSBsYXN0IGxpbmUgYXMgaXM6IGJhc2ggdGhlbiBwYXJzZXMNCiMgdGhlIHdob2xlIGZpbGUgYmVmb3JlIHRoZSBmaXJzdCBwcm9tcHQsIHNvIGFuIGVkaXQgbWlkLXJ1biBjYW4ndCBicmVhayBpdC4NCiMg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSADQoNCnJ1bl93aXphcmQoKSB7DQoNClRPVEFMX1NUQUdFUz0xDQoNCmJhbm5lciAiU3RyaXBlIHNldHVwIg0KDQojIOKUgOKUgCBFeGFtcGxlIHN0YWdlOiByZXBsYWNlIHdpdGggeW91ciByZWFsIHN0ZXBzIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgA0Kc3RhZ2UgIlN0cmlwZTogQVBJIGtleXMiDQpzYXkgIldlJ2xsIGdyYWIgeW91ciBTdHJpcGUgdGVzdCBrZXlzIGFuZCBzdG9yZSB0aGVtIGZvciBsb2NhbCBkZXYgKyBDSS4iDQpvcGVuX3VybCAiaHR0cHM6Ly9kYXNoYm9hcmQuc3RyaXBlLmNvbS90ZXN0L2FwaWtleXMiDQpzdGVwICJPbiB0aGUgQVBJIGtleXMgcGFnZSwgY29weSB0aGUgUHVibGlzaGFibGUga2V5IChzdGFydHMgcGtfdGVzdF8pLiINCmFzayBTVFJJUEVfUFVCTElTSEFCTEVfS0VZICJQYXN0ZSB0aGUgcHVibGlzaGFibGUga2V5OiINCnN0ZXAgIkNsaWNrICdSZXZlYWwgdGVzdCBrZXknIG9uIHRoZSBTZWNyZXQga2V5IHJvdywgdGhlbiBjb3B5IGl0LiINCmFza19zZWNyZXQgU1RSSVBFX1NFQ1JFVF9LRVkgIlBhc3RlIHRoZSBzZWNyZXQga2V5OiINCndyaXRlX2VudiBTVFJJUEVfUFVCTElTSEFCTEVfS0VZICIkU1RSSVBFX1BVQkxJU0hBQkxFX0tFWSINCndyaXRlX2VudiBTVFJJUEVfU0VDUkVUX0tFWSAiJFNUUklQRV9TRUNSRVRfS0VZIg0Kc2V0X3NlY3JldCBTVFJJUEVfU0VDUkVUX0tFWSAiJFNUUklQRV9TRUNSRVRfS0VZIiAgICMgQ0kgbmVlZHMgdGhpcyBvbmUNCiMg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSADQoNCmZpbmlzaA0KfQ0KDQpydW5fd2l6YXJkICIkQCI7IGV4aXQNCg==
+#!/usr/bin/env bash
+#
+# A wizard walks a human through a manual procedure, step by step.
+# Generated by the /wizard skill.
+#
+# Everything above the "STAGES" marker is the wizard library: do not hand-edit
+# it. Author the per-step stages below the marker.
+
+set -euo pipefail
+
+# ──────────────────────────────────────────────────────────────────────────
+# Wizard library: delightful, consistent UX, identical across every wizard.
+# ──────────────────────────────────────────────────────────────────────────
+
+if [[ -t 1 ]] && command -v tput >/dev/null 2>&1 && [[ "$(tput colors 2>/dev/null || echo 0)" -ge 8 ]]; then
+  BOLD=$(tput bold); DIM=$(tput dim); RESET=$(tput sgr0)
+  BLUE=$(tput setaf 4); GREEN=$(tput setaf 2); YELLOW=$(tput setaf 3)
+else
+  BOLD=""; DIM=""; RESET=""; BLUE=""; GREEN=""; YELLOW=""
+fi
+
+# Author sets this at the top of the stages section.
+TOTAL_STAGES=0
+
+_STAGE_INDEX=0
+ENV_FILE="${ENV_FILE:-.env}"
+WRITTEN_ENV=()    # KEYs written to ENV_FILE this run
+WRITTEN_SECRET=() # secret NAMEs set this run
+SKIPPED=()        # things we couldn't do (e.g. gh missing)
+
+# _clear wipes the terminal so only the current step is on screen. No-op when
+# output isn't a terminal, so piped logs stay readable.
+_clear() {
+  [[ -t 1 ]] || return 0
+  if command -v tput >/dev/null 2>&1 && tput clear 2>/dev/null; then return 0; fi
+  printf '\033[2J\033[3J\033[H'
+}
+
+# banner "Title" shows the opening frame: what this wizard does.
+banner() {
+  _clear
+  printf '\n%s%s  %s%s\n' "$BOLD" "$BLUE" "$1" "$RESET"
+  printf '%s  %s stages%s\n\n' "$DIM" "$TOTAL_STAGES" "$RESET"
+  printf '%s  You drive the browser; this wizard tells you exactly what to do and\n' "$DIM"
+  printf '  captures the values you copy back. Stop any time with Ctrl-C and re-run\n'
+  printf '  later, since it remembers values already saved.%s\n' "$RESET"
+  pause "Ready to start?"
+}
+
+# stage "Name" clears the screen, then announces a stage and shows progress.
+# Clearing keeps only the current step on screen.
+stage() {
+  _clear
+  _STAGE_INDEX=$((_STAGE_INDEX + 1))
+  printf '\n%s%s▸ Stage %s/%s · %s%s\n' \
+    "$BOLD" "$BLUE" "$_STAGE_INDEX" "$TOTAL_STAGES" "$1" "$RESET"
+}
+
+# say "..." prints a plain instruction line.
+say()  { printf '  %s\n' "$1"; }
+# step "..." is a numbered-feeling action the human takes in the browser.
+step() { printf '  %s•%s %s\n' "$BLUE" "$RESET" "$1"; }
+note() { printf '  %s%s%s\n' "$DIM" "$1" "$RESET"; }
+warn() { printf '  %s⚠ %s%s\n' "$YELLOW" "$1" "$RESET"; }
+
+# open_url URL opens it in the human's browser, cross-platform incl. WSL.
+open_url() {
+  local url="$1"
+  printf '  %s↗ opening%s %s\n' "$GREEN" "$RESET" "$url"
+  { if   command -v wslview     >/dev/null 2>&1; then wslview "$url"
+    elif command -v explorer.exe >/dev/null 2>&1; then explorer.exe "$url"
+    elif command -v xdg-open    >/dev/null 2>&1; then xdg-open "$url"
+    elif command -v open        >/dev/null 2>&1; then open "$url"
+    else false; fi
+  } >/dev/null 2>&1 || warn "couldn't open a browser, so visit it manually: $url"
+}
+
+# pause "msg" waits for the human to confirm they've done the manual part.
+pause() {
+  printf '  %s%s%s ' "$DIM" "${1:-Press Enter to continue}" "$RESET"
+  read -r _ || true
+}
+
+# confirm "question" is a y/N gate; returns success on yes.
+confirm() {
+  local reply=""
+  printf '  %s? %s [y/N] ' "$YELLOW" "$1"
+  read -r reply || true
+  [[ "$reply" =~ ^[Yy] ]]
+}
+
+# _existing KEY: current value of KEY in ENV_FILE, if any, with write_env's single
+# quotes or a plain dotenv double-quoted value undone.
+_existing() {
+  [[ -f "$ENV_FILE" ]] || return 1
+  local line value sq="'\\''"; line=$(grep -E "^${1}=" "$ENV_FILE" | tail -n1) || return 1
+  value="${line#*=}"
+  if [[ "$value" == \'*\' ]]; then value="${value:1:${#value}-2}"; value="${value//"$sq"/\'}"
+  elif [[ "$value" == \"*\" ]]; then
+    value="${value:1:${#value}-2}"
+    [[ "$value" == *[\\\$\"]* ]] && return 1   # escapes, $ or ": can't decode safely; ask again
+  fi
+  printf '%s' "$value"
+}
+
+# ask KEY "Prompt" reads a value into $KEY. Offers the existing .env value as
+# a default on re-runs (Enter keeps it). Visible input (non-secret), edited
+# with Readline. Fails at EOF with no input.
+ask() {
+  local key="$1" prompt="$2" current input s=$'\001' e=$'\002' p rc=0
+  current=$(_existing "$key" || true)
+  # Readline needs the colour codes wrapped in \001..\002 to place the cursor.
+  p="  $s$BOLD$e$prompt$s$RESET$e "
+  [[ -n "$current" ]] && p+="$s$DIM$e[Enter keeps current]$s$RESET$e "
+  read -e -r -p "$p" input || rc=1
+  if (( rc )) && [[ -z "$input" ]]; then return 1; fi
+  [[ -z "$input" && -n "$current" ]] && input="$current"
+  printf -v "$key" '%s' "$input"
+}
+
+# ask_secret KEY "Prompt" is like ask, but input is hidden.
+ask_secret() {
+  local key="$1" prompt="$2" current input rc=0
+  current=$(_existing "$key" || true)
+  if [[ -n "$current" ]]; then
+    printf '  %s%s%s %s[Enter keeps current]%s ' "$BOLD" "$prompt" "$RESET" "$DIM" "$RESET"
+  else
+    printf '  %s%s%s ' "$BOLD" "$prompt" "$RESET"
+  fi
+  read -rs input || rc=1
+  printf '\n'
+  if (( rc )) && [[ -z "$input" ]]; then return 1; fi
+  [[ -z "$input" && -n "$current" ]] && input="$current"
+  printf -v "$key" '%s' "$input"
+}
+
+# write_env KEY VALUE upserts KEY='VALUE' into ENV_FILE (replaces any existing
+# line) and sets $KEY. Idempotent. Creates ENV_FILE at mode 0600; writes through
+# a symlink and keeps an existing file's mode.
+write_env() {
+  local key="$1" value="$2" tmp sq="'\\''"
+  [[ -e "$ENV_FILE" ]] || (umask 077 && : > "$ENV_FILE")
+  tmp=$(mktemp)
+  grep -vE "^${key}=" "$ENV_FILE" > "$tmp" || true
+  printf "%s='%s'\n" "$key" "${value//\'/$sq}" >> "$tmp"
+  cat "$tmp" > "$ENV_FILE"
+  rm -f "$tmp"
+  printf -v "$key" '%s' "$value"
+  WRITTEN_ENV+=("$key")
+  printf '  %s✓ wrote%s %s → %s\n' "$GREEN" "$RESET" "$key" "$ENV_FILE"
+}
+
+# set_secret NAME VALUE sets a GitHub Actions repo secret via gh. Falls back
+# to a warning (and records it) if gh is unavailable or unauthenticated.
+set_secret() {
+  local name="$1" value="$2"
+  if command -v gh >/dev/null 2>&1 && gh auth status >/dev/null 2>&1; then
+    if printf '%s' "$value" | gh secret set "$name" >/dev/null 2>&1; then
+      WRITTEN_SECRET+=("$name")
+      printf '  %s✓ set%s GitHub secret %s\n' "$GREEN" "$RESET" "$name"
+      return
+    fi
+  fi
+  SKIPPED+=("GitHub secret $name (set it manually: gh secret set $name)")
+  warn "skipped GitHub secret $name: gh not ready; set it later"
+}
+
+# set_var NAME VALUE sets a GitHub Actions repo variable (non-secret).
+set_var() {
+  local name="$1" value="$2"
+  if command -v gh >/dev/null 2>&1 && gh auth status >/dev/null 2>&1; then
+    if gh variable set "$name" --body "$value" >/dev/null 2>&1; then
+      printf '  %s✓ set%s GitHub variable %s\n' "$GREEN" "$RESET" "$name"
+      return
+    fi
+  fi
+  SKIPPED+=("GitHub variable $name")
+  warn "skipped GitHub variable $name, gh not ready; set it later"
+}
+
+# finish clears, then shows a closing summary of everything configured.
+finish() {
+  _clear
+  printf '\n%s%s  ✓ Setup complete%s\n' "$BOLD" "$GREEN" "$RESET"
+  (( ${#WRITTEN_ENV[@]} ))    && note "wrote ${#WRITTEN_ENV[@]} value(s) to $ENV_FILE: ${WRITTEN_ENV[*]}"
+  (( ${#WRITTEN_SECRET[@]} )) && note "set ${#WRITTEN_SECRET[@]} GitHub secret(s): ${WRITTEN_SECRET[*]}"
+  if (( ${#SKIPPED[@]} )); then
+    printf '\n'; warn "still to do by hand:"
+    for s in "${SKIPPED[@]}"; do note "  - $s"; done
+  fi
+  printf '\n'
+}
+
+# ──────────────────────────────────────────────────────────────────────────
+# STAGES: author this section. One stage() per step the human takes.
+# Replace the example below. Set TOTAL_STAGES to match the stages you write.
+# Keep every stage inside run_wizard and the last line as is: bash then parses
+# the whole file before the first prompt, so an edit mid-run can't break it.
+# ──────────────────────────────────────────────────────────────────────────
+
+run_wizard() {
+
+TOTAL_STAGES=1
+
+banner "Stripe setup"
+
+# ── Example stage: replace with your real steps ───────────────────────────
+stage "Stripe: API keys"
+say "We'll grab your Stripe test keys and store them for local dev + CI."
+open_url "https://dashboard.stripe.com/test/apikeys"
+step "On the API keys page, copy the Publishable key (starts pk_test_)."
+ask STRIPE_PUBLISHABLE_KEY "Paste the publishable key:"
+step "Click 'Reveal test key' on the Secret key row, then copy it."
+ask_secret STRIPE_SECRET_KEY "Paste the secret key:"
+write_env STRIPE_PUBLISHABLE_KEY "$STRIPE_PUBLISHABLE_KEY"
+write_env STRIPE_SECRET_KEY "$STRIPE_SECRET_KEY"
+set_secret STRIPE_SECRET_KEY "$STRIPE_SECRET_KEY"   # CI needs this one
+# ──────────────────────────────────────────────────────────────────────────
+
+finish
+}
+
+run_wizard "$@"; exit

@@ -1,1 +1,123 @@
-IyBIVE1MIOaKpeWRiuagvOW8jw0KDQpBcmNoaXRlY3R1cmUgcmV2aWV3IOa4suafk+S4uuWNleS4qiBzZWxmLWNvbnRhaW5lZCBIVE1MIGZpbGXvvIzlhpnliLAgT1MgdGVtcCBkaXJlY3RvcnnjgIJUYWlsd2luZCDlkowgTWVybWFpZCDpg73mnaXoh6ogQ0ROc+OAgk1lcm1haWQg5Y+v6Z2g5aSE55CGIGdyYXBoLXNoYXBlZCBkaWFncmFtc++8m+aJi+WGmSBkaXZzIOWSjCBpbmxpbmUgU1ZHIOabtOmAguWQiCBlZGl0b3JpYWwgdmlzdWFsc++8iG1hc3MgZGlhZ3JhbXPjgIFjcm9zcy1zZWN0aW9uc++8ieOAguS4pOiAhea3t+eUqO+8jOS4jeimgeaJgOacieWGheWuuemDveS+nei1liBNZXJtYWlk77yM5ZCm5YiZ5Lya5pi+5b6XIGdlbmVyaWPjgIINCg0KIyMg6ISa5omL5p62DQoNCmBgYGh0bWwNCjwhZG9jdHlwZSBodG1sPg0KPGh0bWwgbGFuZz0iZW4iPg0KICA8aGVhZD4NCiAgICA8bWV0YSBjaGFyc2V0PSJ1dGYtOCIgLz4NCiAgICA8dGl0bGU+QXJjaGl0ZWN0dXJlIHJldmlldyBmb3Ige3tyZXBvIG5hbWV9fTwvdGl0bGU+DQogICAgPHNjcmlwdCBzcmM9Imh0dHBzOi8vY2RuLnRhaWx3aW5kY3NzLmNvbSI+PC9zY3JpcHQ+DQogICAgPHNjcmlwdCB0eXBlPSJtb2R1bGUiPg0KICAgICAgaW1wb3J0IG1lcm1haWQgZnJvbSAiaHR0cHM6Ly9jZG4uanNkZWxpdnIubmV0L25wbS9tZXJtYWlkQDExL2Rpc3QvbWVybWFpZC5lc20ubWluLm1qcyI7DQogICAgICBtZXJtYWlkLmluaXRpYWxpemUoeyBzdGFydE9uTG9hZDogdHJ1ZSwgdGhlbWU6ICJuZXV0cmFsIiwgc2VjdXJpdHlMZXZlbDogImxvb3NlIiB9KTsNCiAgICA8L3NjcmlwdD4NCiAgICA8c3R5bGU+DQogICAgICAvKiBzbWFsbCBjdXN0b20gbGF5ZXIgZm9yIHRoaW5ncyBUYWlsd2luZCBkb2Vzbid0IGNvdmVyIGNsZWFubHk6DQogICAgICAgICBkYXNoZWQgc2VhbSBsaW5lcywgaGFuZC1kcmF3bi1mZWVsaW5nIGFycm93IGhlYWRzLCBldGMuICovDQogICAgICAuc2VhbSB7IHN0cm9rZS1kYXNoYXJyYXk6IDQgNDsgfQ0KICAgICAgLmxlYWsgeyBzdHJva2U6ICNkYzI2MjY7IH0NCiAgICAgIC5kZWVwIHsgYmFja2dyb3VuZDogbGluZWFyLWdyYWRpZW50KDEzNWRlZywgIzBmMTcyYSwgIzFlMjkzYik7IH0NCiAgICA8L3N0eWxlPg0KICA8L2hlYWQ+DQogIDxib2R5IGNsYXNzPSJiZy1zdG9uZS01MCB0ZXh0LXNsYXRlLTkwMCBmb250LXNhbnMiPg0KICAgIDxtYWluIGNsYXNzPSJtYXgtdy01eGwgbXgtYXV0byBweC02IHB5LTEyIHNwYWNlLXktMTIiPg0KICAgICAgPGhlYWRlcj4uLi48L2hlYWRlcj4NCiAgICAgIDxzZWN0aW9uIGlkPSJjYW5kaWRhdGVzIiBjbGFzcz0ic3BhY2UteS0xMCI+Li4uPC9zZWN0aW9uPg0KICAgICAgPHNlY3Rpb24gaWQ9InRvcC1yZWNvbW1lbmRhdGlvbiI+Li4uPC9zZWN0aW9uPg0KICAgIDwvbWFpbj4NCiAgPC9ib2R5Pg0KPC9odG1sPg0KYGBgDQoNCiMjIOmhteWktA0KDQpSZXBvIG5hbWXjgIFkYXRl77yM5Lul5Y+K57Sn5YeRIGxlZ2VuZO+8mnNvbGlkIGJveCA9IG1vZHVsZe+8jGRhc2hlZCBsaW5lID0gc2Vhbe+8jHJlZCBhcnJvdyA9IGxlYWthZ2XvvIx0aGljayBkYXJrIGJveCA9IGRlZXAgbW9kdWxl44CC5LiN6KaBIGludHJvZHVjdGlvbiBwYXJhZ3JhcGjvvIznm7TmjqXov5vlhaUgY2FuZGlkYXRlc+OAgg0KDQojIyDlgJnpgInpobnljaHniYcNCg0KRGlhZ3JhbXMg5om/5ouF5Li76KaB5L+h5oGv6YeP44CCUHJvc2Ug6KaB56iA55aP44CB55u055m977yM5bm26Ieq54S25L2/55SoIGAvY29kZWJhc2UtZGVzaWduYCBza2lsbCDkuK3nmoQgZ2xvc3NhcnkgdGVybXPjgIINCg0K5q+P5LiqIGNhbmRpZGF0ZSDmmK/kuIDkuKogYDxhcnRpY2xlPmDvvJoNCg0KLSAqKlRpdGxlKiogLSDnroDnn63vvIzlkb3lkI0gZGVlcGVuaW5n77yI5L6L5aaCICJDb2xsYXBzZSB0aGUgT3JkZXIgaW50YWtlIHBpcGVsaW5lIu+8ieOAgg0KLSAqKkJhZGdlIHJvdyoqIC0gcmVjb21tZW5kYXRpb24gc3RyZW5ndGjvvIhgU3Ryb25nYCA9IGVtZXJhbGTvvIxgV29ydGggZXhwbG9yaW5nYCA9IGFtYmVy77yMYFNwZWN1bGF0aXZlYCA9IHNsYXRl77yJ77yM5YaN5YqgIGRlcGVuZGVuY3kgY2F0ZWdvcnkgdGFn77yIYGluLXByb2Nlc3Ng44CBYGxvY2FsLXN1YnN0aXR1dGFibGVg44CBYHBvcnRzICYgYWRhcHRlcnNg44CBYG1vY2tg77yJ44CCDQotICoqRmlsZXMqKiAtIG1vbm9zcGFjZSBsaXN077yMYGZvbnQtbW9ubyB0ZXh0LXNtYOOAgg0KLSAqKkJlZm9yZSAvIEFmdGVyIGRpYWdyYW0qKiAtIOaguOW/g+WGheWuueOAguS4pOWIl+W5tuaOkuOAguingeS4i+aWuSBwYXR0ZXJuc+OAgg0KLSAqKlByb2JsZW0qKiAtIOS4gOWPpeivne+8jOivtOaYjuWTqumHjOeXm+OAgg0KLSAqKlNvbHV0aW9uKiogLSDkuIDlj6Xor53vvIzor7TmmI7ku4DkuYjkvJrmlLnlj5jjgIINCi0gKipXaW5zKiogLSBidWxsZXRz77yM5q+P5p2h5LiN6LaF6L+HIDYgd29yZHPvvIzkvovlpoIgIlRlc3RzIGhpdCBvbmUgaW50ZXJmYWNlIuOAgSJQcmljaW5nIGxvZ2ljIHN0b3BzIGxlYWtpbmci44CBIkRlbGV0ZSA0IHNoYWxsb3cgd3JhcHBlcnMi44CCDQotICoqQURSIGNhbGxvdXQqKu+8iOWmgumAgueUqO+8iS0gYW1iZXItdGludGVkIGJveCDkuK3kuIDooYzjgIINCg0K5LiN6KaB5YaZ5aSn5q616Kej6YeK44CC5aaC5p6cIGRpYWdyYW0g6ZyA6KaB5LiA5q616K+d5omN6IO95oeC77yM5bCx6YeN55S7IGRpYWdyYW3jgIINCg0KIyMg5Zu+6KGo5qih5byPDQoNCumAieaLqemAguWQiCBjYW5kaWRhdGUg55qEIHBhdHRlcm7vvIzlj6/ku6Xmt7fnlKjjgILkuI3opoHorqnmr4/kuKogZGlhZ3JhbSDpg73plb/lvpfkuIDmoLfvvJrlpJrmoLfmgKfmnKzouqvlsLHmmK/nm67nmoTnmoTkuIDpg6jliIbjgIINCg0KIyMjIE1lcm1haWQgZ3JhcGjvvIhkZXBlbmRlbmNpZXMgLyBjYWxsIGZsb3cg55qE5Li75Yqb77yJDQoNCuW9k+imgeihqOi+vueahOaYryAiWCBjYWxscyBZIGNhbGxzIFosIGFuZCBsb29rIGF0IHRoZSBtZXNzLiIg5pe277yM5L2/55SoIE1lcm1haWQgYGZsb3djaGFydGAg5oiWIGBncmFwaGDjgILmiorlroPljIXlnKggVGFpbHdpbmQtc3R5bGVkIGNhcmQg5Lit77yM5YWN5b6X5pi+5b6X5piv56Gs5aGe6L+b5p2l55qE44CC55SoIGBjbGFzc0RlZmAg5oqKIGxlYWthZ2UgZWRnZXMg5qCH57qi77yM5oqKIGRlZXAgbW9kdWxlIOagh+a3seiJsuOAglNlcXVlbmNlIGRpYWdyYW1zIOmAguWQiOihqOi+viAiYmVmb3JlOiA2IHJvdW5kLXRyaXBzOyBhZnRlcjogMSLjgIINCg0KYGBgaHRtbA0KPGRpdiBjbGFzcz0icm91bmRlZC1sZyBib3JkZXIgYm9yZGVyLXNsYXRlLTIwMCBiZy13aGl0ZSBwLTQiPg0KICA8cHJlIGNsYXNzPSJtZXJtYWlkIj4NCiAgICBmbG93Y2hhcnQgTFINCiAgICAgIEFbT3JkZXJIYW5kbGVyXSAtLT4gQltPcmRlclZhbGlkYXRvcl0NCiAgICAgIEIgLS0+IENbT3JkZXJSZXBvXQ0KICAgICAgQyAtLmxlYWsuLT4gRFtQcmljaW5nQ2xpZW50XQ0KICAgICAgY2xhc3NEZWYgbGVhayBzdHJva2U6I2RjMjYyNixzdHJva2Utd2lkdGg6MnB4Ow0KICAgICAgY2xhc3MgQyxEIGxlYWsNCiAgPC9wcmU+DQo8L2Rpdj4NCmBgYA0KDQojIyMg5omL57uY5pa55qGG5LiO566t5aS077yI5b2TIE1lcm1haWQg55qEIGxheW91dCDlpqjnoo3ooajovr7ml7bvvIkNCg0KTW9kdWxlcyDnlKjluKYgYm9yZGVyIOWSjCBsYWJlbCDnmoQgYDxkaXY+YO+8m2Fycm93cyDnlKjnu53lr7nlrprkvY3lnKggcmVsYXRpdmUgY29udGFpbmVyIOS4iueahCBpbmxpbmUgU1ZHIGA8bGluZT5gIOaIliBgPHBhdGg+YOOAguW9k+S9oOW4jOacmyAiYWZ0ZXIiIGRpYWdyYW0g5YOP5LiA5LiqIHRoaWNrLWJvcmRlcmVkIOeahCBkZWVwIG1vZHVsZeOAgWludGVybmFscyDngbDmmL7ml7bvvIzlsLHnlKjov5nnp43mlrnlvI/vvJpNZXJtYWlkIOaXoOazleS7peWQiOmAgueahOinhuinieWIhumHj+a4suafk+WHuumCo+enjeaViOaenOOAgg0KDQojIyMg5qiq5oiq6Z2i77yI6YCC5ZCIIGxheWVyZWQgc2hhbGxvd25lc3PvvIkNCg0K55So5rC05bmzIGJhbmRz77yIYGgtMTIgYm9yZGVyLWwtNGDvvInlsZXnpLrkuIDkuKogY2FsbCDnqb/ov4fnmoQgbGF5ZXJz44CCQmVmb3Jl77yaNiDkuKroloQgbGF5ZXJz77yM5q+P5Liq5Yeg5LmO5LiN5YGa5LqL44CCQWZ0ZXLvvJoxIOS4quWOmiBiYW5k77yM5qCH5rOoIGNvbnNvbGlkYXRlZCByZXNwb25zaWJpbGl0eeOAgg0KDQojIyMg5L2T6YeP5Zu+77yI6YCC5ZCI6KGo6L6+ICJpbnRlcmZhY2UgYXMgd2lkZSBhcyBpbXBsZW1lbnRhdGlvbiLvvIkNCg0K5q+P5LiqIG1vZHVsZSDkuKTkuKogcmVjdGFuZ2xlc++8muS4gOS4quS7o+ihqCBpbnRlcmZhY2Ugc3VyZmFjZSBhcmVh77yM5LiA5Liq5Luj6KGoIGltcGxlbWVudGF0aW9u44CCQmVmb3Jl77yaaW50ZXJmYWNlIHJlY3RhbmdsZSDlh6DkuY7lkowgaW1wbGVtZW50YXRpb24gcmVjdGFuZ2xlIOS4gOagt+mrmO+8iHNoYWxsb3fvvInjgIJBZnRlcu+8mmludGVyZmFjZSByZWN0YW5nbGUg55+u77yMaW1wbGVtZW50YXRpb24gcmVjdGFuZ2xlIOmrmO+8iGRlZXDvvInjgIINCg0KIyMjIOiwg+eUqOWbvuaUtuaLog0KDQpCZWZvcmXvvJrmioogZnVuY3Rpb24gY2FsbHMgdHJlZSDmuLLmn5PkuLogbmVzdGVkIGJveGVz44CCQWZ0ZXLvvJrmiorlkIzkuIDmo7UgdHJlZSBjb2xsYXBzZSDmiJDkuIDkuKogYm9477yM5YaF6YOoIGNhbGxzIOS7pSBmYWRlZCDnirbmgIHmmL7npLrjgIINCg0KIyMg5qC35byP5oyH5Y2XDQoNCi0gTGVhbiBlZGl0b3JpYWzvvIzkuI3opoEgY29ycG9yYXRlLWRhc2hib2FyZOOAgueVmei2syB3aGl0ZXNwYWNl44CCSGVhZGluZ3Mg5Y+v6YCJIHNlcmlm77yIYGZvbnQtc2VyaWZgIOS4jiBzdG9uZS9zbGF0ZSDlvojmkK3vvInjgIINCi0g6LCo5oWO55So6Imy77ya5LiA5LiqIGFjY2VudO+8iGVtZXJhbGQg5oiWIGluZGlnb++8ie+8jHJlZCDnlKjkuo4gbGVha2FnZe+8jGFtYmVyIOeUqOS6jiB3YXJuaW5nc+OAgg0KLSBEaWFncmFtcyDkv53mjIHnuqYgMzIwcHgg6auY77yM6K6pIGJlZm9yZS9hZnRlciDlubbmjpLml7bkuI3pnIDopoHmu5rliqjjgIINCi0gRGlhZ3JhbSDlhoUgbW9kdWxlIGxhYmVscyDkvb/nlKggYHRleHQteHMgdXBwZXJjYXNlIHRyYWNraW5nLXdpZGVyYO+8m+Wug+S7rOW6lOWDjyBzY2hlbWF0aWPvvIzkuI3lg48gVUnjgIINCi0g5ZSv5LiA6ISa5pys5pivIFRhaWx3aW5kIENETiDlkowgTWVybWFpZCBFU00gaW1wb3J044CC6Zmk5q2k5LmL5aSWIHJlcG9ydCDmmK8gc3RhdGlj77yb5LiN6KaBIGFwcCBjb2Rl77yM5LiN6KaBIE1lcm1haWQg6Ieq6Lqr5riy5p+T5Lul5aSW55qEIGludGVyYWN0aXZpdHnjgIINCg0KIyMg6aaW6YCJ5o6o6I2Q5Yy6DQoNCuS4gOS4quabtOWkp+eahCBjYXJk44CCQ2FuZGlkYXRlIG5hbWXjgIHkuIDlj6Xor53or7TmmI7kuLrku4DkuYjjgIHmjIflkJHor6UgY2FyZCDnmoQgYW5jaG9yIGxpbmvjgILku4XmraTogIzlt7LjgIINCg0KIyMg6K+t5rCUDQoNCuW5s+WunueahOivreiogO+8jOeugOa0ge+8m+S9hiBhcmNoaXRlY3R1cmFsIG5vdW5zIOWSjCB2ZXJicyDlv4XpobvmnaXoh6ogYC9jb2RlYmFzZS1kZXNpZ25gIHNraWxs44CC566A5rSB5LiN5piv5pyv6K+t5ryC56e755qE5YCf5Y+j44CCDQoNCioqVXNlIGV4YWN0bHk6KiogbW9kdWxlLCBpbnRlcmZhY2UsIGltcGxlbWVudGF0aW9uLCBkZXB0aCwgZGVlcCwgc2hhbGxvdywgc2VhbSwgYWRhcHRlciwgbGV2ZXJhZ2UsIGxvY2FsaXR5Lg0KDQoqKk5ldmVyIHN1YnN0aXR1dGU6KiogY29tcG9uZW50LCBzZXJ2aWNlLCB1bml077yI5b2T5L2g5oyHIG1vZHVsZSDml7bvvInvvJtBUEksIHNpZ25hdHVyZe+8iOW9k+S9oOaMhyBpbnRlcmZhY2Ug5pe277yJ77ybYm91bmRhcnnvvIjlvZPkvaDmjIcgc2VhbSDml7bvvInvvJtsYXllciwgd3JhcHBlcu+8iOW9k+S9oOaMhyBtb2R1bGUg5pe277yJ44CCDQoNCuWQiOmAgueahOaOqui+nu+8mg0KDQotICJPcmRlciBpbnRha2UgbW9kdWxlIGlzIHNoYWxsb3cgLSBpbnRlcmZhY2UgbmVhcmx5IG1hdGNoZXMgdGhlIGltcGxlbWVudGF0aW9uLiINCi0gIlByaWNpbmcgbGVha3MgYWNyb3NzIHRoZSBzZWFtLiINCi0gIkRlZXBlbjogb25lIGludGVyZmFjZSwgb25lIHBsYWNlIHRvIHRlc3QuIg0KLSAiVHdvIGFkYXB0ZXJzIGp1c3RpZnkgdGhlIHNlYW06IEhUVFAgaW4gcHJvZCwgaW4tbWVtb3J5IGluIHRlc3RzLiINCg0KKipXaW5zIGJ1bGxldHMqKiDopoHnlKggZ2xvc3NhcnkgdGVybXMg5ZG95ZCN5pS255uK77yaKiJsb2NhbGl0eTogYnVncyBjb25jZW50cmF0ZSBpbiBvbmUgbW9kdWxlIirjgIEqImxldmVyYWdlOiBvbmUgaW50ZXJmYWNlLCBOIGNhbGwgc2l0ZXMiKuOAgSoiaW50ZXJmYWNlIHNocmlua3M7IGltcGxlbWVudGF0aW9uIGFic29yYnMgdGhlIHdyYXBwZXJzIirjgILkuI3opoHlhpkgKiJlYXNpZXIgdG8gbWFpbnRhaW4iKiDmiJYgKiJjbGVhbmVyIGNvZGUiKu+8m+i/meS6m+ivjeS4jeWcqCBnbG9zc2FyeSDkuK3vvIzkuI3og73mjKPliLDoh6rlt7HnmoTkvY3nva7jgIINCg0K5LiN6KaBIGhlZGdpbmfvvIzkuI3opoEgdGhyb2F0LWNsZWFyaW5n77yM5LiN6KaBICJpdCdzIHdvcnRoIG5vdGluZyB0aGF0Li4uIuOAguS4gOWPpeivneWmguaenOiDveWPmCBidWxsZXTvvIzlsLHlj5ggYnVsbGV044CC5LiA5LiqIGJ1bGxldCDlpoLmnpzog73liKDvvIzlsLHliKDjgILkuIDkuKogdGVybSDkuI3lnKggYC9jb2RlYmFzZS1kZXNpZ25gIGdsb3NzYXJ5IOS4re+8jOWwseWFiOaJviBnbG9zc2FyeSDph4znmoTor43vvIzogIzkuI3mmK/lj5HmmI7mlrDor43jgIINCg==
+# HTML 报告格式
+
+Architecture review 渲染为单个 self-contained HTML file，写到 OS temp directory。Tailwind 和 Mermaid 都来自 CDNs。Mermaid 可靠处理 graph-shaped diagrams；手写 divs 和 inline SVG 更适合 editorial visuals（mass diagrams、cross-sections）。两者混用，不要所有内容都依赖 Mermaid，否则会显得 generic。
+
+## 脚手架
+
+```html
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Architecture review for {{repo name}}</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="module">
+      import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+      mermaid.initialize({ startOnLoad: true, theme: "neutral", securityLevel: "loose" });
+    </script>
+    <style>
+      /* small custom layer for things Tailwind doesn't cover cleanly:
+         dashed seam lines, hand-drawn-feeling arrow heads, etc. */
+      .seam { stroke-dasharray: 4 4; }
+      .leak { stroke: #dc2626; }
+      .deep { background: linear-gradient(135deg, #0f172a, #1e293b); }
+    </style>
+  </head>
+  <body class="bg-stone-50 text-slate-900 font-sans">
+    <main class="max-w-5xl mx-auto px-6 py-12 space-y-12">
+      <header>...</header>
+      <section id="candidates" class="space-y-10">...</section>
+      <section id="top-recommendation">...</section>
+    </main>
+  </body>
+</html>
+```
+
+## 页头
+
+Repo name、date，以及紧凑 legend：solid box = module，dashed line = seam，red arrow = leakage，thick dark box = deep module。不要 introduction paragraph，直接进入 candidates。
+
+## 候选项卡片
+
+Diagrams 承担主要信息量。Prose 要稀疏、直白，并自然使用 `/codebase-design` skill 中的 glossary terms。
+
+每个 candidate 是一个 `<article>`：
+
+- **Title** - 简短，命名 deepening（例如 "Collapse the Order intake pipeline"）。
+- **Badge row** - recommendation strength（`Strong` = emerald，`Worth exploring` = amber，`Speculative` = slate），再加 dependency category tag（`in-process`、`local-substitutable`、`ports & adapters`、`mock`）。
+- **Files** - monospace list，`font-mono text-sm`。
+- **Before / After diagram** - 核心内容。两列并排。见下方 patterns。
+- **Problem** - 一句话，说明哪里痛。
+- **Solution** - 一句话，说明什么会改变。
+- **Wins** - bullets，每条不超过 6 words，例如 "Tests hit one interface"、"Pricing logic stops leaking"、"Delete 4 shallow wrappers"。
+- **ADR callout**（如适用）- amber-tinted box 中一行。
+
+不要写大段解释。如果 diagram 需要一段话才能懂，就重画 diagram。
+
+## 图表模式
+
+选择适合 candidate 的 pattern，可以混用。不要让每个 diagram 都长得一样：多样性本身就是目的的一部分。
+
+### Mermaid graph（dependencies / call flow 的主力）
+
+当要表达的是 "X calls Y calls Z, and look at the mess." 时，使用 Mermaid `flowchart` 或 `graph`。把它包在 Tailwind-styled card 中，免得显得是硬塞进来的。用 `classDef` 把 leakage edges 标红，把 deep module 标深色。Sequence diagrams 适合表达 "before: 6 round-trips; after: 1"。
+
+```html
+<div class="rounded-lg border border-slate-200 bg-white p-4">
+  <pre class="mermaid">
+    flowchart LR
+      A[OrderHandler] --> B[OrderValidator]
+      B --> C[OrderRepo]
+      C -.leak.-> D[PricingClient]
+      classDef leak stroke:#dc2626,stroke-width:2px;
+      class C,D leak
+  </pre>
+</div>
+```
+
+### 手绘方框与箭头（当 Mermaid 的 layout 妨碍表达时）
+
+Modules 用带 border 和 label 的 `<div>`；arrows 用绝对定位在 relative container 上的 inline SVG `<line>` 或 `<path>`。当你希望 "after" diagram 像一个 thick-bordered 的 deep module、internals 灰显时，就用这种方式：Mermaid 无法以合适的视觉分量渲染出那种效果。
+
+### 横截面（适合 layered shallowness）
+
+用水平 bands（`h-12 border-l-4`）展示一个 call 穿过的 layers。Before：6 个薄 layers，每个几乎不做事。After：1 个厚 band，标注 consolidated responsibility。
+
+### 体量图（适合表达 "interface as wide as implementation"）
+
+每个 module 两个 rectangles：一个代表 interface surface area，一个代表 implementation。Before：interface rectangle 几乎和 implementation rectangle 一样高（shallow）。After：interface rectangle 矮，implementation rectangle 高（deep）。
+
+### 调用图收拢
+
+Before：把 function calls tree 渲染为 nested boxes。After：把同一棵 tree collapse 成一个 box，内部 calls 以 faded 状态显示。
+
+## 样式指南
+
+- Lean editorial，不要 corporate-dashboard。留足 whitespace。Headings 可选 serif（`font-serif` 与 stone/slate 很搭）。
+- 谨慎用色：一个 accent（emerald 或 indigo），red 用于 leakage，amber 用于 warnings。
+- Diagrams 保持约 320px 高，让 before/after 并排时不需要滚动。
+- Diagram 内 module labels 使用 `text-xs uppercase tracking-wider`；它们应像 schematic，不像 UI。
+- 唯一脚本是 Tailwind CDN 和 Mermaid ESM import。除此之外 report 是 static；不要 app code，不要 Mermaid 自身渲染以外的 interactivity。
+
+## 首选推荐区
+
+一个更大的 card。Candidate name、一句话说明为什么、指向该 card 的 anchor link。仅此而已。
+
+## 语气
+
+平实的语言，简洁；但 architectural nouns 和 verbs 必须来自 `/codebase-design` skill。简洁不是术语漂移的借口。
+
+**Use exactly:** module, interface, implementation, depth, deep, shallow, seam, adapter, leverage, locality.
+
+**Never substitute:** component, service, unit（当你指 module 时）；API, signature（当你指 interface 时）；boundary（当你指 seam 时）；layer, wrapper（当你指 module 时）。
+
+合适的措辞：
+
+- "Order intake module is shallow - interface nearly matches the implementation."
+- "Pricing leaks across the seam."
+- "Deepen: one interface, one place to test."
+- "Two adapters justify the seam: HTTP in prod, in-memory in tests."
+
+**Wins bullets** 要用 glossary terms 命名收益：*"locality: bugs concentrate in one module"*、*"leverage: one interface, N call sites"*、*"interface shrinks; implementation absorbs the wrappers"*。不要写 *"easier to maintain"* 或 *"cleaner code"*；这些词不在 glossary 中，不能挣到自己的位置。
+
+不要 hedging，不要 throat-clearing，不要 "it's worth noting that..."。一句话如果能变 bullet，就变 bullet。一个 bullet 如果能删，就删。一个 term 不在 `/codebase-design` glossary 中，就先找 glossary 里的词，而不是发明新词。

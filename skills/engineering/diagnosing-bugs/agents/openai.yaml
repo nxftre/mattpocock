@@ -1,1 +1,3 @@
-aW50ZXJmYWNlOg0KICBkaXNwbGF5X25hbWU6ICJEaWFnbm9zaW5nIEJ1Z3MiDQogIHNob3J0X2Rlc2NyaXB0aW9uOiAi6K+K5pat5qOY5omL57y66Zm35ZKM5Zue6YCAIg0K
+interface:
+  display_name: "Diagnosing Bugs"
+  short_description: "诊断棘手缺陷和回退"

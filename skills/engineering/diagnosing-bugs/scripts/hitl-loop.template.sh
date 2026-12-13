@@ -1,1 +1,44 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaA0KIyBIdW1hbi1pbi10aGUtbG9vcCByZXByb2R1Y3Rpb24gbG9vcC4NCiMgQ29weSB0aGlzIGZpbGUsIGVkaXQgdGhlIHN0ZXBzIGJlbG93LCBhbmQgcnVuIGl0Lg0KIyBUaGUgYWdlbnQgcnVucyB0aGUgc2NyaXB0OyB0aGUgdXNlciBmb2xsb3dzIHByb21wdHMgaW4gdGhlaXIgdGVybWluYWwuDQojDQojIFVzYWdlOg0KIyAgIGJhc2ggaGl0bC1sb29wLnRlbXBsYXRlLnNoDQojDQojIFR3byBoZWxwZXJzOg0KIyAgIHN0ZXAgIjxpbnN0cnVjdGlvbj4iICAgICAgICAgIC0+IHNob3cgaW5zdHJ1Y3Rpb24sIHdhaXQgZm9yIEVudGVyDQojICAgY2FwdHVyZSBWQVIgIjxxdWVzdGlvbj4iICAgICAgLT4gc2hvdyBxdWVzdGlvbiwgcmVhZCByZXNwb25zZSBpbnRvIFZBUg0KIw0KIyBBdCB0aGUgZW5kLCBjYXB0dXJlZCB2YWx1ZXMgYXJlIHByaW50ZWQgYXMgS0VZPVZBTFVFIGZvciB0aGUgYWdlbnQgdG8gcGFyc2UuDQojDQojIGBjYXB0dXJlYCBwcmludHMgaXRzIHZhbHVlIGJhY2sgdG8gdGhlIHRlcm1pbmFsLCB3aGVyZSB0aGUgYWdlbnQgcmVhZHMgaXQsDQojIHNvIGNhcHR1cmUgb2JzZXJ2YXRpb25zLCBhbmQgbGVhdmUgc2lnbmluZyBpbiB0byB0aGUgdXNlciBhcyBhIGBzdGVwYC4NCg0Kc2V0IC1ldW8gcGlwZWZhaWwNCg0Kc3RlcCgpIHsNCiAgcHJpbnRmICdcbj4+PiAlc1xuJyAiJDEiDQogIHJlYWQgLXIgLXAgIiAgICBbRW50ZXIgd2hlbiBkb25lXSAiIF8NCn0NCg0KY2FwdHVyZSgpIHsNCiAgbG9jYWwgdmFyPSIkMSIgcXVlc3Rpb249IiQyIiBhbnN3ZXINCiAgcHJpbnRmICdcbj4+PiAlc1xuJyAiJHF1ZXN0aW9uIg0KICByZWFkIC1yIC1wICIgICAgPiAiIGFuc3dlcg0KICBwcmludGYgLXYgIiR2YXIiICclcycgIiRhbnN3ZXIiDQp9DQoNCiMgLS0tIGVkaXQgYmVsb3cgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQoNCnN0ZXAgIk9wZW4gdGhlIGFwcCBhdCBodHRwOi8vbG9jYWxob3N0OjMwMDAgYW5kIHNpZ24gaW4uIg0KDQpjYXB0dXJlIEVSUk9SRUQgIkNsaWNrIHRoZSAnRXhwb3J0JyBidXR0b24uIERpZCBpdCB0aHJvdyBhbiBlcnJvcj8gKHkvbikiDQoNCmNhcHR1cmUgRVJST1JfTVNHICJQYXN0ZSB0aGUgZXJyb3IgbWVzc2FnZSAob3IgJ25vbmUnKToiDQoNCiMgLS0tIGVkaXQgYWJvdmUgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tDQoNCnByaW50ZiAnXG4tLS0gQ2FwdHVyZWQgLS0tXG4nDQpwcmludGYgJ0VSUk9SRUQ9JXNcbicgIiRFUlJPUkVEIg0KcHJpbnRmICdFUlJPUl9NU0c9JXNcbicgIiRFUlJPUl9NU0ciDQo=
+#!/usr/bin/env bash
+# Human-in-the-loop reproduction loop.
+# Copy this file, edit the steps below, and run it.
+# The agent runs the script; the user follows prompts in their terminal.
+#
+# Usage:
+#   bash hitl-loop.template.sh
+#
+# Two helpers:
+#   step "<instruction>"          -> show instruction, wait for Enter
+#   capture VAR "<question>"      -> show question, read response into VAR
+#
+# At the end, captured values are printed as KEY=VALUE for the agent to parse.
+#
+# `capture` prints its value back to the terminal, where the agent reads it,
+# so capture observations, and leave signing in to the user as a `step`.
+
+set -euo pipefail
+
+step() {
+  printf '\n>>> %s\n' "$1"
+  read -r -p "    [Enter when done] " _
+}
+
+capture() {
+  local var="$1" question="$2" answer
+  printf '\n>>> %s\n' "$question"
+  read -r -p "    > " answer
+  printf -v "$var" '%s' "$answer"
+}
+
+# --- edit below ---------------------------------------------------------
+
+step "Open the app at http://localhost:3000 and sign in."
+
+capture ERRORED "Click the 'Export' button. Did it throw an error? (y/n)"
+
+capture ERROR_MSG "Paste the error message (or 'none'):"
+
+# --- edit above ---------------------------------------------------------
+
+printf '\n--- Captured ---\n'
+printf 'ERRORED=%s\n' "$ERRORED"
+printf 'ERROR_MSG=%s\n' "$ERROR_MSG"

@@ -1,1 +1,3 @@
-aW50ZXJmYWNlOg0KICBkaXNwbGF5X25hbWU6ICJDb2RlYmFzZSBEZXNpZ24iDQogIHNob3J0X2Rlc2NyaXB0aW9uOiAi55So5LqOIGRlZXAtbW9kdWxlIOiuvuiuoeeahOivjeaxhyINCg==
+interface:
+  display_name: "Codebase Design"
+  short_description: "用于 deep-module 设计的词汇"

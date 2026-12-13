@@ -1,1 +1,95 @@
-Ly8gQHRzLWNoZWNrDQovLyBEZWVwLW1vZHVsZSBlbmZvcmNlbWVudCBmb3IgZGVwZW5kZW5jeS1jcnVpc2VyLg0KLy8NCi8vIEVhY2ggcGFja2FnZSB1bmRlciB0aGUgcGFja2FnZXMgcm9vdCBpcyBhIERFRVAgTU9EVUxFOiBhIGxvdCBvZiBiZWhhdmlvdXINCi8vIGJlaGluZCBhIHNtYWxsIGludGVyZmFjZS4gQSBwYWNrYWdlJ3MgUFVCTElDIFNVUkZBQ0UgaXMgaXRzIEVOVFJZIFBPSU5UUyDigJQNCi8vIHRoZSBmaWxlcyBhdCB0aGUgcGFja2FnZSByb290LiBJbXBsZW1lbnRhdGlvbiBsaXZlcyBpbiBTVUJGT0xERVJTIGFuZCBpcw0KLy8gcHJpdmF0ZSDigJQgYnkgY29udmVudGlvbiBgbGliL2AgZm9yIGltcGxlbWVudGF0aW9uIGFuZCBgdGVzdHMvYCBmb3IgdGVzdHMsDQovLyB0aG91Z2ggYW55IHN1YmZvbGRlciBpcyBwcml2YXRlLiBBIHBhY2thZ2UgbWF5IGV4cG9zZSBzZXZlcmFsIHNtYWxsIGVudHJ5DQovLyBwb2ludHMgKGluZGV4LnRzLCBjbGllbnQudHMsIHNlcnZlci50cywg4oCmKSDigJQgcHJlZmVyIHRoYXQgb3ZlciBvbmUgZ2lhbnQNCi8vIGJhcnJlbCBpbmRleC4NCi8vDQovLyBUaGUgb25seSB0aGluZyB5b3Ugc2hvdWxkIGV2ZXIgbmVlZCB0byBlZGl0IGhlcmUgaXMgUEFDS0FHRVNfUk9PVC4NCg0KLyoqIFdoZXJlIHBhY2thZ2VzIGxpdmUuIE9uZSBpbW1lZGlhdGUgY2hpbGQgZGlyIHBlciBwYWNrYWdlIChmbGF0LCBubyBuZXN0aW5nKS4gKi8NCmNvbnN0IFBBQ0tBR0VTX1JPT1QgPSAic3JjL3BhY2thZ2VzIjsNCg0KLy8gLS0tIGRlcml2ZWQgcGF0dGVybnMgKG5vIG5lZWQgdG8gZWRpdCkgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQ0KY29uc3QgUiA9IFBBQ0tBR0VTX1JPT1Q7DQovKioNCiAqIEEgcGFja2FnZSdzIHByaXZhdGUgaW50ZXJuYWxzOiBhbnl0aGluZyBuZXN0ZWQgaW5zaWRlIGEgcGFja2FnZSBzdWJmb2xkZXIuDQogKiBUaGUgcGFja2FnZSdzIHJvb3QgZmlsZXMgYXJlIGl0cyBlbnRyeSBwb2ludHMgYW5kIGFyZSBOT1QgbWF0Y2hlZCBoZXJlIOKAlA0KICogdGhleSBzdGF5IGltcG9ydGFibGUgZnJvbSBvdXRzaWRlLg0KICovDQpjb25zdCBQQUNLQUdFX0lOVEVSTkFMUyA9IGBeJHtSfS9bXi9dKy9bXi9dKy9gOw0KDQovKiogQHR5cGUge2ltcG9ydCgnZGVwZW5kZW5jeS1jcnVpc2VyJykuSUNvbmZpZ3VyYXRpb259ICovDQptb2R1bGUuZXhwb3J0cyA9IHsNCiAgZm9yYmlkZGVuOiBbDQogICAgew0KICAgICAgbmFtZTogImVudHJ5cG9pbnQtYm91bmRhcnktZnJvbS1hcHAiLA0KICAgICAgY29tbWVudDoNCiAgICAgICAgIkFwcC9yb290IGNvZGUgbWF5IGltcG9ydCBhIHBhY2thZ2UncyBlbnRyeSBwb2ludHMgKGl0cyByb290IGZpbGVzKSwgYnV0IG5vdGhpbmcgaW5zaWRlIGl0cyBzdWJmb2xkZXJzLiIsDQogICAgICBzZXZlcml0eTogImVycm9yIiwNCiAgICAgIGZyb206IHsgcGF0aE5vdDogYF4ke1J9L2AgfSwgLy8gaW1wb3J0ZXIgaXMgTk9UIGluc2lkZSBhbnkgcGFja2FnZQ0KICAgICAgdG86IHsgcGF0aDogUEFDS0FHRV9JTlRFUk5BTFMgfSwNCiAgICB9LA0KICAgIHsNCiAgICAgIG5hbWU6ICJlbnRyeXBvaW50LWJvdW5kYXJ5LWFjcm9zcy1wYWNrYWdlcyIsDQogICAgICBjb21tZW50Og0KICAgICAgICAiQSBwYWNrYWdlJ3Mgb3duIGZpbGVzIGltcG9ydCBlYWNoIG90aGVyIGZyZWVseSwgYnV0IG1heSByZWFjaCBPVEhFUiBwYWNrYWdlcyBvbmx5IHRocm91Z2ggdGhlaXIgZW50cnkgcG9pbnRzIOKAlCBuZXZlciB0aGVpciBpbnRlcm5hbHMuIiwNCiAgICAgIHNldmVyaXR5OiAiZXJyb3IiLA0KICAgICAgLy8gaW1wb3J0ZXIgaXMgaW5zaWRlIGEgcGFja2FnZSAoJDEpLCBidXQgaXMgbm90IGEgdGVzdCBmaWxlDQogICAgICBmcm9tOiB7IHBhdGg6IGBeJHtSfS8oW14vXSspL2AsIHBhdGhOb3Q6IGBeJHtSfS9bXi9dKy90ZXN0cy9gIH0sDQogICAgICB0bzogew0KICAgICAgICBwYXRoOiBQQUNLQUdFX0lOVEVSTkFMUywNCiAgICAgICAgcGF0aE5vdDogYF4ke1J9LyQxL2AsIC8vIHNhbWUgcGFja2FnZSDihpIgaW50cmEtcGFja2FnZSBmcmVlZG9tDQogICAgICB9LA0KICAgIH0sDQogICAgew0KICAgICAgbmFtZTogInRlc3RzLXRocm91Z2gtZW50cnlwb2ludHMiLA0KICAgICAgY29tbWVudDoNCiAgICAgICAgIkEgcGFja2FnZSdzIHRlc3RzIGV4ZXJjaXNlIGl0IHRocm91Z2ggaXRzIGVudHJ5IHBvaW50cyBsaWtlIGV2ZXJ5b25lIGVsc2U6IHRoZXkgbWF5IGltcG9ydCBhbnkgcGFja2FnZSdzIGVudHJ5IHBvaW50cyBhbmQgdGhlaXIgb3duIHRlc3RzLyBmaXh0dXJlcywgYnV0IG5ldmVyIGFueSBwYWNrYWdlJ3MgaW50ZXJuYWxzIOKAlCBub3QgZXZlbiB0aGVpciBvd24uIiwNCiAgICAgIHNldmVyaXR5OiAiZXJyb3IiLA0KICAgICAgZnJvbTogeyBwYXRoOiBgXiR7Un0vKFteL10rKS90ZXN0cy9gIH0sIC8vIGEgdGVzdCBmaWxlLCBpbiBwYWNrYWdlICQxDQogICAgICB0bzogew0KICAgICAgICBwYXRoOiBQQUNLQUdFX0lOVEVSTkFMUywNCiAgICAgICAgcGF0aE5vdDogYF4ke1J9LyQxL3Rlc3RzL2AsIC8vIG93biB0ZXN0cy8gZml4dHVyZXMg4oaSIGFsbG93ZWQNCiAgICAgIH0sDQogICAgfSwNCiAgICB7DQogICAgICBuYW1lOiAidGVzdHMtZm9sZGVyLWlzLXByaXZhdGUiLA0KICAgICAgY29tbWVudDoNCiAgICAgICAgIkEgcGFja2FnZSdzIHRlc3RzLyBmb2xkZXIgaXMgcmVhY2hhYmxlIG9ubHkgZnJvbSB0ZXN0cyDigJQgbm90aGluZyBlbHNlIG1heSBpbXBvcnQgZml4dHVyZXMuIiwNCiAgICAgIHNldmVyaXR5OiAiZXJyb3IiLA0KICAgICAgZnJvbTogeyBwYXRoTm90OiBgXiR7Un0vW14vXSsvdGVzdHMvYCB9LCAvLyBpbXBvcnRlciBpcyBub3QgaXRzZWxmIGEgdGVzdA0KICAgICAgdG86IHsgcGF0aDogYF4ke1J9L1teL10rL3Rlc3RzL2AgfSwNCiAgICB9LA0KICAgIHsNCiAgICAgIG5hbWU6ICJuby1jaXJjdWxhciIsDQogICAgICBjb21tZW50OiAiTm8gZGVwZW5kZW5jeSBjeWNsZXMuIFNjb3BlIHRvIGBeJHtSfS9gIGlmIHlvdSB3YW50IHRvIGFsbG93IGN5Y2xlcyBvdXRzaWRlIHBhY2thZ2VzLiIsDQogICAgICBzZXZlcml0eTogImVycm9yIiwNCiAgICAgIGZyb206IHt9LA0KICAgICAgdG86IHsgY2lyY3VsYXI6IHRydWUgfSwNCiAgICB9LA0KDQogICAgLy8gLS0tIExheWVyaW5nIChvcHRpb25hbCwgb2ZmIGJ5IGRlZmF1bHQpIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0NCiAgICAvLyBJbnRlcmZhY2UtaGlkaW5nIGNvbnRyb2xzIEhPVyB5b3UgaW1wb3J0ICh0aHJvdWdoIHRoZSBlbnRyeSBwb2ludHMpLg0KICAgIC8vIExheWVyaW5nIGNvbnRyb2xzIFdISUNIIHBhY2thZ2VzIG1heSBkZXBlbmQgb24gd2hpY2guIEFkZCB5b3VyIG93biBydWxlcw0KICAgIC8vIGhlcmUsIGUuZy46DQogICAgLy8NCiAgICAvLyB7DQogICAgLy8gICBuYW1lOiAidWktbWF5LW5vdC1kZXBlbmQtb24tYmlsbGluZyIsDQogICAgLy8gICBzZXZlcml0eTogImVycm9yIiwNCiAgICAvLyAgIGZyb206IHsgcGF0aDogYF4ke1J9L3VpL2AgfSwNCiAgICAvLyAgIHRvOiAgIHsgcGF0aDogYF4ke1J9L2JpbGxpbmcvYCB9LA0KICAgIC8vIH0sDQogIF0sDQogIG9wdGlvbnM6IHsNCiAgICBkb05vdEZvbGxvdzogeyBwYXRoOiAibm9kZV9tb2R1bGVzIiB9LA0KICAgIHRzQ29uZmlnOiB7IGZpbGVOYW1lOiAidHNjb25maWcuanNvbiIgfSwNCiAgICBlbmhhbmNlZFJlc29sdmVPcHRpb25zOiB7DQogICAgICBleHRlbnNpb25zOiBbIi50cyIsICIudHN4IiwgIi5qcyIsICIuanN4IiwgIi5qc29uIl0sDQogICAgfSwNCiAgfSwNCn07DQo=
+// @ts-check
+// Deep-module enforcement for dependency-cruiser.
+//
+// Each package under the packages root is a DEEP MODULE: a lot of behaviour
+// behind a small interface. A package's PUBLIC SURFACE is its ENTRY POINTS —
+// the files at the package root. Implementation lives in SUBFOLDERS and is
+// private — by convention `lib/` for implementation and `tests/` for tests,
+// though any subfolder is private. A package may expose several small entry
+// points (index.ts, client.ts, server.ts, …) — prefer that over one giant
+// barrel index.
+//
+// The only thing you should ever need to edit here is PACKAGES_ROOT.
+
+/** Where packages live. One immediate child dir per package (flat, no nesting). */
+const PACKAGES_ROOT = "src/packages";
+
+// --- derived patterns (no need to edit) -------------------------------------
+const R = PACKAGES_ROOT;
+/**
+ * A package's private internals: anything nested inside a package subfolder.
+ * The package's root files are its entry points and are NOT matched here —
+ * they stay importable from outside.
+ */
+const PACKAGE_INTERNALS = `^${R}/[^/]+/[^/]+/`;
+
+/** @type {import('dependency-cruiser').IConfiguration} */
+module.exports = {
+  forbidden: [
+    {
+      name: "entrypoint-boundary-from-app",
+      comment:
+        "App/root code may import a package's entry points (its root files), but nothing inside its subfolders.",
+      severity: "error",
+      from: { pathNot: `^${R}/` }, // importer is NOT inside any package
+      to: { path: PACKAGE_INTERNALS },
+    },
+    {
+      name: "entrypoint-boundary-across-packages",
+      comment:
+        "A package's own files import each other freely, but may reach OTHER packages only through their entry points — never their internals.",
+      severity: "error",
+      // importer is inside a package ($1), but is not a test file
+      from: { path: `^${R}/([^/]+)/`, pathNot: `^${R}/[^/]+/tests/` },
+      to: {
+        path: PACKAGE_INTERNALS,
+        pathNot: `^${R}/$1/`, // same package → intra-package freedom
+      },
+    },
+    {
+      name: "tests-through-entrypoints",
+      comment:
+        "A package's tests exercise it through its entry points like everyone else: they may import any package's entry points and their own tests/ fixtures, but never any package's internals — not even their own.",
+      severity: "error",
+      from: { path: `^${R}/([^/]+)/tests/` }, // a test file, in package $1
+      to: {
+        path: PACKAGE_INTERNALS,
+        pathNot: `^${R}/$1/tests/`, // own tests/ fixtures → allowed
+      },
+    },
+    {
+      name: "tests-folder-is-private",
+      comment:
+        "A package's tests/ folder is reachable only from tests — nothing else may import fixtures.",
+      severity: "error",
+      from: { pathNot: `^${R}/[^/]+/tests/` }, // importer is not itself a test
+      to: { path: `^${R}/[^/]+/tests/` },
+    },
+    {
+      name: "no-circular",
+      comment: "No dependency cycles. Scope to `^${R}/` if you want to allow cycles outside packages.",
+      severity: "error",
+      from: {},
+      to: { circular: true },
+    },
+
+    // --- Layering (optional, off by default) ----------------------------------
+    // Interface-hiding controls HOW you import (through the entry points).
+    // Layering controls WHICH packages may depend on which. Add your own rules
+    // here, e.g.:
+    //
+    // {
+    //   name: "ui-may-not-depend-on-billing",
+    //   severity: "error",
+    //   from: { path: `^${R}/ui/` },
+    //   to:   { path: `^${R}/billing/` },
+    // },
+  ],
+  options: {
+    doNotFollow: { path: "node_modules" },
+    tsConfig: { fileName: "tsconfig.json" },
+    enhancedResolveOptions: {
+      extensions: [".ts", ".tsx", ".js", ".jsx", ".json"],
+    },
+  },
+};

@@ -1,1 +1,15 @@
-IyBUcmlhZ2Ug5qCH562+DQoNClNraWxscyDkvb/nlKjkupTkuKogY2Fub25pY2FsIHRyaWFnZSByb2xlc+OAgui/meS4quaWh+S7tuaKiui/meS6myByb2xlcyDmmKDlsITliLDmraQgcmVwbyBpc3N1ZSB0cmFja2VyIOS4reWunumZheS9v+eUqOeahCBsYWJlbCDlrZfnrKbkuLLjgIINCg0KfCBMYWJlbCBpbiBtYXR0cG9jb2NrL3NraWxscyB8IExhYmVsIGluIG91ciB0cmFja2VyIHwgTWVhbmluZyAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB8DQp8IC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIHwgLS0tLS0tLS0tLS0tLS0tLS0tLS0gfCAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIHwNCnwgYG5lZWRzLXRyaWFnZWAgICAgICAgICAgICAgfCBgbmVlZHMtdHJpYWdlYCAgICAgICB8IE1haW50YWluZXIgbmVlZHMgdG8gZXZhbHVhdGUgdGhpcyBpc3N1ZSAgfA0KfCBgbmVlZHMtaW5mb2AgICAgICAgICAgICAgICB8IGBuZWVkcy1pbmZvYCAgICAgICAgIHwgV2FpdGluZyBvbiByZXBvcnRlciBmb3IgbW9yZSBpbmZvcm1hdGlvbiB8DQp8IGByZWFkeS1mb3ItYWdlbnRgICAgICAgICAgIHwgYHJlYWR5LWZvci1hZ2VudGAgICAgfCBGdWxseSBzcGVjaWZpZWQsIHJlYWR5IGZvciBhbiBBRksgYWdlbnQgIHwNCnwgYHJlYWR5LWZvci1odW1hbmAgICAgICAgICAgfCBgcmVhZHktZm9yLWh1bWFuYCAgICB8IFJlcXVpcmVzIGh1bWFuIGltcGxlbWVudGF0aW9uICAgICAgICAgICAgfA0KfCBgd29udGZpeGAgICAgICAgICAgICAgICAgICB8IGB3b250Zml4YCAgICAgICAgICAgIHwgV2lsbCBub3QgYmUgYWN0aW9uZWQgICAgICAgICAgICAgICAgICAgICB8DQoNCuW9k+afkOS4qiBza2lsbCDmj5DliLAgcm9sZe+8iOS+i+WmgiDigJxhcHBseSB0aGUgQUZLLXJlYWR5IHRyaWFnZSBsYWJlbOKAne+8ieaXtu+8jOS9v+eUqOatpOihqOS4reWvueW6lOeahCBsYWJlbCDlrZfnrKbkuLLjgIINCg0K57yW6L6RIOKAnExhYmVsIGluIG91ciB0cmFja2Vy4oCdIOWIl++8jOS9v+WFtuWMuemFjeS9oOWunumZheS9v+eUqOeahCB2b2NhYnVsYXJ544CCDQo=
+# Triage 标签
+
+Skills 使用五个 canonical triage roles。这个文件把这些 roles 映射到此 repo issue tracker 中实际使用的 label 字符串。
+
+| Label in mattpocock/skills | Label in our tracker | Meaning                                  |
+| -------------------------- | -------------------- | ---------------------------------------- |
+| `needs-triage`             | `needs-triage`       | Maintainer needs to evaluate this issue  |
+| `needs-info`               | `needs-info`         | Waiting on reporter for more information |
+| `ready-for-agent`          | `ready-for-agent`    | Fully specified, ready for an AFK agent  |
+| `ready-for-human`          | `ready-for-human`    | Requires human implementation            |
+| `wontfix`                  | `wontfix`            | Will not be actioned                     |
+
+当某个 skill 提到 role（例如 “apply the AFK-ready triage label”）时，使用此表中对应的 label 字符串。
+
+编辑 “Label in our tracker” 列，使其匹配你实际使用的 vocabulary。

@@ -1,1 +1,3 @@
-aW50ZXJmYWNlOg0KICBkaXNwbGF5X25hbWU6ICJHaXQgR3VhcmRyYWlscyBmb3IgQ2xhdWRlIENvZGUiDQogIHNob3J0X2Rlc2NyaXB0aW9uOiAi6Zi75q2i5Y2x6Zmp55qEIGdpdCBjb21tYW5kcyINCg==
+interface:
+  display_name: "Git Guardrails for Claude Code"
+  short_description: "阻止危险的 git commands"

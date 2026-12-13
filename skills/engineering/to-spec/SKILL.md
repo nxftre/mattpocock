@@ -1,1 +1,75 @@
-LS0tDQpuYW1lOiB0by1zcGVjDQpkZXNjcmlwdGlvbjogIuaKiuW9k+WJjeWvueivnei9rOaIkCBzcGVjIOW5tuWPkeW4g+WIsOmhueebriBpc3N1ZSB0cmFja2Vy77ya5LiN5YGa6K6/6LCI77yM5Y+q57u85ZCI5bey57uP6K6o6K6655qE5YaF5a6544CCIg0KZGlzYWJsZS1tb2RlbC1pbnZvY2F0aW9uOiB0cnVlDQotLS0NCg0K6L+Z5LiqIHNraWxsIOS9v+eUqOW9k+WJjSBjb252ZXJzYXRpb24gY29udGV4dCDlkowgY29kZWJhc2UgdW5kZXJzdGFuZGluZyDkuqflh7ogc3BlY+OAgioq5LiN6KaBKirorr/osIjnlKjmiLfvvIzlj6rnu7zlkIjkvaDlt7Lnu4/nn6XpgZPnmoTlhoXlrrnjgIINCg0KSXNzdWUgdHJhY2tlciDlkowgdHJpYWdlIGxhYmVsIHZvY2FidWxhcnkg5bqU6K+l5bey57uP5o+Q5L6b57uZ5L2g77yb5aaC5p6c5rKh5pyJ77yM6K+36K6p55So5oi36L+Q6KGMIGAvc2V0dXAtbWF0dC1wb2NvY2stc2tpbGxzYOOAgg0KDQojIyDmtYHnqIsNCg0KMS4g5aaC5p6c6L+Y5rKh5pyJ5o6i57SiIHJlcG/vvIzlhYjmjqLntKLlroPku6XnkIbop6MgY29kZWJhc2Ug5b2T5YmN54q25oCB44CC5ZyoIHNwZWMg5Lit5aeL57uI5L2/55So6aG555uuIGRvbWFpbiBnbG9zc2FyeSB2b2NhYnVsYXJ577yM5bm26YG15a6I55u45YWzIEFEUnPjgIINCg0KMi4g6I2J5ouf5L2g5YeG5aSH5Zyo5ZOq5LqbIHNlYW1zIOS4iua1i+ivlei/meS4qiBmZWF0dXJl44CC5LyY5YWI5L2/55So546w5pyJIHNlYW1z77yM6ICM5LiN5piv5paw5aKeIHNlYW1z44CC5L2/55So5bC95Y+v6IO96auY5bGC55qEIHNlYW3jgILlpoLmnpznoa7lrp7pnIDopoHmlrDlop4gc2VhbXPvvIzlsL3lj6/og73lnKjmnIDpq5jlsYLmj5Dlh7rjgIINCg0KU2VhbXMg6LaK5bCR6LaK5aW977yM55CG5oOz5pWw6YeP5piv5LiA5Liq44CC5LiO55So5oi356Gu6K6k6L+Z5LqbIHNlYW1zIOaYr+WQpuespuWQiOmihOacn+OAgg0KDQozLiDkvb/nlKjkuIvpnaLmqKHmnb/lhpkgc3BlY++8jOW5tuWPkeW4g+WIsOmhueebriBpc3N1ZSB0cmFja2Vy44CC5bqU55SoIGByZWFkeS1mb3ItYWdlbnRgIHRyaWFnZSBsYWJlbO+8m+S4jemcgOimgemineWkliB0cmlhZ2XjgIINCg0KPHNwZWMtdGVtcGxhdGU+DQoNCiMjIFByb2JsZW0gU3RhdGVtZW50DQoNCueUqOaIt+ato+WcqOmdouWvueeahOmXrumimO+8jOS7jueUqOaIt+inhuinkuaPj+i/sOOAgg0KDQojIyBTb2x1dGlvbg0KDQrpl67popjnmoTop6PlhrPmlrnmoYjvvIzku47nlKjmiLfop4bop5Lmj4/ov7DjgIINCg0KIyMgVXNlciBTdG9yaWVzDQoNCuS4gOS7veW+iOmVv+eahOe8luWPtyB1c2VyIHN0b3JpZXMg5YiX6KGo44CC5q+P5p2hIHVzZXIgc3Rvcnkg5L2/55So5Lul5LiL5qC85byP77yaDQoNCjEuIEFzIGFuIDxhY3Rvcj4sIEkgd2FudCBhIDxmZWF0dXJlPiwgc28gdGhhdCA8YmVuZWZpdD4NCg0KPHVzZXItc3RvcnktZXhhbXBsZT4NCjEuIEFzIGEgbW9iaWxlIGJhbmsgY3VzdG9tZXIsIEkgd2FudCB0byBzZWUgYmFsYW5jZSBvbiBteSBhY2NvdW50cywgc28gdGhhdCBJIGNhbiBtYWtlIGJldHRlciBpbmZvcm1lZCBkZWNpc2lvbnMgYWJvdXQgbXkgc3BlbmRpbmcNCjwvdXNlci1zdG9yeS1leGFtcGxlPg0KDQrov5nku70gdXNlciBzdG9yaWVzIOWIl+ihqOW6lOivpemdnuW4uOWujOaVtO+8jOimhuebliBmZWF0dXJlIOeahOaJgOacieaWuemdouOAgg0KDQojIyBJbXBsZW1lbnRhdGlvbiBEZWNpc2lvbnMNCg0K5bey5L2c5Ye655qEIGltcGxlbWVudGF0aW9uIGRlY2lzaW9ucyDliJfooajjgILlj6/ku6XljIXmi6zvvJoNCg0KLSDlsIYgYnVpbGQvbW9kaWZ5IOeahCBtb2R1bGVzDQotIOWwhiBtb2RpZnkg55qEIG1vZHVsZSBpbnRlcmZhY2VzDQotIOadpeiHqiBkZXZlbG9wZXIg55qE5oqA5pyv5r6E5riFDQotIEFyY2hpdGVjdHVyYWwgZGVjaXNpb25zDQotIFNjaGVtYSBjaGFuZ2VzDQotIEFQSSBjb250cmFjdHMNCi0gU3BlY2lmaWMgaW50ZXJhY3Rpb25zDQoNCuS4jeimgeWMheWQq+WFt+S9kyBmaWxlIHBhdGhzIOaIliBjb2RlIHNuaXBwZXRz44CC5a6D5Lus5Y+v6IO95b6I5b+r6L+H5pe244CCDQoNCuS+i+Wklu+8muWmguaenCBwcm90b3R5cGUg5Lqn5Ye655qEIHNuaXBwZXQg5q+UIHByb3NlIOabtOeyvuehruWcsOe8lueggeS6huafkOS4quWGs+etlu+8iHN0YXRlIG1hY2hpbmXjgIFyZWR1Y2Vy44CBc2NoZW1h44CBdHlwZSBzaGFwZe+8ie+8jOWPr+S7peWGheiBlOWIsOebuOWFsyBkZWNpc2lvbiDkuK3vvIzlubbnroDnn63or7TmmI7lroPmnaXoh6ogcHJvdG90eXBl44CC5Y+q5L+d55WZ5Yaz562W5a+G6ZuG6YOo5YiG77yM5LiN6KaB5pS+5a6M5pW0IHdvcmtpbmcgZGVtb+OAgg0KDQojIyBUZXN0aW5nIERlY2lzaW9ucw0KDQrlt7LkvZzlh7rnmoQgdGVzdGluZyBkZWNpc2lvbnMg5YiX6KGo44CC5YyF5ous77yaDQoNCi0g5LuA5LmI5piv5aW95rWL6K+V55qE5o+P6L+w77yI5Y+q5rWL6K+VIGV4dGVybmFsIGJlaGF2aW9y77yM5LiN5rWL6K+VIGltcGxlbWVudGF0aW9uIGRldGFpbHPvvIkNCi0g5ZOq5LqbIG1vZHVsZXMg5Lya6KKr5rWL6K+VDQotIOa1i+ivleeahCBwcmlvciBhcnTvvIjljbMgY29kZWJhc2Ug5Lit57G75Ly857G75Z6L55qEIHRlc3Rz77yJDQoNCiMjIE91dCBvZiBTY29wZQ0KDQrmnKwgc3BlYyDojIPlm7TlpJbkuovpobnnmoTmj4/ov7DjgIINCg0KIyMgRnVydGhlciBOb3Rlcw0KDQrlhbPkuo4gZmVhdHVyZSDnmoTlhbbku5Ygbm90ZXPjgIINCg0KPC9zcGVjLXRlbXBsYXRlPg0K
+---
+name: to-spec
+description: "把当前对话转成 spec 并发布到项目 issue tracker：不做访谈，只综合已经讨论的内容。"
+disable-model-invocation: true
+---
+
+这个 skill 使用当前 conversation context 和 codebase understanding 产出 spec。**不要**访谈用户，只综合你已经知道的内容。
+
+Issue tracker 和 triage label vocabulary 应该已经提供给你；如果没有，请让用户运行 `/setup-matt-pocock-skills`。
+
+## 流程
+
+1. 如果还没有探索 repo，先探索它以理解 codebase 当前状态。在 spec 中始终使用项目 domain glossary vocabulary，并遵守相关 ADRs。
+
+2. 草拟你准备在哪些 seams 上测试这个 feature。优先使用现有 seams，而不是新增 seams。使用尽可能高层的 seam。如果确实需要新增 seams，尽可能在最高层提出。
+
+Seams 越少越好，理想数量是一个。与用户确认这些 seams 是否符合预期。
+
+3. 使用下面模板写 spec，并发布到项目 issue tracker。应用 `ready-for-agent` triage label；不需要额外 triage。
+
+<spec-template>
+
+## Problem Statement
+
+用户正在面对的问题，从用户视角描述。
+
+## Solution
+
+问题的解决方案，从用户视角描述。
+
+## User Stories
+
+一份很长的编号 user stories 列表。每条 user story 使用以下格式：
+
+1. As an <actor>, I want a <feature>, so that <benefit>
+
+<user-story-example>
+1. As a mobile bank customer, I want to see balance on my accounts, so that I can make better informed decisions about my spending
+</user-story-example>
+
+这份 user stories 列表应该非常完整，覆盖 feature 的所有方面。
+
+## Implementation Decisions
+
+已作出的 implementation decisions 列表。可以包括：
+
+- 将 build/modify 的 modules
+- 将 modify 的 module interfaces
+- 来自 developer 的技术澄清
+- Architectural decisions
+- Schema changes
+- API contracts
+- Specific interactions
+
+不要包含具体 file paths 或 code snippets。它们可能很快过时。
+
+例外：如果 prototype 产出的 snippet 比 prose 更精确地编码了某个决策（state machine、reducer、schema、type shape），可以内联到相关 decision 中，并简短说明它来自 prototype。只保留决策密集部分，不要放完整 working demo。
+
+## Testing Decisions
+
+已作出的 testing decisions 列表。包括：
+
+- 什么是好测试的描述（只测试 external behavior，不测试 implementation details）
+- 哪些 modules 会被测试
+- 测试的 prior art（即 codebase 中类似类型的 tests）
+
+## Out of Scope
+
+本 spec 范围外事项的描述。
+
+## Further Notes
+
+关于 feature 的其他 notes。
+
+</spec-template>

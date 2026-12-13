@@ -1,1 +1,3 @@
-aW50ZXJmYWNlOg0KICBkaXNwbGF5X25hbWU6ICJDb2RlIFJldmlldyINCiAgc2hvcnRfZGVzY3JpcHRpb246ICLmjInop4TojIPlkowgc3BlYyDlrqHmn6UgZGlmZiINCg==
+interface:
+  display_name: "Code Review"
+  short_description: "按规范和 spec 审查 diff"

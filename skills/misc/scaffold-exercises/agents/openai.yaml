@@ -1,1 +1,3 @@
-aW50ZXJmYWNlOg0KICBkaXNwbGF5X25hbWU6ICJTY2FmZm9sZCBFeGVyY2lzZXMiDQogIHNob3J0X2Rlc2NyaXB0aW9uOiAi5pCt5bu65Y+v6YCa6L+HIGxpbnQg55qE6K++56iL57uD5LmgIg0K
+interface:
+  display_name: "Scaffold Exercises"
+  short_description: "搭建可通过 lint 的课程练习"

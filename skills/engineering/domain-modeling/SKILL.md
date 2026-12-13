@@ -1,1 +1,74 @@
-LS0tDQpuYW1lOiBkb21haW4tbW9kZWxpbmcNCmRlc2NyaXB0aW9uOiDmnoTlu7rlubbmiZPno6jpobnnm67nmoTpoobln5/mqKHlnovjgILpgILnlKjkuo7orqjorrogY29kZWJhc2Ug5pyv6K+t44CB57yW5YaZ5oiW57yW6L6RIEdMT1NTQVJZLm1k77yM5oiW6K6w5b2V5oiW57yW6L6RIEFEUuOAgg0KLS0tDQoNCiMg6aKG5Z+f5bu65qihDQoNCuWcqOiuvuiuoei/h+eoi+S4reS4u+WKqOaehOW7uuW5tuaJk+ejqOmhueebrueahCBkb21haW4gbW9kZWzjgILov5nmmK8gKmFjdGl2ZSogZGlzY2lwbGluZe+8muaMkeaImOacr+ivreOAgeWPkeaYjiBlZGdlLWNhc2Ugc2NlbmFyaW9z77yM5bm25Zyo5qaC5b+15oiQ5b2i55qE5b2T5LiL5YaZ5YWlIGdsb3NzYXJ5IOWSjCBkZWNpc2lvbnPjgIINCg0KIyMg5paH5Lu257uT5p6EDQoNCuWkmuaVsCByZXBvcyDlj6rmnInkuIDkuKogY29udGV4dO+8mg0KDQpgYGB0ZXh0DQovDQp8LSBHTE9TU0FSWS5tZA0KfC0gZG9jcy8NCnwgIGAtIGFkci8NCnwgICAgIHwtIDAwMDEtZXZlbnQtc291cmNlZC1vcmRlcnMubWQNCnwgICAgIGAtIDAwMDItcG9zdGdyZXMtZm9yLXdyaXRlLW1vZGVsLm1kDQpgLSBzcmMvDQpgYGANCg0K5aaC5p6cIHJvb3Qg5pyJIGBHTE9TU0FSWS1NQVAubWRg77yM6K+05piOIHJlcG8g5pyJ5aSa5LiqIGNvbnRleHRz44CCbWFwIOaMh+WQkeavj+S4qiBjb250ZXh0IOeahOS9jee9ru+8mg0KDQpgYGB0ZXh0DQovDQp8LSBHTE9TU0FSWS1NQVAubWQNCnwtIGRvY3MvDQp8ICBgLSBhZHIvICAgICAgICAgICAgICAgICAgICAgICAgICAtPiBzeXN0ZW0td2lkZSBkZWNpc2lvbnMNCmAtIHNyYy8NCiAgIHwtIG9yZGVyaW5nLw0KICAgfCAgfC0gR0xPU1NBUlkubWQNCiAgIHwgIGAtIGRvY3MvYWRyLyAgICAgICAgICAgICAgICAgIC0+IGNvbnRleHQtc3BlY2lmaWMgZGVjaXNpb25zDQogICBgLSBiaWxsaW5nLw0KICAgICAgfC0gR0xPU1NBUlkubWQNCiAgICAgIGAtIGRvY3MvYWRyLw0KYGBgDQoNCuaMiemcgOaHkuWIm+W7uuaWh+S7tu+8muWPquacieWcqOacieWGheWuueimgeWGmeaXtuaJjeWIm+W7uuOAguWmguaenOayoeaciSBgR0xPU1NBUlkubWRg77yM5b2T56ys5LiA5LiqIHRlcm0g6KKr6Kej5Yaz5pe25Yib5bu65a6D44CC5aaC5p6c5rKh5pyJIGBkb2NzL2Fkci9g77yM5b2T56ys5LiA5LiqIEFEUiDpnIDopoHlh7rnjrDml7bliJvlu7rlroPjgIINCg0KIyMgU2Vzc2lvbiDmnJ/pl7QNCg0KIyMjIOWvueeFp+acr+ivreihqOi0qOivog0KDQrlvZPnlKjmiLfkvb/nlKjnmoTmnK/or63kuI4gYEdMT1NTQVJZLm1kYCDkuK3ml6LmnInor63oqIDlhrLnqoHml7bvvIznq4vljbPmjIflh7rjgIIiWW91ciBnbG9zc2FyeSBkZWZpbmVzICdjYW5jZWxsYXRpb24nIGFzIFgsIGJ1dCB5b3Ugc2VlbSB0byBtZWFuIFkgLSB3aGljaCBpcyBpdD8iDQoNCiMjIyDmiZPno6jmqKHns4rnlKjor60NCg0K5b2T55So5oi35L2/55So5qih57OK5oiW6L+H6L295pyv6K+t5pe277yM5o+Q5Ye65LiA5Liq57K+56Gu55qEIGNhbm9uaWNhbCB0ZXJt44CCIllvdSdyZSBzYXlpbmcgJ2FjY291bnQnIC0gZG8geW91IG1lYW4gdGhlIEN1c3RvbWVyIG9yIHRoZSBVc2VyPyBUaG9zZSBhcmUgZGlmZmVyZW50IHRoaW5ncy4iDQoNCiMjIyDorqjorrrlhbfkvZPlnLrmma8NCg0K6K6o6K66IGRvbWFpbiByZWxhdGlvbnNoaXBzIOaXtu+8jOeUqOWFt+S9k+WcuuaZr+WBmuWOi+WKm+a1i+ivleOAguWPkeaYjuiDveaOoua1iyBlZGdlIGNhc2VzIOeahOWcuuaZr++8jOi/q+S9v+eUqOaIt+eyvuehruWumuS5ieamguW/teS5i+mXtOeahCBib3VuZGFyaWVz44CCDQoNCiMjIyDkuI7ku6PnoIHkuqTlj4nlr7nnhacNCg0K5b2T55So5oi35o+P6L+w5p+Q5LqL5aaC5L2V5bel5L2c5pe277yM5qOA5p+l5Luj56CB5piv5ZCm5ZCM5oSP44CC5aaC5p6c5Y+R546w55+b55u+77yM6KaB5oyH5Ye677yaIllvdXIgY29kZSBjYW5jZWxzIGVudGlyZSBPcmRlcnMsIGJ1dCB5b3UganVzdCBzYWlkIHBhcnRpYWwgY2FuY2VsbGF0aW9uIGlzIHBvc3NpYmxlIC0gd2hpY2ggaXMgcmlnaHQ/Ig0KDQojIyMg5bCx5Zyw5pu05pawIEdMT1NTQVJZLm1kDQoNCuW9k+S4gOS4qiB0ZXJtIOiiq+ino+WGs+aXtu+8jOeri+WIu+abtOaWsCBgR0xPU1NBUlkubWRg44CC5LiN6KaB5om56YeP5pSS5Yiw5pyA5ZCO77yb6ZqP552A5qaC5b+15Ye6546w5bCx5o2V6I6344CC5L2/55SoIFtHTE9TU0FSWS1GT1JNQVQubWRdKC4vR0xPU1NBUlktRk9STUFULm1kKSDkuK3nmoTmoLzlvI/jgIINCg0KYEdMT1NTQVJZLm1kYCDlv4XpobvlrozlhajkuI3ljIXlkKsgaW1wbGVtZW50YXRpb24gZGV0YWlsc+OAguS4jeimgeaKiiBgR0xPU1NBUlkubWRgIOW9kyBzcGVj44CBc2NyYXRjaCBwYWQg5oiWIGltcGxlbWVudGF0aW9uIGRlY2lzaW9ucyDnmoTku5PlupPjgILlroPlj6rmmK/kuIDku70gZ2xvc3NhcnnjgIINCg0KIyMjIOiwqOaFjuaPkOiuriBBRFINCg0K5Y+q5pyJ5Lul5LiL5LiJ6aG56YO95oiQ56uL5pe277yM5omN5o+Q5Ye65Yib5bu6IEFEUu+8mg0KDQoxLiAqKkhhcmQgdG8gcmV2ZXJzZSoqIC0g5LmL5ZCO5pS55Y+Y5Li75oSP55qE5oiQ5pys5pyJ5oSP5LmJDQoyLiAqKlN1cnByaXNpbmcgd2l0aG91dCBjb250ZXh0KiogLSDmnKrmnaXor7vogIXkvJrnlpHmg5EgIndoeSBkaWQgdGhleSBkbyBpdCB0aGlzIHdheT8iDQozLiAqKlRoZSByZXN1bHQgb2YgYSByZWFsIHRyYWRlLW9mZioqIC0g56Gu5a6e5a2Y5Zyo5pu/5Luj5pa55qGI77yM6ICM5L2g5Z+65LqO5YW35L2T55CG55Sx6YCJ5oup5LqG5YW25Lit5LiA5LiqDQoNCue8uuWwkeS7u+S4gOmhueWwsei3s+i/hyBBRFLjgILkvb/nlKggW0FEUi1GT1JNQVQubWRdKC4vQURSLUZPUk1BVC5tZCkg5Lit55qE5qC85byP44CCDQo=
+---
+name: domain-modeling
+description: 构建并打磨项目的领域模型。适用于讨论 codebase 术语、编写或编辑 GLOSSARY.md，或记录或编辑 ADR。
+---
+
+# 领域建模
+
+在设计过程中主动构建并打磨项目的 domain model。这是 *active* discipline：挑战术语、发明 edge-case scenarios，并在概念成形的当下写入 glossary 和 decisions。
+
+## 文件结构
+
+多数 repos 只有一个 context：
+
+```text
+/
+|- GLOSSARY.md
+|- docs/
+|  `- adr/
+|     |- 0001-event-sourced-orders.md
+|     `- 0002-postgres-for-write-model.md
+`- src/
+```
+
+如果 root 有 `GLOSSARY-MAP.md`，说明 repo 有多个 contexts。map 指向每个 context 的位置：
+
+```text
+/
+|- GLOSSARY-MAP.md
+|- docs/
+|  `- adr/                          -> system-wide decisions
+`- src/
+   |- ordering/
+   |  |- GLOSSARY.md
+   |  `- docs/adr/                  -> context-specific decisions
+   `- billing/
+      |- GLOSSARY.md
+      `- docs/adr/
+```
+
+按需懒创建文件：只有在有内容要写时才创建。如果没有 `GLOSSARY.md`，当第一个 term 被解决时创建它。如果没有 `docs/adr/`，当第一个 ADR 需要出现时创建它。
+
+## Session 期间
+
+### 对照术语表质询
+
+当用户使用的术语与 `GLOSSARY.md` 中既有语言冲突时，立即指出。"Your glossary defines 'cancellation' as X, but you seem to mean Y - which is it?"
+
+### 打磨模糊用语
+
+当用户使用模糊或过载术语时，提出一个精确的 canonical term。"You're saying 'account' - do you mean the Customer or the User? Those are different things."
+
+### 讨论具体场景
+
+讨论 domain relationships 时，用具体场景做压力测试。发明能探测 edge cases 的场景，迫使用户精确定义概念之间的 boundaries。
+
+### 与代码交叉对照
+
+当用户描述某事如何工作时，检查代码是否同意。如果发现矛盾，要指出："Your code cancels entire Orders, but you just said partial cancellation is possible - which is right?"
+
+### 就地更新 GLOSSARY.md
+
+当一个 term 被解决时，立刻更新 `GLOSSARY.md`。不要批量攒到最后；随着概念出现就捕获。使用 [GLOSSARY-FORMAT.md](./GLOSSARY-FORMAT.md) 中的格式。
+
+`GLOSSARY.md` 必须完全不包含 implementation details。不要把 `GLOSSARY.md` 当 spec、scratch pad 或 implementation decisions 的仓库。它只是一份 glossary。
+
+### 谨慎提议 ADR
+
+只有以下三项都成立时，才提出创建 ADR：
+
+1. **Hard to reverse** - 之后改变主意的成本有意义
+2. **Surprising without context** - 未来读者会疑惑 "why did they do it this way?"
+3. **The result of a real trade-off** - 确实存在替代方案，而你基于具体理由选择了其中一个
+
+缺少任一项就跳过 ADR。使用 [ADR-FORMAT.md](./ADR-FORMAT.md) 中的格式。

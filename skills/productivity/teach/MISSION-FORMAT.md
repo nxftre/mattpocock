@@ -1,1 +1,31 @@
-IyBNSVNTSU9OLm1kIOagvOW8jw0KDQpgTUlTU0lPTi5tZGAg5L2N5LqOIHdvcmtzcGFjZSByb29044CC5a6D6K6w5b2V55So5oi35a2m5Lmg6L+Z5LiqIHRvcGljIOeahCBfcmVhc29uX+OAguavj+S4qiB0ZWFjaGluZyBkZWNpc2lvbu+8muS4i+S4gOatpeaVmeS7gOS5iOOAgeWxleekuuWTquS6myByZXNvdXJjZXPjgIHorr7orqHlk6rkupsgZXhlcmNpc2Vz77yM6YO95bqU6L+95rqv5Yiw6L+Z5Liq5paH5qGj44CCDQoNCiMjIOaooeadvw0KDQpgYGBtZA0KIyBNaXNzaW9uOiB7VG9waWN9DQoNCiMjIFdoeQ0KezEtMyBzZW50ZW5jZXMuIFRoZSBjb25jcmV0ZSByZWFsLXdvcmxkIGdvYWwgdGhlIHVzZXIgaXMgY2hhc2luZy4gV2hhdCBjaGFuZ2VzIGluIHRoZWlyIGxpZmUgb3Igd29yayB3aGVuIHRoZXkgaGF2ZSB0aGlzIHNraWxsPyBBdm9pZCBhYnN0cmFjdCBmcmFtaW5ncyBsaWtlICJ0byB1bmRlcnN0YW5kIFgiOyBwdXNoIGZvciB0aGUgdW5kZXJseWluZyBvdXRjb21lLn0NCg0KIyMgU3VjY2VzcyBsb29rcyBsaWtlDQotIHtBIHNwZWNpZmljLCBvYnNlcnZhYmxlIHRoaW5nIHRoZSB1c2VyIHdpbGwgYmUgYWJsZSB0byBkb30NCi0ge0Fub3RoZXIgc3BlY2lmaWMgdGhpbmd9DQotIHvigKZ9DQoNCiMjIENvbnN0cmFpbnRzDQotIHtUaW1lLCBidWRnZXQsIHByaW9yIGNvbW1pdG1lbnRzLCBsZWFybmluZyBwcmVmZXJlbmNlcywgYW55dGhpbmcgdGhhdCBib3VuZHMgdGhlIGFwcHJvYWNofQ0KDQojIyBPdXQgb2Ygc2NvcGUNCi0ge0FkamFjZW50IHRvcGljcyB0aGUgdXNlciBleHBsaWNpdGx5IGRvZXMgbm90IHdhbnQgdG8gY2hhc2UgcmlnaHQgbm93LCBwcm90ZWN0aW5nIHRoZSB6b25lIG9mIHByb3hpbWFsIGRldmVsb3BtZW50fQ0KYGBgDQoNCiMjIOinhOWImQ0KDQotICoqT25lIG1pc3Npb24gcGVyIHdvcmtzcGFjZS4qKiDlpoLmnpznlKjmiLfmg7PlrabkuKTkuKrkuI3nm7jlhbPnmoTkuJzopb/vvIzpgqPlsLHmmK/kuKTkuKogd29ya3NwYWNlc+OAgg0KLSAqKkNvbmNyZXRlIG92ZXIgYWJzdHJhY3QuKiog4oCcUnVuIGEgaGFsZiBtYXJhdGhvbiBieSBPY3RvYmVy4oCdIOiDnOi/hyDigJxnZXQgZml0dGVy4oCd44CC4oCcU2hpcCBhIFJ1c3QgQ0xJIHRvIG15IHRlYW3igJ0g6IOc6L+HIOKAnGxlYXJuIFJ1c3TigJ3jgIINCi0gKipQdXNoIGJhY2sgb24gdmFndWVuZXNzLioqIOWmguaenOeUqOaIt+ivtOS4jea4heS4uuS7gOS5iO+8jOWcqOWGmeS7u+S9leS4nOilv+WJjeWFiCBpbnRlcnZpZXcg5LuW5Lus44CC57Of57OV55qEIG1pc3Npb24g5q+U5rKh5pyJIG1pc3Npb24g5pu05beu44CCDQotICoqUmV2aXNlIHdoZW4gcmVhbGl0eSBzaGlmdHMuKiogTWlzc2lvbnMg5Lya5Y+Y5YyW44CC5b2T55So5oi355uu5qCH56e75Yqo5pe277yM5pu05paw6L+Z5Liq5paH5Lu277yM5LiN6KaB6K6pIHN0YWxlIG1pc3Npb24g57un57ut5oyH5a+8IGZ1dHVyZSBzZXNzaW9uc+OAgg0KLSAqKktlZXAgaXQgc2hvcnQuKiog5aaC5p6cIGBNSVNTSU9OLm1kYCDotoXov4fkuIDlsY/vvIzlroPlsLHkuI3lho3mmK8gY29tcGFzc++8jOiAjOWPmOaIkCBwbGFuIOS6huOAgg0K
+# MISSION.md 格式
+
+`MISSION.md` 位于 workspace root。它记录用户学习这个 topic 的 _reason_。每个 teaching decision：下一步教什么、展示哪些 resources、设计哪些 exercises，都应追溯到这个文档。
+
+## 模板
+
+```md
+# Mission: {Topic}
+
+## Why
+{1-3 sentences. The concrete real-world goal the user is chasing. What changes in their life or work when they have this skill? Avoid abstract framings like "to understand X"; push for the underlying outcome.}
+
+## Success looks like
+- {A specific, observable thing the user will be able to do}
+- {Another specific thing}
+- {…}
+
+## Constraints
+- {Time, budget, prior commitments, learning preferences, anything that bounds the approach}
+
+## Out of scope
+- {Adjacent topics the user explicitly does not want to chase right now, protecting the zone of proximal development}
+```
+
+## 规则
+
+- **One mission per workspace.** 如果用户想学两个不相关的东西，那就是两个 workspaces。
+- **Concrete over abstract.** “Run a half marathon by October” 胜过 “get fitter”。“Ship a Rust CLI to my team” 胜过 “learn Rust”。
+- **Push back on vagueness.** 如果用户说不清为什么，在写任何东西前先 interview 他们。糟糕的 mission 比没有 mission 更差。
+- **Revise when reality shifts.** Missions 会变化。当用户目标移动时，更新这个文件，不要让 stale mission 继续指导 future sessions。
+- **Keep it short.** 如果 `MISSION.md` 超过一屏，它就不再是 compass，而变成 plan 了。

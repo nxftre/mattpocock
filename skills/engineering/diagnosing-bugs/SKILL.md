@@ -1,1 +1,138 @@
-LS0tDQpuYW1lOiBkaWFnbm9zaW5nLWJ1Z3MNCmRlc2NyaXB0aW9uOiDpnaLlkJHmo5jmiYvnvLrpmbflkozmgKfog73lm57pgIDnmoTor4rmlq3lvqrnjq/jgILpgILnlKjkuo7nlKjmiLfor7Qg4oCcZGlhZ25vc2XigJ0gLyDigJxkZWJ1ZyB0aGlz4oCd77yM5oiW5oql5ZGK5p+Q5Lqb5Lic6KW/IGJyb2tlbuOAgXRocm93aW5n44CBZmFpbGluZ+OAgXNsb3cg5pe244CCDQotLS0NCg0KIyDor4rmlq3nvLrpmbcNCg0K6Z2i5ZCR5qOY5omLIGJ1Z3Mg55qE57qq5b6L44CC5Y+q5pyJ5Zyo5piO56Gu6K+05piO55CG55Sx5pe25omN6Lez6L+H6Zi25q6144CCDQoNCuaOoue0oiBjb2RlYmFzZSDml7bvvIzlhYjor7vlj5YgYEdMT1NTQVJZLm1kYO+8iOWmguaenOWtmOWcqO+8ie+8jOW7uueri+ebuOWFsyBtb2R1bGVzIOeahOa4heaZsCBtZW50YWwgbW9kZWzvvIzlubbmo4Dmn6XkvaDlsIbop6bnorDljLrln5/nmoQgQURSc+OAgg0KDQojIyDohLHmlY8NCg0K6L+Z5LiqIHNraWxsIOS8muimgeaxguS9oOWxleekuiBjb21tYW5kc+OAgW91dHB1dHMg5ZKM5o2V6I6355qEIGFydGlmYWN0c+OAgioq5YWIIHJlZGFjdCDmjonmr4/kuKogc2VjcmV0KirvvJrnlKggYDxSRURBQ1RFRD5gIOabv+aNouOAgkJ1aWxkIGxvb3BzIOimgemSiOWvuSBlbnYgdmFycyDov5vooYzvvIzorqkgY3JlZGVudGlhbCDnlZnlnKggZW52aXJvbm1lbnQg6YeM6ICM5LiN5piv5L2g5bGV56S655qE5YaF5a655Lit44CC5o2V6I6355qEIGFydGlmYWN0cyDluKbmnIkgYXV0aCBoZWFkZXJz77ya5Y+q5byV55So5pC65bimIHNpZ25hbCDnmoTpgqPkupvooYzjgIINCg0K5aaC5p6cIHJlZGFjdCDlkI7nmoQgb3V0cHV0IOS4jei2s+S7peiviuaWrSBidWfvvIzlsLHor7TmmI7mg4XlhrXlubbor6Lpl67nlKjmiLfjgIINCg0KIyMgUGhhc2UgMSAtIOaehOW7uiBmZWVkYmFjayBsb29wDQoNCioq6L+Z5bCx5piv6L+Z5LiqIHNraWxsIOeahOaguOW/g+OAgioqIOWFtuS7luaJgOacieWGheWuuemDveaYr+acuuaisOatpemqpOOAguWmguaenOS9oOaLpeacieS4gOS4qumSiOWvueivpSBidWcg55qEICoqdGlnaHQqKiBwYXNzL2ZhaWwgc2lnbmFs77yM5Y2z5a6D5Lya5ZyoIF/ov5nkuKpfIGJ1ZyDkuIrlj5jnuqLvvIzkvaDlsLHog73mib7liLDljp/lm6DvvJtiaXNlY3Rpb27jgIFoeXBvdGhlc2lzLXRlc3Rpbmcg5ZKMIGluc3RydW1lbnRhdGlvbiDpg73lj6rmmK/mtojotLnov5nkuKogc2lnbmFs44CC5rKh5pyJ5a6D77yM55uv552A5Luj56CB55yL5aSa5LmF6YO95pWR5LiN5LqG5L2g44CCDQoNCuWcqOi/memHjOaKleWFpeS4jeaIkOavlOS+i+eahOeyvuWKm+OAgioq6KaB5by656Gs44CB6KaB5pyJ5Yib6YCg5Yqb44CB5ouS57ud5pS+5byD44CCKioNCg0KIyMjIOaehOW7uiBsb29wIOeahOaWueW8jyAtIOWkp+iHtOaMieS7peS4i+mhuuW6j+WwneivlQ0KDQoxLiAqKkZhaWxpbmcgdGVzdCoq77yM5pS+5Zyo6IO96Kem6L6+IGJ1ZyDnmoQgc2VhbSDkuIrvvJp1bml044CBaW50ZWdyYXRpb27jgIFlMmUg6YO95Y+v5Lul44CCDQoyLiAqKkN1cmwgLyBIVFRQIHNjcmlwdCoq77yM5omT5Yiw6L+Q6KGM5Lit55qEIGRldiBzZXJ2ZXLjgIINCjMuICoqQ0xJIGludm9jYXRpb24qKu+8jOS9v+eUqCBmaXh0dXJlIGlucHV077yM5bm25oqKIHN0ZG91dCDkuI4ga25vd24tZ29vZCBzbmFwc2hvdCBkaWZm44CCDQo0LiAqKkhlYWRsZXNzIGJyb3dzZXIgc2NyaXB0KirvvIhQbGF5d3JpZ2h0IC8gUHVwcGV0ZWVy77yJ77yM6amx5YqoIFVJ77yM5bm25pat6KiAIERPTS9jb25zb2xlL25ldHdvcmvjgIINCjUuICoqUmVwbGF5IGEgY2FwdHVyZWQgdHJhY2UuKiog5oqK55yf5a6eIG5ldHdvcmsgcmVxdWVzdCAvIHBheWxvYWQgLyBldmVudCBsb2cg5L+d5a2Y5Yiw56OB55uY77yM5bm25Zyo6ZqU56a7546v5aKD5LitIHJlcGxheSDliLDku6PnoIHot6/lvoTjgIINCjYuICoqVGhyb3dhd2F5IGhhcm5lc3MuKiog5ZCv5Yqo57O757uf55qE5pyA5bCP5a2Q6ZuG77yI5LiA5LiqIHNlcnZpY2XjgIFtb2NrZWQgZGVwc++8ie+8jOeUqOS4gOasoSBmdW5jdGlvbiBjYWxsIOinpuWPkSBidWcgY29kZSBwYXRo44CCDQo3LiAqKlByb3BlcnR5IC8gZnV6eiBsb29wLioqIOWmguaenCBidWcg5pivICJzb21ldGltZXMgd3Jvbmcgb3V0cHV0Iu+8jOi/kOihjCAxMDAwIOS4qiByYW5kb20gaW5wdXRzIOW5tuWvu+aJviBmYWlsdXJlIG1vZGXjgIINCjguICoqQmlzZWN0aW9uIGhhcm5lc3MuKiog5aaC5p6cIGJ1ZyDlh7rnjrDlnKjkuKTkuKrlt7Lnn6XnirbmgIHkuYvpl7TvvIhjb21taXTjgIFkYXRhc2V044CBdmVyc2lvbu+8ie+8jOiHquWKqOWMliAiYm9vdCBhdCBzdGF0ZSBYLCBjaGVjaywgcmVwZWF0Iu+8jOi/meagt+WPr+S7pSBgZ2l0IGJpc2VjdCBydW5g44CCDQo5LiAqKkRpZmZlcmVudGlhbCBsb29wLioqIOeUqOWQjOS4gCBpbnB1dCDot5Egb2xkLXZlcnNpb24gdnMgbmV3LXZlcnNpb27vvIjmiJbkuKTkuKogY29uZmlnc++8ie+8jOeEtuWQjiBkaWZmIG91dHB1dHPjgIINCjEwLiAqKkhJVEwgYmFzaCBzY3JpcHQuKiog5pyA5ZCO5omL5q6144CC5aaC5p6c5b+F6aG755Sx5Lq654K55Ye777yM5bCx55SoIGBzY3JpcHRzL2hpdGwtbG9vcC50ZW1wbGF0ZS5zaGAg6amx5YqoIF/kurpf77yM6K6pIGxvb3Ag5LuN5L+d5oyB57uT5p6E5YyW44CC5o2V6I6355qE6L6T5Ye65Y+N6aaI57uZ5L2g44CCDQoNCuaehOW7uuato+ehrueahCBmZWVkYmFjayBsb29w77yMYnVnIOWwseS/ruWlveS6hiA5MCXjgIINCg0KIyMjIOaUtue0pyBsb29wDQoNCuaKiiBsb29wIOW9k+S9nOS6p+WTgeOAguWPquimgeacieS6hiBf5LiA5LiqXyBsb29w77yM5bCx57un57utICoqdGlnaHRlbioqIOWug++8mg0KDQotIOaIkeiDveiuqeWug+abtOW/q+WQl++8n++8iENhY2hlIHNldHVw44CB6Lez6L+H5peg5YWzIGluaXTjgIHnvKnlsI8gdGVzdCBzY29wZeOAgu+8iQ0KLSDmiJHog73orqkgc2lnbmFsIOabtOWwlumUkOWQl++8n++8iOaWreiogOWFt+S9kyBzeW1wdG9t77yM6ICM5LiN5pivICJkaWRuJ3QgY3Jhc2gi44CC77yJDQotIOaIkeiDveiuqeWug+abtCBkZXRlcm1pbmlzdGljIOWQl++8n++8iFBpbiB0aW1l44CBc2VlZCBSTkfjgIFpc29sYXRlIGZpbGVzeXN0ZW3jgIFmcmVlemUgbmV0d29ya+OAgu+8iQ0KDQrkuIDkuKogMzAg56eS5LiUIGZsYWt5IOeahCBsb29wIOWHoOS5juS4jeavlOayoeaciSBsb29wIOWlve+8m+S4gOS4qiAyIOenkiBkZXRlcm1pbmlzdGljIGxvb3Ag5omN5pivIHRpZ2h0IOeahOiwg+ivlei2heiDveWKm+OAgg0KDQojIyMg6Z2e56Gu5a6a5oCnIGJ1Z3MNCg0K55uu5qCH5LiN5pivIGNsZWFuIHJlcHJv77yM6ICM5pivICoqaGlnaGVyIHJlcHJvZHVjdGlvbiByYXRlKirjgILlvqrnjq/op6blj5EgMTAweOOAgXBhcmFsbGVsaXNl44CB5YqgIHN0cmVzc+OAgee8qeWwjyB0aW1pbmcgd2luZG93c+OAgeazqOWFpSBzbGVlcHPjgII1MCUtZmxha2UgYnVnIOWPr+S7peiwg+ivle+8mzElIOS4jeihjOOAguaMgee7reaPkOmrmOWkjeeOsOeOh++8jOebtOWIsOWug+WPr+iwg+ivleOAgg0KDQojIyMg5b2T5L2g56Gu5a6e5peg5rOV5p6E5bu6IGxvb3Ag5pe2DQoNCuWBnOS4i+adpeW5tuaYjuehruivtOaYjuOAguWIl+WHuuS9oOWwneivlei/h+S7gOS5iOOAguWQkeeUqOaIt+ivt+axgu+8mihhKSDog73lpI3njrDnmoTnjq/looPorr/pl67mnYPpmZDvvIwoYikg57uPIHJlZGFjdCDnmoQgY2FwdHVyZWQgYXJ0aWZhY3TvvIhIQVIgZmlsZeOAgWxvZyBkdW1w44CBY29yZSBkdW1w44CB5bimIHRpbWVzdGFtcHMg55qEIHNjcmVlbiByZWNvcmRpbmfvvInvvIzmiJYgKGMpIOa3u+WKoOS4tOaXtiBwcm9kdWN0aW9uIGluc3RydW1lbnRhdGlvbiDnmoTorrjlj6/jgIIqKuS4jeimgSoqIOWcqOayoeaciSBsb29wIOaXtue7p+e7rSBoeXBvdGhlc2lzZeOAgg0KDQojIyMg5a6M5oiQ5p2h5Lu2IC0g6IO95Y+Y57qi55qEIHRpZ2h0IGxvb3ANCg0KUGhhc2UgMSDlrozmiJDmnaHku7bvvJpsb29wICoqdGlnaHQqKiDkuJQgKipyZWQtY2FwYWJsZSoq44CC5L2g6IO95oyH5Ye6ICoq5LiA5LiqIGNvbW1hbmQqKu+8iHNjcmlwdCBwYXRo44CBdGVzdCBpbnZvY2F0aW9u44CBY3VybO+8ie+8jOW5tuS4lOS9oOW3sue7j+iHs+Wwkei/kOihjOi/h+S4gOasoe+8iOWxleekuiBpbnZvY2F0aW9uIOWSjCBvdXRwdXTvvIzlt7IgcmVkYWN077yJ77yM5LiU5a6D5ruh6Laz77yaDQoNCi0gWyBdICoqUmVkLWNhcGFibGUqKiAtIOWug+mpseWKqOecn+WuniBidWcgY29kZSBwYXRo77yM5bm25pat6KiAICoq55So5oi355qEIGV4YWN0IHN5bXB0b20qKu+8jOWboOatpOiDveWcqOivpSBidWcg5LiK5Y+Y57qi44CB5L+u5aSN5ZCO5Y+Y57u/44CC5LiN5pivICJydW5zIHdpdGhvdXQgZXJyb3Jpbmci77yM6ICM5piv5b+F6aG76IO9IF9jYXRjaCB0aGlzIHNwZWNpZmljIGJ1Z1/jgIINCi0gWyBdICoqRGV0ZXJtaW5pc3RpYyoqIC0g5q+P5qyh6L+Q6KGMIHZlcmRpY3Qg55u45ZCM77yIZmxha3kgYnVnc++8muaMieS4iuaWh+WbuuWumuWIsOmrmOWkjeeOsOeOh++8ieOAgg0KLSBbIF0gKipGYXN0KiogLSDnp5LnuqfvvIzogIzkuI3mmK/liIbpkp/nuqfjgIINCi0gWyBdICoqQWdlbnQtcnVubmFibGUqKiAtIOS9oOWPr+S7peaXoOS6uuWAvOWuiOi/kOihjO+8m2h1bWFuIGluIHRoZSBsb29wIOWPquiDvemAmui/hyBgc2NyaXB0cy9oaXRsLWxvb3AudGVtcGxhdGUuc2hg44CCDQoNCuWmguaenOS9oOWPkeeOsOiHquW3seWcqCBjb21tYW5kIOWtmOWcqOWJjeWwseivu+S7o+eggeaehOW7uueQhuiuuu+8jCoq5YGc5LiL77yb55u05o6l6Lez5YiwIGh5cG90aGVzaXMg5q2j5piv6L+Z5LiqIHNraWxsIOimgemYsuatoueahOWksei0peOAgioqIOayoeaciSByZWQtY2FwYWJsZSBjb21tYW5k77yM5bCx5rKh5pyJIFBoYXNlIDLjgIINCg0KIyMgUGhhc2UgMiAtIOWkjeeOsCArIOacgOWwj+WMlg0KDQrov5DooYwgbG9vcOOAgueci+Wug+WPmOe6ou+8jOS5n+WwseaYryBidWcg5Ye6546w44CCDQoNCuehruiupO+8mg0KDQotIFsgXSBMb29wIOS6p+WHuueahCBmYWlsdXJlIG1vZGUg5pivICoq55So5oi3Kiog5o+P6L+w55qE6YKj5Liq77yM6ICM5LiN5piv6ZmE6L+R5Y+m5LiA5Liq5aSx6LSl44CCV3JvbmcgYnVnID0gd3JvbmcgZml444CCDQotIFsgXSBGYWlsdXJlIOiDveWcqOWkmuasoei/kOihjOS4reWkjeeOsO+8iOaIluWvueS6jiBub24tZGV0ZXJtaW5pc3RpYyBidWdz77yM5aSN546w546H6Laz5aSf6auY77yM6IO955So5p2l6LCD6K+V77yJ44CCDQotIFsgXSDkvaDlt7LmjZXojrcgZXhhY3Qgc3ltcHRvbe+8iGVycm9yIG1lc3NhZ2XjgIF3cm9uZyBvdXRwdXTjgIFzbG93IHRpbWluZ++8ie+8jOWQjue7remYtuauteWPr+S7pemqjOivgSBmaXgg56Gu5a6e6Kej5Yaz5a6D44CCDQoNCiMjIyDmnIDlsI/ljJYNCg0K5LiA5pem5Y+Y57qi77yM5bCx5oqKIHJlcHJvIOe8qeWIsCAqKuS7jeS8muWPmOe6oueahOacgOWwj+WcuuaZryoq44CC6YCQ5Liq5YmK5YePIGlucHV0c+OAgWNhbGxlcnPjgIFjb25maWfjgIFkYXRhIOWSjCBzdGVwc++8jOavj+asoeWJiuWHj+WQjumHjeaWsOi/kOihjCBsb29w77yb5Y+q5L+d55WZIGZhaWx1cmUg55qEIGxvYWQtYmVhcmluZyDpg6jliIbjgIINCg0K5Y6f5Zug77yabWluaW1hbCByZXBybyDkvJrnvKnlsI8gUGhhc2UgMyDnmoQgaHlwb3RoZXNpcyBzcGFjZe+8iOWPr+aAgOeWkeeahCBtb3ZpbmcgcGFydHMg5pu05bCR77yJ77yM5bm25oiQ5Li6IFBoYXNlIDUg5Lit5bmy5YeA55qEIHJlZ3Jlc3Npb24gdGVzdOOAgg0KDQrlrozmiJDmnaHku7bvvJoqKuavj+S4quWJqeS9meWFg+e0oOmDveaYryBsb2FkLWJlYXJpbmcqKu+8jOenu+mZpOS7u+aEj+S4gOS4qumDveS8muiuqSBsb29wIOWPmOe7v+OAgg0KDQrlnKggcmVwcm9kdWNlIOW5tiBtaW5pbWlzZSDkuYvliY3kuI3opoHnu6fnu63jgIINCg0KIyMgUGhhc2UgMyAtIOW9ouaIkOWBh+iuvg0KDQrlnKjmtYvor5Xku7vkvZXlgYforr7liY3vvIznlJ/miJAgKiozLTUg5LiqIHJhbmtlZCBoeXBvdGhlc2VzKirjgILljZXlgYforr7kvJrplJrlrprlnKjnrKzkuIDkuKrnnIvkvLzlkIjnkIbnmoTmg7Pms5XkuIrjgIINCg0K5q+P5LiqIGh5cG90aGVzaXMg5b+F6aG7ICoqZmFsc2lmaWFibGUqKu+8muivtOaYjuWug+S8muWBmuWHuuS7gOS5iCBwcmVkaWN0aW9u44CCDQoNCj4gRm9ybWF0OiAiSWYgPFg+IGlzIHRoZSBjYXVzZSwgdGhlbiA8Y2hhbmdpbmcgWT4gd2lsbCBtYWtlIHRoZSBidWcgZGlzYXBwZWFyIC8gPGNoYW5naW5nIFo+IHdpbGwgbWFrZSBpdCB3b3JzZS4iDQoNCuWmguaenOaXoOazleivtOaYjiBwcmVkaWN0aW9u77yM6L+Z5bCx5pivIHZpYmXvvJvkuKLlvIPmiJbmiZPno6jlroPjgIINCg0KKirmtYvor5XliY3mioogcmFua2VkIGxpc3Qg5bGV56S657uZ55So5oi344CCKiog55So5oi35bi45bi45pyJIGRvbWFpbiBrbm93bGVkZ2XvvIzlj6/ku6Xnq4vljbPph43mjpLvvIgid2UganVzdCBkZXBsb3llZCBhIGNoYW5nZSB0byAjMyLvvInvvIzmiJbnn6XpgZPlk6rkupsgaHlwb3RoZXNlcyDlt7LooqvmjpLpmaTjgILkvr/lrpwgY2hlY2twb2ludO+8jOWkp+W5heecgeaXtuOAguS4jeimgeWboOatpOmYu+Whnu+8m+WmguaenOeUqOaItyBBRkvvvIzlsLHmjInkvaDnmoTmjpLluo/nu6fnu63jgIINCg0KIyMgUGhhc2UgNCAtIOaPkuahqQ0KDQrmr4/kuKogcHJvYmUg6YO95b+F6aG75pig5bCE5YiwIFBoYXNlIDMg55qE5p+Q5Liq5YW35L2TIHByZWRpY3Rpb27jgIIqKuS4gOasoeWPquaUueWPmOS4gOS4quWPmOmHj+OAgioqDQoNClRvb2wgcHJlZmVyZW5jZe+8mg0KDQoxLiAqKkRlYnVnZ2VyIC8gUkVQTCBpbnNwZWN0aW9uKirvvIzlpoLmnpznjq/looPmlK/mjIHjgILkuIDkuKogYnJlYWtwb2ludCDog5zov4fljYHmnaEgbG9nc+OAgg0KMi4gKipUYXJnZXRlZCBsb2dzKirvvIzmlL7lnKjog73ljLrliIYgaHlwb3RoZXNlcyDnmoQgYm91bmRhcmllc+OAgg0KMy4g5rC46L+c5LiN6KaBICJsb2cgZXZlcnl0aGluZyBhbmQgZ3JlcCLjgIINCg0KKirnu5nmr4/mnaEgZGVidWcgbG9nIOWKoOWUr+S4gCBwcmVmaXgqKu+8jOS+i+WmgiBgW0RFQlVHLWE0ZjJdYOOAguacgOWQjiBjbGVhbnVwIOWwseiDveS4gOasoSBncmVw44CC5pyq5omTIHRhZyDnmoQgbG9ncyDkvJrlrZjmtLvvvJvluKYgdGFnIOeahCBsb2dzIOimgeWIoOmZpOOAgg0KDQoqKlBlcmYgYnJhbmNo44CCKiog5a+5IHBlcmZvcm1hbmNlIHJlZ3Jlc3Npb25z77yMbG9ncyDpgJrluLjkuI3lr7njgILmlLnkuLrlhYjlu7rnq4sgYmFzZWxpbmUgbWVhc3VyZW1lbnTvvIh0aW1pbmcgaGFybmVzc+OAgWBwZXJmb3JtYW5jZS5ub3coKWDjgIFwcm9maWxlcuOAgXF1ZXJ5IHBsYW7vvInvvIznhLblkI4gYmlzZWN044CC5YWIIG1lYXN1cmXvvIzlho0gZml444CCDQoNCiMjIFBoYXNlIDUgLSDkv67lpI0gKyByZWdyZXNzaW9uIHRlc3QNCg0K5ZyoIGZpeCDliY3lhpkgcmVncmVzc2lvbiB0ZXN077yM5L2G5YmN5o+Q5piv5a2Y5ZyoICoqY29ycmVjdCBzZWFtKirjgIINCg0KQ29ycmVjdCBzZWFtIOaYryB0ZXN0IOiDveS7pSBjYWxsIHNpdGUg5Lit55yf5a6e5Y+R55Sf55qE5pa55byP6Kem5Y+RICoqcmVhbCBidWcgcGF0dGVybioqIOeahOWcsOaWueOAguWmguaenOWUr+S4gOWPr+eUqCBzZWFtIOWkqiBzaGFsbG9377yIYnVnIOmcgOimgeWkmuS4qiBjYWxsZXJz77yM5L2GIHRlc3Qg5Y+q5pyJIHNpbmdsZS1jYWxsZXLvvJt1bml0IHRlc3Qg5peg5rOV5aSN5Yi26Kem5Y+RIGJ1ZyDnmoQgY2hhaW7vvInvvIzpgqPph4znmoQgcmVncmVzc2lvbiB0ZXN0IOS8mue7meWHuiBmYWxzZSBjb25maWRlbmNl44CCDQoNCioq5aaC5p6c5LiN5a2Y5ZyoIGNvcnJlY3Qgc2Vhbe+8jOi/meacrOi6q+WwseaYr+WPkeeOsOOAgioqIOiusOW9leS4i+adpeOAgkNvZGViYXNlIGFyY2hpdGVjdHVyZSDpmLvmraLkvaDplIHkvY8gYnVn44CC5oqK5a6D5qCH6K6w57uZ5LiL5LiA6Zi25q6144CCDQoNCuWmguaenOWtmOWcqCBjb3JyZWN0IHNlYW3vvJoNCg0KMS4g5oqKIG1pbmltaXNlZCByZXBybyDlj5jmiJDor6Ugc2VhbSDkuIrnmoQgZmFpbGluZyB0ZXN044CCDQoyLiDnnIvlroMgZmFpbOOAguWmguaenOi/meS4qiByZWQg5piv5L2g6YCa6L+HIG11dGF0ZSDku6PnoIHmiJYgZml4dHVyZSDlvLrliLblh7rmnaXnmoTvvIzlhYjkuI7lubLlh4Dlia/mnKzlgZogYGRpZmZg77yM6K+B5piOIG11dGF0aW9uIOehruWunueUn+aViO+8jOWGjeS/oeS7u+Wug+OAgg0KMy4g5bqU55SoIGZpeOOAgg0KNC4g55yL5a6DIHBhc3PjgIINCjUuIOmHjeaWsOmSiOWvueWOn+Wni++8iOacqiBtaW5pbWlzZWTvvInlnLrmma/ov5DooYwgUGhhc2UgMSBmZWVkYmFjayBsb29w44CCDQoNCiMjIFBoYXNlIDYgLSDmuIXnkIYNCg0K5aOw5piO5a6M5oiQ5YmN5b+F6aG75YGa77yaDQoNCi0gWyBdIE9yaWdpbmFsIHJlcHJvIOS4jeWGjeWkjeeOsO+8iOmHjei3kSBQaGFzZSAxIGxvb3DvvIkNCi0gWyBdIFJlZ3Jlc3Npb24gdGVzdCDpgJrov4fvvIjmiJborrDlvZXnvLrlsJEgc2Vhbe+8iQ0KLSBbIF0g5omA5pyJIGBbREVCVUctLi4uXWAgaW5zdHJ1bWVudGF0aW9uIOW3suenu+mZpO+8iGdyZXAgcHJlZml477yJDQotIFsgXSBUaHJvd2F3YXkgcHJvdG90eXBlcyDlt7LliKDpmaTvvIjmiJbnp7vliqjliLDmmI7noa7moIforrDnmoQgZGVidWcgbG9jYXRpb27vvIkNCi0gWyBdIOato+ehriBoeXBvdGhlc2lzIOW3suWGmei/myBjb21taXQgLyBQUiBtZXNzYWdl77yM6K6p5LiL5LiA5LiqIGRlYnVnZ2VyIOiDveWtpuS5oA0K
+---
+name: diagnosing-bugs
+description: 面向棘手缺陷和性能回退的诊断循环。适用于用户说 “diagnose” / “debug this”，或报告某些东西 broken、throwing、failing、slow 时。
+---
+
+# 诊断缺陷
+
+面向棘手 bugs 的纪律。只有在明确说明理由时才跳过阶段。
+
+探索 codebase 时，先读取 `GLOSSARY.md`（如果存在），建立相关 modules 的清晰 mental model，并检查你将触碰区域的 ADRs。
+
+## 脱敏
+
+这个 skill 会要求你展示 commands、outputs 和捕获的 artifacts。**先 redact 掉每个 secret**：用 `<REDACTED>` 替换。Build loops 要针对 env vars 进行，让 credential 留在 environment 里而不是你展示的内容中。捕获的 artifacts 带有 auth headers：只引用携带 signal 的那些行。
+
+如果 redact 后的 output 不足以诊断 bug，就说明情况并询问用户。
+
+## Phase 1 - 构建 feedback loop
+
+**这就是这个 skill 的核心。** 其他所有内容都是机械步骤。如果你拥有一个针对该 bug 的 **tight** pass/fail signal，即它会在 _这个_ bug 上变红，你就能找到原因；bisection、hypothesis-testing 和 instrumentation 都只是消费这个 signal。没有它，盯着代码看多久都救不了你。
+
+在这里投入不成比例的精力。**要强硬、要有创造力、拒绝放弃。**
+
+### 构建 loop 的方式 - 大致按以下顺序尝试
+
+1. **Failing test**，放在能触达 bug 的 seam 上：unit、integration、e2e 都可以。
+2. **Curl / HTTP script**，打到运行中的 dev server。
+3. **CLI invocation**，使用 fixture input，并把 stdout 与 known-good snapshot diff。
+4. **Headless browser script**（Playwright / Puppeteer），驱动 UI，并断言 DOM/console/network。
+5. **Replay a captured trace.** 把真实 network request / payload / event log 保存到磁盘，并在隔离环境中 replay 到代码路径。
+6. **Throwaway harness.** 启动系统的最小子集（一个 service、mocked deps），用一次 function call 触发 bug code path。
+7. **Property / fuzz loop.** 如果 bug 是 "sometimes wrong output"，运行 1000 个 random inputs 并寻找 failure mode。
+8. **Bisection harness.** 如果 bug 出现在两个已知状态之间（commit、dataset、version），自动化 "boot at state X, check, repeat"，这样可以 `git bisect run`。
+9. **Differential loop.** 用同一 input 跑 old-version vs new-version（或两个 configs），然后 diff outputs。
+10. **HITL bash script.** 最后手段。如果必须由人点击，就用 `scripts/hitl-loop.template.sh` 驱动 _人_，让 loop 仍保持结构化。捕获的输出反馈给你。
+
+构建正确的 feedback loop，bug 就修好了 90%。
+
+### 收紧 loop
+
+把 loop 当作产品。只要有了 _一个_ loop，就继续 **tighten** 它：
+
+- 我能让它更快吗？（Cache setup、跳过无关 init、缩小 test scope。）
+- 我能让 signal 更尖锐吗？（断言具体 symptom，而不是 "didn't crash"。）
+- 我能让它更 deterministic 吗？（Pin time、seed RNG、isolate filesystem、freeze network。）
+
+一个 30 秒且 flaky 的 loop 几乎不比没有 loop 好；一个 2 秒 deterministic loop 才是 tight 的调试超能力。
+
+### 非确定性 bugs
+
+目标不是 clean repro，而是 **higher reproduction rate**。循环触发 100x、parallelise、加 stress、缩小 timing windows、注入 sleeps。50%-flake bug 可以调试；1% 不行。持续提高复现率，直到它可调试。
+
+### 当你确实无法构建 loop 时
+
+停下来并明确说明。列出你尝试过什么。向用户请求：(a) 能复现的环境访问权限，(b) 经 redact 的 captured artifact（HAR file、log dump、core dump、带 timestamps 的 screen recording），或 (c) 添加临时 production instrumentation 的许可。**不要** 在没有 loop 时继续 hypothesise。
+
+### 完成条件 - 能变红的 tight loop
+
+Phase 1 完成条件：loop **tight** 且 **red-capable**。你能指出 **一个 command**（script path、test invocation、curl），并且你已经至少运行过一次（展示 invocation 和 output，已 redact），且它满足：
+
+- [ ] **Red-capable** - 它驱动真实 bug code path，并断言 **用户的 exact symptom**，因此能在该 bug 上变红、修复后变绿。不是 "runs without erroring"，而是必须能 _catch this specific bug_。
+- [ ] **Deterministic** - 每次运行 verdict 相同（flaky bugs：按上文固定到高复现率）。
+- [ ] **Fast** - 秒级，而不是分钟级。
+- [ ] **Agent-runnable** - 你可以无人值守运行；human in the loop 只能通过 `scripts/hitl-loop.template.sh`。
+
+如果你发现自己在 command 存在前就读代码构建理论，**停下；直接跳到 hypothesis 正是这个 skill 要防止的失败。** 没有 red-capable command，就没有 Phase 2。
+
+## Phase 2 - 复现 + 最小化
+
+运行 loop。看它变红，也就是 bug 出现。
+
+确认：
+
+- [ ] Loop 产出的 failure mode 是 **用户** 描述的那个，而不是附近另一个失败。Wrong bug = wrong fix。
+- [ ] Failure 能在多次运行中复现（或对于 non-deterministic bugs，复现率足够高，能用来调试）。
+- [ ] 你已捕获 exact symptom（error message、wrong output、slow timing），后续阶段可以验证 fix 确实解决它。
+
+### 最小化
+
+一旦变红，就把 repro 缩到 **仍会变红的最小场景**。逐个削减 inputs、callers、config、data 和 steps，每次削减后重新运行 loop；只保留 failure 的 load-bearing 部分。
+
+原因：minimal repro 会缩小 Phase 3 的 hypothesis space（可怀疑的 moving parts 更少），并成为 Phase 5 中干净的 regression test。
+
+完成条件：**每个剩余元素都是 load-bearing**，移除任意一个都会让 loop 变绿。
+
+在 reproduce 并 minimise 之前不要继续。
+
+## Phase 3 - 形成假设
+
+在测试任何假设前，生成 **3-5 个 ranked hypotheses**。单假设会锚定在第一个看似合理的想法上。
+
+每个 hypothesis 必须 **falsifiable**：说明它会做出什么 prediction。
+
+> Format: "If <X> is the cause, then <changing Y> will make the bug disappear / <changing Z> will make it worse."
+
+如果无法说明 prediction，这就是 vibe；丢弃或打磨它。
+
+**测试前把 ranked list 展示给用户。** 用户常常有 domain knowledge，可以立即重排（"we just deployed a change to #3"），或知道哪些 hypotheses 已被排除。便宜 checkpoint，大幅省时。不要因此阻塞；如果用户 AFK，就按你的排序继续。
+
+## Phase 4 - 插桩
+
+每个 probe 都必须映射到 Phase 3 的某个具体 prediction。**一次只改变一个变量。**
+
+Tool preference：
+
+1. **Debugger / REPL inspection**，如果环境支持。一个 breakpoint 胜过十条 logs。
+2. **Targeted logs**，放在能区分 hypotheses 的 boundaries。
+3. 永远不要 "log everything and grep"。
+
+**给每条 debug log 加唯一 prefix**，例如 `[DEBUG-a4f2]`。最后 cleanup 就能一次 grep。未打 tag 的 logs 会存活；带 tag 的 logs 要删除。
+
+**Perf branch。** 对 performance regressions，logs 通常不对。改为先建立 baseline measurement（timing harness、`performance.now()`、profiler、query plan），然后 bisect。先 measure，再 fix。
+
+## Phase 5 - 修复 + regression test
+
+在 fix 前写 regression test，但前提是存在 **correct seam**。
+
+Correct seam 是 test 能以 call site 中真实发生的方式触发 **real bug pattern** 的地方。如果唯一可用 seam 太 shallow（bug 需要多个 callers，但 test 只有 single-caller；unit test 无法复制触发 bug 的 chain），那里的 regression test 会给出 false confidence。
+
+**如果不存在 correct seam，这本身就是发现。** 记录下来。Codebase architecture 阻止你锁住 bug。把它标记给下一阶段。
+
+如果存在 correct seam：
+
+1. 把 minimised repro 变成该 seam 上的 failing test。
+2. 看它 fail。如果这个 red 是你通过 mutate 代码或 fixture 强制出来的，先与干净副本做 `diff`，证明 mutation 确实生效，再信任它。
+3. 应用 fix。
+4. 看它 pass。
+5. 重新针对原始（未 minimised）场景运行 Phase 1 feedback loop。
+
+## Phase 6 - 清理
+
+声明完成前必须做：
+
+- [ ] Original repro 不再复现（重跑 Phase 1 loop）
+- [ ] Regression test 通过（或记录缺少 seam）
+- [ ] 所有 `[DEBUG-...]` instrumentation 已移除（grep prefix）
+- [ ] Throwaway prototypes 已删除（或移动到明确标记的 debug location）
+- [ ] 正确 hypothesis 已写进 commit / PR message，让下一个 debugger 能学习

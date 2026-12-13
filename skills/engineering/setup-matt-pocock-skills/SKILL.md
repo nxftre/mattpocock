@@ -1,1 +1,127 @@
-LS0tDQpuYW1lOiBzZXR1cC1tYXR0LXBvY29jay1za2lsbHMNCmRlc2NyaXB0aW9uOiAi5Li65q2k5LuT5bqT6YWN572uIGVuZ2luZWVyaW5nIHNraWxsc++8muiuvue9riBpc3N1ZSB0cmFja2Vy44CBdHJpYWdlIGxhYmVscyDor43msYfkuI4gZG9tYWluIGRvY3Mg5biD5bGA77yM5bm25YaZ5YWl5Lit5paH6L6T5Ye657qm5a6a44CC5Zyo6aaW5qyh5L2/55So5YW25LuWIGVuZ2luZWVyaW5nIHNraWxscyDliY3ov5DooYzkuIDmrKHjgIIiDQpkaXNhYmxlLW1vZGVsLWludm9jYXRpb246IHRydWUNCi0tLQ0KDQojIOmFjee9riBNYXR0IFBvY29jayDnmoQgU2tpbGxzDQoNCuaQreW7uiBlbmdpbmVlcmluZyBza2lsbHMg5omA5YGH5a6a55qE5q+P5LuT5bqT6YWN572u77yaDQoNCi0gKipJc3N1ZSB0cmFja2VyKiogLSBpc3N1ZXMg5a2Y5pS+5Zyo5ZOq6YeM77yI6buY6K6kIEdpdEh1Yu+8m+S5n+WOn+eUn+aUr+aMgSBsb2NhbCBtYXJrZG93bu+8iQ0KLSAqKlRyaWFnZSBsYWJlbHMqKiAtIOS6lOS4qiBjYW5vbmljYWwgdHJpYWdlIHJvbGVzIOS9v+eUqOeahOWtl+espuS4sg0KLSAqKkRvbWFpbiBkb2NzKiogLSBgR0xPU1NBUlkubWRgIOS4jiBBRFJzIOeahOS9jee9ru+8jOS7peWPiuivu+WPluWug+S7rOeahCBjb25zdW1lciBydWxlcw0KLSAqKuS4reaWh+i+k+WHuue6puWumioqIC0g5L2/55So6Ieq54S244CB5YeG56Gu55qE566A5L2T5Lit5paH77yM5L+d55WZ5b+F6KaB55qE5ZG95Luk44CB5qCH6K+G56ym5ZKM5LiT55So5pyv6K+tDQoNCui/meaYryBwcm9tcHQtZHJpdmVuIHNraWxs77yM5LiN5piv56Gu5a6a5oCn6ISa5pys44CC5YWI5o6i57Si77yM5bGV56S65Y+R546w77yM5LiO55So5oi356Gu6K6k77yM54S25ZCO5YaZ5YWl44CCDQoNCiMjIOa1geeoiw0KDQojIyMgMS4g5o6i57SiDQoNCuafpeeci+W9k+WJjSByZXBv77yM55CG6Kej6LW35aeL54q25oCB44CC6K+75Y+W5bey5pyJ5YaF5a6577yM5LiN6KaB5YGH6K6+77yaDQoNCi0gYGdpdCByZW1vdGUgLXZgIOWSjCBgLmdpdC9jb25maWdgIC0g6L+Z5pivIEdpdEh1YiByZXBvIOWQl++8n+aYr+WTquS4gOS4qu+8nw0KLSByZXBvIHJvb3Qg55qEIGBBR0VOVFMubWRgIOWSjCBgQ0xBVURFLm1kYCAtIOaYr+WQpuWtmOWcqO+8n+WFtuS4reaYr+WQpuW3suaciSBgIyMgQWdlbnQgc2tpbGxzYCBzZWN0aW9u77yfDQotIHJlcG8gcm9vdCDnmoQgYEdMT1NTQVJZLm1kYCDlkowgYEdMT1NTQVJZLU1BUC5tZGDvvIzku6Xlj4ogbGVnYWN5IOeahCBgQ09OVEVYVC5tZGAgLyBgQ09OVEVYVC1NQVAubWRg44CC5aaC5p6c5a2Y5ZyoIGxlZ2FjeSDmlofku7bvvIzmj5Dorq7nlKggYGdpdCBtdmAg5oqK5a6D5pS55ZCN5Li65a+55bqU55qEIGBHTE9TU0FSWWAg5ZCN56ew77yM5bm25pS55YaZIGBkb2NzL2FnZW50cy9kb21haW4ubWRgIOS4reeahOi/meS6m+WQjeensOOAgg0KLSBgZG9jcy9hZHIvYCDku6Xlj4rku7vkvZUgYHNyYy8qL2RvY3MvYWRyL2AgZGlyZWN0b3JpZXMNCi0gYGRvY3MvYWdlbnRzL2AgLSDov5nkuKogc2tpbGwg5LmL5YmN5piv5ZCm5bey57uP6L6T5Ye66L+H5YaF5a6577yfDQotIGAuc2NyYXRjaC9gIC0g6KGo5piO5bey57uP5Zyo5L2/55SoIGxvY2FsLW1hcmtkb3duIGlzc3VlIHRyYWNrZXIg57qm5a6aDQotIOaYr+WQpuW3suWuieijhSBgdHJpYWdlYCBza2lsbO+8iOacrCBza2lsbCDml4HovrnmnIkgYHRyaWFnZWAgZm9sZGVy77yM5oiWIGF2YWlsYWJsZSBza2lsbHMg5Lit5a2Y5ZyoIGB0cmlhZ2Vg77yJ77yf6L+Z5Yaz5a6aIFNlY3Rpb24gQiDmmK/lkKbov5DooYzjgIINCi0gTW9ub3JlcG8gc2lnbmFsc++8mmBwbnBtLXdvcmtzcGFjZS55YW1sYOOAgWBwYWNrYWdlLmpzb25gIOeahCBgd29ya3NwYWNlc2AgZmllbGTvvIzmiJblt7LmnInlhoXlrrnkuJTlkIToh6rluKYgYHNyYy9gIOeahCBgcGFja2FnZXMvKmDjgILlj6rmnInnnJ/mraPnmoTlpKflnosgbXVsdGktcGFja2FnZSByZXBvIOaJjeeul++8m+ayoeaciei/meS6myBzaWduYWwg5bCx5pivIHNpbmdsZS1jb250ZXh077yM5Yeg5LmO5omA5pyJIHJlcG8g6YO95aaC5q2k44CCDQoNCiMjIyAyLiDlkYjnjrDlj5HnjrDlubbor6Lpl64NCg0K5oC757uT5bey5pyJ5YaF5a655ZKM57y65aSx5YaF5a6544CC5oyJ6aG65bqP5aSE55CGIHNlY3Rpb25z77ya5q+P5qyh5LiA5LiqIHNlY3Rpb27jgIHkuIDkuKrlm57nrZTvvIzlho3ov5vlhaXkuIvkuIDkuKrjgIINCg0K5q+P5LiqIHNlY3Rpb24g6YO95YWI57uZIHJlY29tbWVuZGVkIGFuc3dlcu+8jOiuqeeUqOaIt+S4gOS4quivjeWwseiDveaOpeWPl+OAguWPquaciSBjaG9pY2Ug55yf5q2j5YiG5Y+J5pe25omN57uZ5LiA6KGMIGV4cGxhaW5lcu+8m2V4cGxvcmF0aW9uIOW3sue7j+ehruWumuetlOahiOaXtui3s+i/h+aVtOS4qiBzZWN0aW9u77yI5pyq5a6J6KOFIGB0cmlhZ2VgIOaXtui3s+i/hyBTZWN0aW9uIELvvJvmsqHmnIkgbW9ub3JlcG8g5pe26Lez6L+HIFNlY3Rpb24gQ++8ieOAgg0KDQoqKlNlY3Rpb24gQSAtIElzc3VlIHRyYWNrZXIuKioNCg0KPiBFeHBsYWluZXI6ICJpc3N1ZSB0cmFja2VyIiDmmK/ov5nkuKogcmVwbyDlrZjmlL4gaXNzdWVzIOeahOWcsOaWueOAgmB0by10aWNrZXRzYOOAgWB0cmlhZ2VgIOWSjCBgdG8tc3BlY2Ag562JIHNraWxscyDkvJrku47kuK3or7vlj5blubblhpnlhaXvvJvlroPku6zpnIDopoHnn6XpgZPmmK/osIPnlKggYGdoIGlzc3VlIGNyZWF0ZWDjgIHlnKggYC5zY3JhdGNoL2Ag5LiL5YaZIG1hcmtkb3duIOaWh+S7tu+8jOi/mOaYr+mBteW+quS9oOaPj+i/sOeahOWFtuS7luW3peS9nOa1geOAguivt+mAieaLqeS9oOWunumZheeUqOS6jui3n+i4qui/meS4qiByZXBvIOW3peS9nOeahOS9jee9ruOAgg0KDQrpu5jorqTlp7/mgIHvvJrov5nkupsgc2tpbGxzIOaYr+S4uiBHaXRIdWIg6K6+6K6h55qE44CC5aaC5p6cIGBnaXQgcmVtb3RlYCDmjIflkJEgR2l0SHVi77yM5o6o6I2QIEdpdEh1YuOAguWmguaenCBgZ2l0IHJlbW90ZWAg5oyH5ZCRIEdpdExhYu+8iGBnaXRsYWIuY29tYCDmiJYgc2VsZi1ob3N0ZWQgaG9zdO+8ie+8jOaOqOiNkCBHaXRMYWLjgILlkKbliJnvvIjmiJbnlKjmiLflgY/lpb3vvInvvIzmj5DkvpvvvJoNCg0KLSAqKkdpdEh1YioqIC0gaXNzdWVzIOS9jeS6jiByZXBvIOeahCBHaXRIdWIgSXNzdWVz77yI5L2/55SoIGBnaGAgQ0xJ77yJDQotICoqR2l0TGFiKiogLSBpc3N1ZXMg5L2N5LqOIHJlcG8g55qEIEdpdExhYiBJc3N1ZXPvvIjkvb/nlKggW2BnbGFiYF0oaHR0cHM6Ly9naXRsYWIuY29tL2dpdGxhYi1vcmcvY2xpKSBDTEnvvIkNCi0gKipMb2NhbCBtYXJrZG93bioqIC0gaXNzdWVzIOS9nOS4uuaWh+S7tuS9jeS6juacrCByZXBvIOeahCBgLnNjcmF0Y2gvPGZlYXR1cmU+L2Ag5LiL77yI6YCC5ZCI5Liq5Lq66aG555uu5oiW5rKh5pyJIHJlbW90ZSDnmoQgcmVwb3PvvIkNCi0gKipPdGhlcioq77yISmlyYeOAgUxpbmVhciDnrYnvvIktIOiuqeeUqOaIt+eUqOS4gOauteivneaPj+i/sOW3peS9nOa1ge+8m3NraWxsIOS8muaKiuWug+iusOW9leS4uiBmcmVlZm9ybSBwcm9zZQ0KDQrmiorpgInmi6norrDlvZXliLAgYGRvY3MvYWdlbnRzL2lzc3VlLXRyYWNrZXIubWRg44CCR2l0SHViIOWSjCBHaXRMYWIgdGVtcGxhdGVzIOW4puaciSDigJxQUnMgYXMgYSByZXF1ZXN0IHN1cmZhY2XigJ0gZmxhZ++8jOm7mOiupCAqKm9mZioq77yb5L+d5oyB5YWz6Zet5LiU5LiN6KaB5o+Q6Zeu44CC5oOz5oqKIGV4dGVybmFsIFBScyDmlL7lhaUgdHJpYWdlIHF1ZXVlIOeahOeUqOaIt+WPr+S7peS5i+WQjuebtOaOpeS/ruaUueaWh+S7tuOAgg0KDQpHaXRIdWIg5oiWIEdpdExhYiB0cmFja2VyIOmcgOimgeS4gOS4qiByZWFjaGFibGUg55qEIHJlcG/jgILlvZPnlKjmiLfpgInmi6nkuoblhbbkuK3kuIDkuKrvvIzogIzmsqHmnInku7vkvZUgYGdpdCByZW1vdGVgIOaMh+WQkeivpSBob3N0IOaXtu+8jOWFiOWQkeeUqOaIt+WPluW+lyByZXBvIFVSTCDlubbmjqXlpb3vvIjlv4XopoHml7YgYGdpdCBpbml0YO+8jOeEtuWQjiBgZ2l0IHJlbW90ZSBhZGQgb3JpZ2luIDx1cmw+YO+8ie+8jOWGjee7p+e7reWQjue7reatpemqpOOAguWcqOacrOebruW9leWGhei/kOihjCBgZ2ggcmVwbyB2aWV3YCAvIGBnbGFiIHJlcG8gdmlld2Ag6IO95omT5Y2w5Ye66K+l6aG555uu5bCx566X5a6M5oiQ77yb5aaC5p6c5LiN6IO977yM5YGc5LiL5p2l5bm25ZGK6K+J55So5oi357y65bCR5LuA5LmI44CCDQoNCioqU2VjdGlvbiBCIC0gVHJpYWdlIGxhYmVsIHZvY2FidWxhcnkuKiog5aaC5p6c5pyq5a6J6KOFIGB0cmlhZ2Vg77yM5a6M5YWo6Lez6L+H5pysIHNlY3Rpb27vvJvmnKrlronoo4XnmoQgc2tpbGwg5LiN6ZyA6KaBIGxhYmVsc+OAgg0KDQrlpoLmnpzlt7Llronoo4XvvIzlj6rpl67kuIDkuKrpl67popjvvJoNCg0KPiDmmK/lkKbkv53nlZnpu5jorqQgdHJpYWdlIGxhYmVsc++8n++8iHJlY29tbWVuZGVkOiAqKnllcyoq77yJDQoNCum7mOiupOWAvOaYr+S6lOS4qiBjYW5vbmljYWwgcm9sZXPvvIxsYWJlbCBzdHJpbmcg5LiOIHJvbGUgbmFtZSDnm7jlkIzvvJpgbmVlZHMtdHJpYWdlYOOAgWBuZWVkcy1pbmZvYOOAgWByZWFkeS1mb3ItYWdlbnRg44CBYHJlYWR5LWZvci1odW1hbmDjgIFgd29udGZpeGDjgILlm57nrZQgeWVzIOWwseWOn+agt+WGmeWFpeOAguWPquacieeUqOaIt+ivtCBub++8iOmAmuW4uOWboOS4uiB0cmFja2VyIOW3suS9v+eUqOWFtuS7luWQjeensO+8jOS+i+WmgueUqCBgYnVnOnRyaWFnZWAg6KGo56S6IGBuZWVkcy10cmlhZ2Vg77yJ5pe277yM5omN5pS26ZuGIG92ZXJyaWRlc++8jOmBv+WFjSBgdHJpYWdlYCDliJvlu7rph43lpI0gbGFiZWxz44CCDQoNCioqU2VjdGlvbiBDIC0gRG9tYWluIGRvY3MuKiog6buY6K6kICoqc2luZ2xlLWNvbnRleHQqKu+8mnJlcG8gcm9vdCDkuIvkuIDkuKogYEdMT1NTQVJZLm1kYCArIGBkb2NzL2Fkci9g44CC6L+Z6YCC5ZCI5Yeg5LmO5omA5pyJIHJlcG/vvIznm7TmjqXlhpnlhaXvvIzml6DpnIDmj5Dpl67jgIINCg0K5Y+q5pyJIGV4cGxvcmF0aW9uIOaJvuWIsCBtb25vcmVwbyBzaWduYWxzIOaXtu+8jOaJjeaPkOS+myAqKm11bHRpLWNvbnRleHQqKu+8iHJvb3Qg5LiLIGBHTE9TU0FSWS1NQVAubWRgIOaMh+WQkeavj+S4qiBjb250ZXh0IOeahCBgR0xPU1NBUlkubWRgIGZpbGVz77yJ77yM5bm256Gu6K6k55So5oi35oOz6KaB5ZOq56eNIGxheW91dOOAgg0KDQoqKlNlY3Rpb24gRCAtIOS4reaWh+i+k+WHuue6puWumuOAgioqIOm7mOiupOWKoOWFpeeugOS9k+S4reaWh+i+k+WHuue6puWumu+8jOebtOaOpeWGmeWFpe+8jOaXoOmcgOaPkOmXruOAgueUqOaIt+S9v+eUqOWFtuS7luivreiogOS4jiBhZ2VudCDkuqTmtYHml7bvvIzku6XnlKjmiLfpgInmi6nnmoTor63oqIDkuLrlh4bvvJvov5nmnaHnuqblrprlj6rnuqbmnZ/nroDkvZPkuK3mlofooajovr7jgIINCg0KIyMjIDMuIOehruiupOW5tue8lui+kQ0KDQrlkJHnlKjmiLflsZXnpLrojYnnqL/vvJoNCg0KLSDopoHmt7vliqDliLAgYENMQVVERS5tZGAgLyBgQUdFTlRTLm1kYCDnmoQgYCMjIEFnZW50IHNraWxsc2AgYmxvY2vvvIjpgInmi6nop4TliJnop4Egc3RlcCA077yJ77yM5YyF5ous5Lit5paH6L6T5Ye657qm5a6aDQotIGBkb2NzL2FnZW50cy9pc3N1ZS10cmFja2VyLm1kYOOAgWBkb2NzL2FnZW50cy9kb21haW4ubWRg77yM5Lul5Y+K5LuF5Zyo5a6J6KOF5LqGIGB0cmlhZ2VgIOaXtuaJjeacieeahCBgZG9jcy9hZ2VudHMvdHJpYWdlLWxhYmVscy5tZGAg5YaF5a65DQoNCuWGmeWFpeWJjeWFgeiuuOeUqOaIt+S/ruaUueOAgg0KDQojIyMgNC4g5YaZ5YWlDQoNCioq6YCJ5oup6KaB57yW6L6R55qE5paH5Lu277yaKioNCg0KLSDlpoLmnpwgYENMQVVERS5tZGAg5a2Y5Zyo77yM57yW6L6R5a6D44CCDQotIOWQpuWImeWmguaenCBgQUdFTlRTLm1kYCDlrZjlnKjvvIznvJbovpHlroPjgIINCi0g5aaC5p6c5Lik6ICF6YO95LiN5a2Y5Zyo77yM6K+i6Zeu55So5oi36KaB5Yib5bu65ZOq5LiA5Liq77yb5LiN6KaB5pu/55So5oi36YCJ5oup44CCDQoNCuW9kyBgQ0xBVURFLm1kYCDlt7LlrZjlnKjml7bvvIznu53kuI3liJvlu7ogYEFHRU5UUy5tZGDvvIjlj43kuYvkuqbnhLbvvInvvJvlp4vnu4jnvJbovpHlt7Lnu4/lrZjlnKjnmoTpgqPkuKrjgIINCg0K5aaC5p6c5omA6YCJ5paH5Lu25bey5pyJIGAjIyBBZ2VudCBza2lsbHNgIGJsb2Nr77yM5bCx5Y6f5Zyw5pu05paw5YW25YaF5a6577yM6ICM5LiN5piv6L+95Yqg6YeN5aSNIGJsb2Nr44CC5LiN6KaB6KaG55uW5ZGo5Zu0IHNlY3Rpb25zIOeahOeUqOaIt+e8lui+keOAgg0KDQpCbG9ja++8mg0KDQpgYGBtYXJrZG93bg0KIyMgQWdlbnQgc2tpbGxzDQoNCiMjIyBJc3N1ZSB0cmFja2VyDQoNCltvbmUtbGluZSBzdW1tYXJ5IG9mIHdoZXJlIGlzc3VlcyBhcmUgdHJhY2tlZF0uIFNlZSBgZG9jcy9hZ2VudHMvaXNzdWUtdHJhY2tlci5tZGAuDQoNCiMjIyBUcmlhZ2UgbGFiZWxzDQoNCltvbmUtbGluZSBzdW1tYXJ5IG9mIHRoZSBsYWJlbCB2b2NhYnVsYXJ5XS4gU2VlIGBkb2NzL2FnZW50cy90cmlhZ2UtbGFiZWxzLm1kYC4NCg0KIyMjIERvbWFpbiBkb2NzDQoNCltvbmUtbGluZSBzdW1tYXJ5IG9mIGxheW91dCAtICJzaW5nbGUtY29udGV4dCIgb3IgIm11bHRpLWNvbnRleHQiXS4gU2VlIGBkb2NzL2FnZW50cy9kb21haW4ubWRgLg0KDQojIyMg5Lit5paH6L6T5Ye6DQoNCuS9v+eUqOeugOS9k+S4reaWh+S6pOa1geaXtu+8jOihqOi+vuW6lOiHqueEtuOAgeebtOaOpeOAguaZrumAmuWPmei/sOS9v+eUqOWujOaVtOS4reaWh++8m+S4k+eUqOamguW/temmluasoeWHuueOsOaXtuWPr+mZhOiLseaWh++8jOWQjuaWh+ayv+eUqOS4gOiHtOeahOS4reaWh+ensOWRvOOAguS6p+WTgeWQjeOAgeWRveS7pOOAgeS7o+eggeagh+ivhuespuWSjOmFjee9ruWAvOS/neaMgeWOn+agt+OAguaPkOmXruOAgeS7u+WKoeWSjOeKtuaAgeaxh+aKpeW6lOa4healmuivtOaYjuWunumZheihjOWKqOS4jue7k+aenO+8jOS4jemAkOWtl+ebtOivkeiLseaWh++8jOS4jeWghuegjOacr+ivreOAgua2ieWPiueKtuaAgeOAgeadoeS7tuWSjOaTjeS9nOaXtu+8jOS/neaMgeWQq+S5ieWHhuehruOAgg0KYGBgDQoNCuWPquacieWuieijheS6hiBgdHJpYWdlYCDkuJQgU2VjdGlvbiBCIOWunumZhei/kOihjOaXtu+8jOaJjeWMheWQqyBgIyMjIFRyaWFnZSBsYWJlbHNgIHN1Yi1ibG9jayDlubblhpnlhaUgYGRvY3MvYWdlbnRzL3RyaWFnZS1sYWJlbHMubWRg77yb5ZCm5YiZ5Lik6ICF6YO955yB55Wl44CCDQoNCuW9kyBTZWN0aW9uIEIg5ZyoIEdpdEh1YiDmiJYgR2l0TGFiIOS4iui/kOihjOWQju+8jOWIm+W7uiB0cmFja2VyIOe8uuWkseeahOavj+S4quW3sumFjee9riBsYWJlbO+8iGBnaCBsYWJlbCBjcmVhdGVgIC8gYGdsYWIgbGFiZWwgY3JlYXRlYO+8ieOAgg0KDQrnhLblkI7kvb/nlKjmnKwgc2tpbGwgZm9sZGVyIOS4reeahCBzZWVkIHRlbXBsYXRlcyDkvZzkuLrotbfngrnlhpkgZG9jcyBmaWxlc++8mg0KDQotIFtpc3N1ZS10cmFja2VyLWdpdGh1Yi5tZF0oLi9pc3N1ZS10cmFja2VyLWdpdGh1Yi5tZCkgLSBHaXRIdWIgaXNzdWUgdHJhY2tlcg0KLSBbaXNzdWUtdHJhY2tlci1naXRsYWIubWRdKC4vaXNzdWUtdHJhY2tlci1naXRsYWIubWQpIC0gR2l0TGFiIGlzc3VlIHRyYWNrZXINCi0gW2lzc3VlLXRyYWNrZXItbG9jYWwubWRdKC4vaXNzdWUtdHJhY2tlci1sb2NhbC5tZCkgLSBsb2NhbC1tYXJrZG93biBpc3N1ZSB0cmFja2VyDQotIFt0cmlhZ2UtbGFiZWxzLm1kXSguL3RyaWFnZS1sYWJlbHMubWQpIC0gbGFiZWwgbWFwcGluZ++8iOS7heW9k+WuieijheS6hiBgdHJpYWdlYO+8iQ0KLSBbZG9tYWluLm1kXSguL2RvbWFpbi5tZCkgLSBkb21haW4gZG9jIGNvbnN1bWVyIHJ1bGVzICsgbGF5b3V0DQoNCuWvueS6jiAib3RoZXIiIGlzc3VlIHRyYWNrZXJz77yM5qC55o2u55So5oi35o+P6L+w5LuO5aS05YaZIGBkb2NzL2FnZW50cy9pc3N1ZS10cmFja2VyLm1kYOOAgg0KDQojIyMgNS4g5a6M5oiQDQoNCuWRiuivieeUqOaItyBzZXR1cCDlt7LlrozmiJDvvIzku6Xlj4rlk6rkupsgZW5naW5lZXJpbmcgc2tpbGxzIOeOsOWcqOS8muivu+WPlui/meS6m+aWh+S7tuOAguivtOaYjuS7luS7rOS5i+WQjuWPr+S7peebtOaOpee8lui+kSBgZG9jcy9hZ2VudHMvKi5tZGDvvJvlj6rmnInlvZPku5bku6zmg7PliIfmjaIgaXNzdWUgdHJhY2tlcnMg5oiW5LuO5aS05byA5aeL5pe277yM5omN6ZyA6KaB6YeN5paw6L+Q6KGM5q2kIHNraWxs44CC5Lit5paH6L6T5Ye657qm5a6a5YaZ5Zyo6aG555uu55qEIGFnZW50IOmFjee9ruS4re+8jOWPr+S7peebtOaOpee8lui+ke+8m+abtOaWsCBza2lsbHMg5ZCO5Y+v6YeN5paw6L+Q6KGMIHNldHVw77yM5oqK5paw5aKe57qm5a6a6KGl5YWl546w5pyJIGAjIyBBZ2VudCBza2lsbHNgIGJsb2Nr77yM5ZCM5pe25L+d55WZ5ZGo5Zu055qE55So5oi357yW6L6R44CCDQo=
+---
+name: setup-matt-pocock-skills
+description: "为此仓库配置 engineering skills：设置 issue tracker、triage labels 词汇与 domain docs 布局，并写入中文输出约定。在首次使用其他 engineering skills 前运行一次。"
+disable-model-invocation: true
+---
+
+# 配置 Matt Pocock 的 Skills
+
+搭建 engineering skills 所假定的每仓库配置：
+
+- **Issue tracker** - issues 存放在哪里（默认 GitHub；也原生支持 local markdown）
+- **Triage labels** - 五个 canonical triage roles 使用的字符串
+- **Domain docs** - `GLOSSARY.md` 与 ADRs 的位置，以及读取它们的 consumer rules
+- **中文输出约定** - 使用自然、准确的简体中文，保留必要的命令、标识符和专用术语
+
+这是 prompt-driven skill，不是确定性脚本。先探索，展示发现，与用户确认，然后写入。
+
+## 流程
+
+### 1. 探索
+
+查看当前 repo，理解起始状态。读取已有内容，不要假设：
+
+- `git remote -v` 和 `.git/config` - 这是 GitHub repo 吗？是哪一个？
+- repo root 的 `AGENTS.md` 和 `CLAUDE.md` - 是否存在？其中是否已有 `## Agent skills` section？
+- repo root 的 `GLOSSARY.md` 和 `GLOSSARY-MAP.md`，以及 legacy 的 `CONTEXT.md` / `CONTEXT-MAP.md`。如果存在 legacy 文件，提议用 `git mv` 把它改名为对应的 `GLOSSARY` 名称，并改写 `docs/agents/domain.md` 中的这些名称。
+- `docs/adr/` 以及任何 `src/*/docs/adr/` directories
+- `docs/agents/` - 这个 skill 之前是否已经输出过内容？
+- `.scratch/` - 表明已经在使用 local-markdown issue tracker 约定
+- 是否已安装 `triage` skill（本 skill 旁边有 `triage` folder，或 available skills 中存在 `triage`）？这决定 Section B 是否运行。
+- Monorepo signals：`pnpm-workspace.yaml`、`package.json` 的 `workspaces` field，或已有内容且各自带 `src/` 的 `packages/*`。只有真正的大型 multi-package repo 才算；没有这些 signal 就是 single-context，几乎所有 repo 都如此。
+
+### 2. 呈现发现并询问
+
+总结已有内容和缺失内容。按顺序处理 sections：每次一个 section、一个回答，再进入下一个。
+
+每个 section 都先给 recommended answer，让用户一个词就能接受。只有 choice 真正分叉时才给一行 explainer；exploration 已经确定答案时跳过整个 section（未安装 `triage` 时跳过 Section B；没有 monorepo 时跳过 Section C）。
+
+**Section A - Issue tracker.**
+
+> Explainer: "issue tracker" 是这个 repo 存放 issues 的地方。`to-tickets`、`triage` 和 `to-spec` 等 skills 会从中读取并写入；它们需要知道是调用 `gh issue create`、在 `.scratch/` 下写 markdown 文件，还是遵循你描述的其他工作流。请选择你实际用于跟踪这个 repo 工作的位置。
+
+默认姿态：这些 skills 是为 GitHub 设计的。如果 `git remote` 指向 GitHub，推荐 GitHub。如果 `git remote` 指向 GitLab（`gitlab.com` 或 self-hosted host），推荐 GitLab。否则（或用户偏好），提供：
+
+- **GitHub** - issues 位于 repo 的 GitHub Issues（使用 `gh` CLI）
+- **GitLab** - issues 位于 repo 的 GitLab Issues（使用 [`glab`](https://gitlab.com/gitlab-org/cli) CLI）
+- **Local markdown** - issues 作为文件位于本 repo 的 `.scratch/<feature>/` 下（适合个人项目或没有 remote 的 repos）
+- **Other**（Jira、Linear 等）- 让用户用一段话描述工作流；skill 会把它记录为 freeform prose
+
+把选择记录到 `docs/agents/issue-tracker.md`。GitHub 和 GitLab templates 带有 “PRs as a request surface” flag，默认 **off**；保持关闭且不要提问。想把 external PRs 放入 triage queue 的用户可以之后直接修改文件。
+
+GitHub 或 GitLab tracker 需要一个 reachable 的 repo。当用户选择了其中一个，而没有任何 `git remote` 指向该 host 时，先向用户取得 repo URL 并接好（必要时 `git init`，然后 `git remote add origin <url>`），再继续后续步骤。在本目录内运行 `gh repo view` / `glab repo view` 能打印出该项目就算完成；如果不能，停下来并告诉用户缺少什么。
+
+**Section B - Triage label vocabulary.** 如果未安装 `triage`，完全跳过本 section；未安装的 skill 不需要 labels。
+
+如果已安装，只问一个问题：
+
+> 是否保留默认 triage labels？（recommended: **yes**）
+
+默认值是五个 canonical roles，label string 与 role name 相同：`needs-triage`、`needs-info`、`ready-for-agent`、`ready-for-human`、`wontfix`。回答 yes 就原样写入。只有用户说 no（通常因为 tracker 已使用其他名称，例如用 `bug:triage` 表示 `needs-triage`）时，才收集 overrides，避免 `triage` 创建重复 labels。
+
+**Section C - Domain docs.** 默认 **single-context**：repo root 下一个 `GLOSSARY.md` + `docs/adr/`。这适合几乎所有 repo，直接写入，无需提问。
+
+只有 exploration 找到 monorepo signals 时，才提供 **multi-context**（root 下 `GLOSSARY-MAP.md` 指向每个 context 的 `GLOSSARY.md` files），并确认用户想要哪种 layout。
+
+**Section D - 中文输出约定。** 默认加入简体中文输出约定，直接写入，无需提问。用户使用其他语言与 agent 交流时，以用户选择的语言为准；这条约定只约束简体中文表达。
+
+### 3. 确认并编辑
+
+向用户展示草稿：
+
+- 要添加到 `CLAUDE.md` / `AGENTS.md` 的 `## Agent skills` block（选择规则见 step 4），包括中文输出约定
+- `docs/agents/issue-tracker.md`、`docs/agents/domain.md`，以及仅在安装了 `triage` 时才有的 `docs/agents/triage-labels.md` 内容
+
+写入前允许用户修改。
+
+### 4. 写入
+
+**选择要编辑的文件：**
+
+- 如果 `CLAUDE.md` 存在，编辑它。
+- 否则如果 `AGENTS.md` 存在，编辑它。
+- 如果两者都不存在，询问用户要创建哪一个；不要替用户选择。
+
+当 `CLAUDE.md` 已存在时，绝不创建 `AGENTS.md`（反之亦然）；始终编辑已经存在的那个。
+
+如果所选文件已有 `## Agent skills` block，就原地更新其内容，而不是追加重复 block。不要覆盖周围 sections 的用户编辑。
+
+Block：
+
+```markdown
+## Agent skills
+
+### Issue tracker
+
+[one-line summary of where issues are tracked]. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+[one-line summary of the label vocabulary]. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+[one-line summary of layout - "single-context" or "multi-context"]. See `docs/agents/domain.md`.
+
+### 中文输出
+
+使用简体中文交流时，表达应自然、直接。普通叙述使用完整中文；专用概念首次出现时可附英文，后文沿用一致的中文称呼。产品名、命令、代码标识符和配置值保持原样。提问、任务和状态汇报应清楚说明实际行动与结果，不逐字直译英文，不堆砌术语。涉及状态、条件和操作时，保持含义准确。
+```
+
+只有安装了 `triage` 且 Section B 实际运行时，才包含 `### Triage labels` sub-block 并写入 `docs/agents/triage-labels.md`；否则两者都省略。
+
+当 Section B 在 GitHub 或 GitLab 上运行后，创建 tracker 缺失的每个已配置 label（`gh label create` / `glab label create`）。
+
+然后使用本 skill folder 中的 seed templates 作为起点写 docs files：
+
+- [issue-tracker-github.md](./issue-tracker-github.md) - GitHub issue tracker
+- [issue-tracker-gitlab.md](./issue-tracker-gitlab.md) - GitLab issue tracker
+- [issue-tracker-local.md](./issue-tracker-local.md) - local-markdown issue tracker
+- [triage-labels.md](./triage-labels.md) - label mapping（仅当安装了 `triage`）
+- [domain.md](./domain.md) - domain doc consumer rules + layout
+
+对于 "other" issue trackers，根据用户描述从头写 `docs/agents/issue-tracker.md`。
+
+### 5. 完成
+
+告诉用户 setup 已完成，以及哪些 engineering skills 现在会读取这些文件。说明他们之后可以直接编辑 `docs/agents/*.md`；只有当他们想切换 issue trackers 或从头开始时，才需要重新运行此 skill。中文输出约定写在项目的 agent 配置中，可以直接编辑；更新 skills 后可重新运行 setup，把新增约定补入现有 `## Agent skills` block，同时保留周围的用户编辑。

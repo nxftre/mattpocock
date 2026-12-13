@@ -1,1 +1,112 @@
-LS0tDQpuYW1lOiB0cmlhZ2UNCmRlc2NyaXB0aW9uOiDorqkgaXNzdWVzIOWSjCBleHRlcm5hbCBQUnMg6YCa6L+H5LiA57uEIHRyaWFnZSByb2xlcyDnirbmgIHmnLrvvIzliIbnsbvjgIHpqozor4HjgIHlv4XopoHml7YgZ3JpbGxpbmfvvIzlubblhpnlh7ogYWdlbnQtcmVhZHkgYnJpZWZz44CCDQpkaXNhYmxlLW1vZGVsLWludm9jYXRpb246IHRydWUNCi0tLQ0KDQojIFRyaWFnZQ0KDQrpgJrov4fkuIDnu4TlsI/lnosgdHJpYWdlIHJvbGVzIHN0YXRlIG1hY2hpbmXvvIzlnKjpobnnm64gaXNzdWUgdHJhY2tlciDkuK3np7vliqggaXNzdWVz44CCDQoNCuWmguaenOi/meS4qiByZXBvIOaKiiBleHRlcm5hbCBwdWxsIHJlcXVlc3RzIOW9k+S9nCByZXF1ZXN0IHN1cmZhY2XvvIjop4EgaXNzdWUtdHJhY2tlciDphY3nva7vvInvvIx0cmlhZ2Ug5Lmf6KaG55uW5a6D5Lus77yaKipQUiDmmK/luKbpmYTliqDku6PnoIHnmoQgaXNzdWUqKu+8jOebuOWQjOeahCByb2xlc+OAgeebuOWQjOeahCBzdGF0ZXPjgIHnm7jlkIznmoQgbWFjaGluZe+8jOWPquacieS4i+mdouagh+iusOS4uiDigJxmb3IgYSBQUuKAnSDnmoTlh6DlpITlt67lvILjgILmjIkgdHJhY2tlciDphY3nva7mioroo7ggYCM0MmAg6Kej5p6Q5Li6IGlzc3VlIOaIliBQUuOAgg0KDQpUcmlhZ2Ug5pyf6Ze05Y+R5biD5YiwIGlzc3VlIHRyYWNrZXIg55qE5q+P5p2hIGNvbW1lbnQg5oiWIGlzc3VlICoq5b+F6aG7Kirku6XmraQgZGlzY2xhaW1lciDlvIDlpLTvvJoNCg0KYGBgDQo+ICpUaGlzIHdhcyBnZW5lcmF0ZWQgYnkgQUkgZHVyaW5nIHRyaWFnZS4qDQpgYGANCg0KIyMg5Y+C6ICD5paH5qGjDQoNCi0gW0FHRU5ULUJSSUVGLm1kXShBR0VOVC1CUklFRi5tZCnvvJrlpoLkvZXlhpnmjIHkuYXlj6/nlKjnmoQgYWdlbnQgYnJpZWZzDQotIFtPVVQtT0YtU0NPUEUubWRdKE9VVC1PRi1TQ09QRS5tZCnvvJpgLm91dC1vZi1zY29wZS9gIGtub3dsZWRnZSBiYXNlIOWmguS9leW3peS9nA0KDQojIyBSb2xlcw0KDQrkuKTkuKogKipjYXRlZ29yeSoqIHJvbGVz77yaDQoNCi0gYGJ1Z2DvvJrmn5DkuKrkuJzopb/lnY/kuoYNCi0gYGVuaGFuY2VtZW50YO+8muaWsOWKn+iDveaIluaUuei/mw0KDQrkupTkuKogKipzdGF0ZSoqIHJvbGVz77yaDQoNCi0gYG5lZWRzLXRyaWFnZWDvvJptYWludGFpbmVyIOmcgOimgeivhOS8sA0KLSBgbmVlZHMtaW5mb2DvvJrnrYnlvoUgcmVwb3J0ZXIg5o+Q5L6b5pu05aSa5L+h5oGvDQotIGByZWFkeS1mb3ItYWdlbnRg77ya5bey5a6M5pW06K+05piO77yM5YeG5aSH57uZIEFGSyBhZ2VudCDmjqXmiYsNCi0gYHJlYWR5LWZvci1odW1hbmDvvJrpnIDopoHkurrlt6Xlrp7njrANCi0gYHdvbnRmaXhg77ya5LiN5Lya5aSE55CGDQoNCuWvuSBQUiDogIzoqIDvvIznm7jlkIznmoQgc3RhdGVzIOWvueeFp+mZhOWKoOS7o+eggeadpeino+ivu++8mmByZWFkeS1mb3ItYWdlbnRgIOihqOekuuW3sumZhOWKoCBicmllZuOAgWFnZW50IOW6lOWvuSBkaWZmIOmHh+WPluS4i+S4gOatpe+8m2ByZWFkeS1mb3ItaHVtYW5gIOihqOekuuW3suWHhuWkh+WlveeUseS6uuexuyBtZXJnZeOAgg0KDQrmr4/kuKrlt7IgdHJpYWdlIOeahCBpc3N1ZSDlupTor6XliJrlpb3mkLrluKbkuIDkuKogY2F0ZWdvcnkgcm9sZSDlkozkuIDkuKogc3RhdGUgcm9sZeOAguWmguaenCBzdGF0ZSByb2xlcyDlhrLnqoHvvIzmoIforrDlh7rmnaXlubblhYjor6Lpl64gbWFpbnRhaW5lcu+8jOWGjeWBmuWFtuS7luS6i+OAgg0KDQrov5nkupvmmK8gY2Fub25pY2FsIHJvbGUgbmFtZXPvvJtpc3N1ZSB0cmFja2VyIOS4reWunumZheS9v+eUqOeahCBsYWJlbCBzdHJpbmdzIOWPr+iDveS4jeWQjOOAguaYoOWwhOW6lOivpeW3sue7j+aPkOS+m+e7meS9oO+8m+WmguaenOayoeacie+8jOivt+iuqeeUqOaIt+i/kOihjCBgL3NldHVwLW1hdHQtcG9jb2NrLXNraWxsc2DjgIINCg0KU3RhdGUgdHJhbnNpdGlvbnPvvJrmnKrmoIforrDnmoQgaXNzdWUg6YCa5bi45YWI6L+b5YWlIGBuZWVkcy10cmlhZ2Vg77yb5LmL5ZCO56e75Yqo5YiwIGBuZWVkcy1pbmZvYOOAgWByZWFkeS1mb3ItYWdlbnRg44CBYHJlYWR5LWZvci1odW1hbmAg5oiWIGB3b250Zml4YOOAgmBuZWVkcy1pbmZvYCDlnKggcmVwb3J0ZXIg5Zue5aSN5ZCO5Zue5YiwIGBuZWVkcy10cmlhZ2Vg44CCTWFpbnRhaW5lciDlj6/ku6Xpmo/ml7Ygb3ZlcnJpZGXvvJvlr7nnnIvotbfmnaXlvILluLjnmoQgdHJhbnNpdGlvbnMg5qCH6K6w5bm25Zyo57un57ut5YmN6K+i6Zeu44CCDQoNCiMjIOiwg+eUqA0KDQpNYWludGFpbmVyIOiwg+eUqCBgL3RyaWFnZWDvvIzlubbnlKjoh6rnhLbor63oqIDmj4/ov7Dmg7PopoHku4DkuYjjgILop6Pph4ror7fmsYLlubbooYzliqjjgILnpLrkvovvvJoNCg0KLSAiU2hvdyBtZSBhbnl0aGluZyB0aGF0IG5lZWRzIG15IGF0dGVudGlvbiINCi0gIkxldCdzIGxvb2sgYXQgIzQyIu+8iGlzc3VlIOaIliBQUu+8iQ0KLSAiTW92ZSAjNDIgdG8gcmVhZHktZm9yLWFnZW50Ig0KLSAiV2hhdCdzIHJlYWR5IGZvciBhZ2VudHMgdG8gcGljayB1cD8iDQoNCiMjIOWxleekuumcgOimgeWFs+azqOeahOWGheWuuQ0KDQrmn6Xor6IgaXNzdWUgdHJhY2tlcu+8jOW5tuaMieacgOaXp+S8mOWFiOWxleekuuS4ieS4qiBidWNrZXRz77yaDQoNCjEuICoqVW5sYWJlbGVkKirvvJrku47mnKogdHJpYWdlZOOAgg0KMi4gKipgbmVlZHMtdHJpYWdlYCoq77yaZXZhbHVhdGlvbiBpbiBwcm9ncmVzc+OAgg0KMy4gKipgbmVlZHMtaW5mb2Agd2l0aCByZXBvcnRlciBhY3Rpdml0eSBzaW5jZSB0aGUgbGFzdCB0cmlhZ2Ugbm90ZXMqKu+8mumcgOimgemHjeaWsOivhOS8sOOAgg0KDQrlvZMgUFJzIOWcqOiMg+WbtOWGheaXtu+8jOaKiiBleHRlcm5hbCBQUnMg57qz5YWl6L+Z5LqbIGJ1Y2tldHPvvIzlubbkuLrmr4/ooYzmoIfms6ggYFtQUl1gIOaIliBgW2lzc3VlXWDjgIJEaXNjb3Zlcnkg5Y+q5rWu546wICpleHRlcm5hbCogUFJz77yIdHJhY2tlciDphY3nva7lrprkuYnkuobosIHnrpcgZXh0ZXJuYWzvvInvvIxjb2xsYWJvcmF0b3Ig5q2j5Zyo6L+b6KGM55qEIFBSIOS4jeaYryB0cmlhZ2Ug5bel5L2c44CC6L+Z5Liq6L+H5ruk5LuF55So5LqOIGRpc2NvdmVyee+8m+iiq+aYjuehrueCueWQjeeahCBQUiDml6DorrrkvZzogIXmmK/osIHpg73kvJrooqsgdHJpYWdl44CCDQoNCuaYvuekuuavj+S4qiBidWNrZXQg55qE5pWw6YeP77yM5Lul5Y+K5q+P5LiqIGlzc3VlIOeahOS4gOihjOaRmOimgeOAguiuqSBtYWludGFpbmVyIOmAieaLqeOAgg0KDQojIyDlr7nlhbfkvZPnmoQgaXNzdWUg5oiWIFBSIOWBmiB0cmlhZ2UNCg0KMS4gKipHYXRoZXIgY29udGV4dC4qKiDor7vlj5blrozmlbQgaXNzdWUg5oiWIFBS77yIYm9keeOAgWNvbW1lbnRz44CBbGFiZWxz44CBYXV0aG9y44CBZGF0ZXPvvJvlr7kgUFIg6L+Y5YyF5ousIGRpZmbvvInjgILop6PmnpDku7vkvZXkuYvliY3nmoQgdHJpYWdlIG5vdGVz77yM6YG/5YWN6YeN5paw6K+i6Zeu5bey6Kej5Yaz55qE6Zeu6aKY44CC5L2/55So6aG555uuIGRvbWFpbiBnbG9zc2FyeSDmjqLntKIgY29kZWJhc2XvvIzlubbpgbXlrojnm7jlhbMgQURSc+OAguWvueeFpyBjb2RlYmFzZSDov5DooYzkuKTpobnmo4Dmn6XvvJooYSkgKipyZWR1bmRhbmN5KirvvJrmjIkgZG9tYWluIGNvbmNlcHTvvIjogIzkuI3ku4XmmK/or7fmsYLnmoTmjqrovp7vvInmkJzntKLmiYDor7fmsYIgYmVoYXZpb3Ig55qE546w5pyJ5a6e546w77yM5bm25oql5ZGK5L2g5p+l5om+6L+H55qE5Zyw5pa544CC5aaC5p6c5om+5Yiw77yM6YKj5bCx5piv5LiA5Liq5bey5a6e546w55qEIGB3b250Zml4YO+8iHN0ZXAgNe+8ieOAgihiKSAqKnByaW9yIHJlamVjdGlvbioq77ya6K+75Y+WIGAub3V0LW9mLXNjb3BlLyoubWRg77yM5bm25rWu546w5Lu75L2V5LiO5q2k6K+35rGC55u45Ly855qE5pei5b6A5ouS57ud44CCDQoNCjIuICoqUmVjb21tZW5kLioqIOWRiuiviSBtYWludGFpbmVyIOS9oOeahCBjYXRlZ29yeSDlkowgc3RhdGUg5o6o6I2Q5Y+K55CG55Sx77yM5bm257uZ5Ye65LiO6K+35rGC55u45YWz55qE566A55+tIGNvZGViYXNlIHN1bW1hcnnvvIjljIXmi6zlroPmmK/lkKblt7Lnu4/lrp7njrDvvInjgILnrYnlvoXmjIfnpLrjgIINCg0KMy4gKipWZXJpZnkgdGhlIGNsYWltLioqIOWcqOS7u+S9lSBncmlsbGluZyDliY3vvIzmo4Dmn6Xor6UgY2xhaW0g5piv5ZCm5oiQ56uL44CC5a+5IGJ1Z++8jOS7jiByZXBvcnRlciDnmoTmraXpqqTlpI3njrDjgILlr7kgUFLvvIznoa7orqQgZGlmZiDlgZrliLDkuoblroPmiYDlo7Dnp7DnmoTvvJpjaGVja291dCDlroPvvIzov5DooYznm7jlhbMgdGVzdHMg5oiWIGNvbW1hbmRz44CC5oql5ZGK5Y+R55Sf5LqG5LuA5LmI77ya5bey56Gu6K6k77yI6ZmEIGNvZGUgcGF0aO+8ieOAgeWksei0pe+8jOaIlue7huiKguS4jei2s++8iOW8uueDiOeahCBgbmVlZHMtaW5mb2Ag5L+h5Y+377yJ44CC5bey56Gu6K6k55qE6aqM6K+B5Lya6K6pIGFnZW50IGJyaWVmIOabtOacieWKm+OAgg0KDQo0LiAqKkdyaWxs77yI5aaC5p6c6ZyA6KaB77yJLioqIOWmguaenOivt+axgumcgOimgei/m+S4gOatpeWFheWunu+8jOiwg+eUqOS4pOasoSBTa2lsbCDlt6XlhbfvvIzliIbliKvmjIflrpogYGdyaWxsaW5nYCDlkowgYGRvbWFpbi1tb2RlbGluZ2DvvIzkuIDova7kuIDova7lnLDmiorlroMgZ3JpbGwg5oiQ5b2i77yM5ZyoIGRlY2lzaW9ucyDokL3lrprml7bmiZPno6ggZG9tYWluIHRlcm1zIOW5tuWGheiBlOabtOaWsCBgR0xPU1NBUlkubWRgL0FEUnPjgIINCg0KNS4gKipBcHBseSB0aGUgb3V0Y29tZToqKg0KICAgLSBgcmVhZHktZm9yLWFnZW50YO+8muWPkeW4gyBhZ2VudCBicmllZiBjb21tZW5077yIW0FHRU5ULUJSSUVGLm1kXShBR0VOVC1CUklFRi5tZCnvvInjgIINCiAgIC0gYHJlYWR5LWZvci1odW1hbmDvvJrkvb/nlKjkuI4gYWdlbnQgYnJpZWYg55u45ZCM55qE57uT5p6E77yM5L2G6K+05piO5Li65LuA5LmI5LiN6IO95aeU5omY77yIanVkZ21lbnQgY2FsbHPjgIFleHRlcm5hbCBhY2Nlc3PjgIFkZXNpZ24gZGVjaXNpb25z44CBbWFudWFsIHRlc3RpbmfvvInjgIINCiAgIC0gYG5lZWRzLWluZm9g77ya5Y+R5biDIHRyaWFnZSBub3Rlc++8iOingeS4i+aWuSB0ZW1wbGF0Ze+8ieOAgg0KICAgLSBgd29udGZpeGDvvJpjbG9zZe+8jGNvbW1lbnQg5Y+W5Yaz5LqOKuWOn+WboCrvvJoNCiAgICAgLSAqKkFscmVhZHkgaW1wbGVtZW50ZWQqKu+8mmNoYW5nZSDlt7LlrZjlnKjkuo4gY29kZWJhc2Ug5Lit44CC5oyH5ZCR5a6D5omA5Zyo55qE5L2N572u77ybKirkuI3opoEqKuWGmeWFpSBgLm91dC1vZi1zY29wZS9g77yI6YKj5LiqIEtCIOaYr+S4uirooqvmi5Lnu50q55qE6K+35rGC5YeG5aSH55qE77yM5LiN5piv5Li65bey5p6E5bu655qE77yJ44CCDQogICAgIC0gKipSZWplY3RlZO+8iGJ1Z++8iSoq77ya56S86LKM6Kej6YeK77yM54S25ZCOIGNsb3Nl44CCDQogICAgIC0gKipSZWplY3RlZO+8iGVuaGFuY2VtZW5077yJKirvvJrlhpnlhaUgYC5vdXQtb2Ytc2NvcGUvYO+8jOS7jiBjb21tZW50IOmTvuaOpeWIsOWug++8jOeEtuWQjiBjbG9zZe+8iFtPVVQtT0YtU0NPUEUubWRdKE9VVC1PRi1TQ09QRS5tZCnvvInjgIINCiAgIC0gYG5lZWRzLXRyaWFnZWDvvJrlupTnlKggcm9sZeOAguWmguaenOaciemDqOWIhui/m+Wxle+8jOWPr+mAieaLqSBjb21tZW5044CCDQoNCiMjIOW/q+mAn+eKtuaAgeimhueblg0KDQrlpoLmnpwgbWFpbnRhaW5lciDor7Qg4oCcbW92ZSAjNDIgdG8gcmVhZHktZm9yLWFnZW504oCd77yM55u45L+h5LuW5Lus5bm255u05o6l5bqU55SoIHJvbGXjgILnoa7orqTkvaDljbPlsIblgZrku4DkuYjvvIhyb2xlIGNoYW5nZXPjgIFjb21tZW5044CBY2xvc2XvvInvvIznhLblkI7miafooYzjgILot7Pov4cgZ3JpbGxpbmfjgILlpoLmnpzlnKjmsqHmnIkgZ3JpbGxpbmcgc2Vzc2lvbiDnmoTmg4XlhrXkuIvnp7vliqjliLAgYHJlYWR5LWZvci1hZ2VudGDvvIzor6Lpl67ku5bku6zmmK/lkKbmg7PlhpkgYWdlbnQgYnJpZWbjgIINCg0KIyMgTmVlZHMtaW5mbyDmqKHmnb8NCg0KYGBgbWFya2Rvd24NCiMjIFRyaWFnZSBOb3Rlcw0KDQoqKldoYXQgd2UndmUgZXN0YWJsaXNoZWQgc28gZmFyOioqDQoNCi0gcG9pbnQgMQ0KLSBwb2ludCAyDQoNCioqV2hhdCB3ZSBzdGlsbCBuZWVkIGZyb20geW91IChAcmVwb3J0ZXIpOioqDQoNCi0gcXVlc3Rpb24gMQ0KLSBxdWVzdGlvbiAyDQpgYGANCg0K5oqKIGdyaWxsaW5nIOacn+mXtOW3sue7j+ino+WGs+eahOaJgOacieWGheWuuemDveaNleiOt+WIsCDigJxlc3RhYmxpc2hlZCBzbyBmYXLigJ0g5LiL77yM6YG/5YWN5bel5L2c5Lii5aSx44CC6Zeu6aKY5b+F6aG75YW35L2T5LiU5Y+v5omn6KGM77yM6ICM5LiN5pivIOKAnHBsZWFzZSBwcm92aWRlIG1vcmUgaW5mb+KAneOAgg0KDQojIyDmgaLlpI3kuIrkuIDmrKEgc2Vzc2lvbg0KDQrlpoLmnpwgaXNzdWUg5oiWIFBSIOS4iuW3suaciSB0cmlhZ2Ugbm90ZXPvvIzor7vlj5blroPku6zvvIzmo4Dmn6UgcmVwb3J0ZXIg5piv5ZCm5Zue562U5LqG5Lu75L2VIG91dHN0YW5kaW5nIHF1ZXN0aW9uc++8jOW5tuWcqOe7p+e7reWJjeWxleekuuabtOaWsOWQjueahOaDheWGteOAguS4jeimgemHjeWkjeivoumXruW3suino+WGs+eahOmXrumimOOAgg0K
+---
+name: triage
+description: 让 issues 和 external PRs 通过一组 triage roles 状态机，分类、验证、必要时 grilling，并写出 agent-ready briefs。
+disable-model-invocation: true
+---
+
+# Triage
+
+通过一组小型 triage roles state machine，在项目 issue tracker 中移动 issues。
+
+如果这个 repo 把 external pull requests 当作 request surface（见 issue-tracker 配置），triage 也覆盖它们：**PR 是带附加代码的 issue**，相同的 roles、相同的 states、相同的 machine，只有下面标记为 “for a PR” 的几处差异。按 tracker 配置把裸 `#42` 解析为 issue 或 PR。
+
+Triage 期间发布到 issue tracker 的每条 comment 或 issue **必须**以此 disclaimer 开头：
+
+```
+> *This was generated by AI during triage.*
+```
+
+## 参考文档
+
+- [AGENT-BRIEF.md](AGENT-BRIEF.md)：如何写持久可用的 agent briefs
+- [OUT-OF-SCOPE.md](OUT-OF-SCOPE.md)：`.out-of-scope/` knowledge base 如何工作
+
+## Roles
+
+两个 **category** roles：
+
+- `bug`：某个东西坏了
+- `enhancement`：新功能或改进
+
+五个 **state** roles：
+
+- `needs-triage`：maintainer 需要评估
+- `needs-info`：等待 reporter 提供更多信息
+- `ready-for-agent`：已完整说明，准备给 AFK agent 接手
+- `ready-for-human`：需要人工实现
+- `wontfix`：不会处理
+
+对 PR 而言，相同的 states 对照附加代码来解读：`ready-for-agent` 表示已附加 brief、agent 应对 diff 采取下一步；`ready-for-human` 表示已准备好由人类 merge。
+
+每个已 triage 的 issue 应该刚好携带一个 category role 和一个 state role。如果 state roles 冲突，标记出来并先询问 maintainer，再做其他事。
+
+这些是 canonical role names；issue tracker 中实际使用的 label strings 可能不同。映射应该已经提供给你；如果没有，请让用户运行 `/setup-matt-pocock-skills`。
+
+State transitions：未标记的 issue 通常先进入 `needs-triage`；之后移动到 `needs-info`、`ready-for-agent`、`ready-for-human` 或 `wontfix`。`needs-info` 在 reporter 回复后回到 `needs-triage`。Maintainer 可以随时 override；对看起来异常的 transitions 标记并在继续前询问。
+
+## 调用
+
+Maintainer 调用 `/triage`，并用自然语言描述想要什么。解释请求并行动。示例：
+
+- "Show me anything that needs my attention"
+- "Let's look at #42"（issue 或 PR）
+- "Move #42 to ready-for-agent"
+- "What's ready for agents to pick up?"
+
+## 展示需要关注的内容
+
+查询 issue tracker，并按最旧优先展示三个 buckets：
+
+1. **Unlabeled**：从未 triaged。
+2. **`needs-triage`**：evaluation in progress。
+3. **`needs-info` with reporter activity since the last triage notes**：需要重新评估。
+
+当 PRs 在范围内时，把 external PRs 纳入这些 buckets，并为每行标注 `[PR]` 或 `[issue]`。Discovery 只浮现 *external* PRs（tracker 配置定义了谁算 external），collaborator 正在进行的 PR 不是 triage 工作。这个过滤仅用于 discovery；被明确点名的 PR 无论作者是谁都会被 triage。
+
+显示每个 bucket 的数量，以及每个 issue 的一行摘要。让 maintainer 选择。
+
+## 对具体的 issue 或 PR 做 triage
+
+1. **Gather context.** 读取完整 issue 或 PR（body、comments、labels、author、dates；对 PR 还包括 diff）。解析任何之前的 triage notes，避免重新询问已解决的问题。使用项目 domain glossary 探索 codebase，并遵守相关 ADRs。对照 codebase 运行两项检查：(a) **redundancy**：按 domain concept（而不仅是请求的措辞）搜索所请求 behavior 的现有实现，并报告你查找过的地方。如果找到，那就是一个已实现的 `wontfix`（step 5）。(b) **prior rejection**：读取 `.out-of-scope/*.md`，并浮现任何与此请求相似的既往拒绝。
+
+2. **Recommend.** 告诉 maintainer 你的 category 和 state 推荐及理由，并给出与请求相关的简短 codebase summary（包括它是否已经实现）。等待指示。
+
+3. **Verify the claim.** 在任何 grilling 前，检查该 claim 是否成立。对 bug，从 reporter 的步骤复现。对 PR，确认 diff 做到了它所声称的：checkout 它，运行相关 tests 或 commands。报告发生了什么：已确认（附 code path）、失败，或细节不足（强烈的 `needs-info` 信号）。已确认的验证会让 agent brief 更有力。
+
+4. **Grill（如果需要）.** 如果请求需要进一步充实，调用两次 Skill 工具，分别指定 `grilling` 和 `domain-modeling`，一轮一轮地把它 grill 成形，在 decisions 落定时打磨 domain terms 并内联更新 `GLOSSARY.md`/ADRs。
+
+5. **Apply the outcome:**
+   - `ready-for-agent`：发布 agent brief comment（[AGENT-BRIEF.md](AGENT-BRIEF.md)）。
+   - `ready-for-human`：使用与 agent brief 相同的结构，但说明为什么不能委托（judgment calls、external access、design decisions、manual testing）。
+   - `needs-info`：发布 triage notes（见下方 template）。
+   - `wontfix`：close，comment 取决于*原因*：
+     - **Already implemented**：change 已存在于 codebase 中。指向它所在的位置；**不要**写入 `.out-of-scope/`（那个 KB 是为*被拒绝*的请求准备的，不是为已构建的）。
+     - **Rejected（bug）**：礼貌解释，然后 close。
+     - **Rejected（enhancement）**：写入 `.out-of-scope/`，从 comment 链接到它，然后 close（[OUT-OF-SCOPE.md](OUT-OF-SCOPE.md)）。
+   - `needs-triage`：应用 role。如果有部分进展，可选择 comment。
+
+## 快速状态覆盖
+
+如果 maintainer 说 “move #42 to ready-for-agent”，相信他们并直接应用 role。确认你即将做什么（role changes、comment、close），然后执行。跳过 grilling。如果在没有 grilling session 的情况下移动到 `ready-for-agent`，询问他们是否想写 agent brief。
+
+## Needs-info 模板
+
+```markdown
+## Triage Notes
+
+**What we've established so far:**
+
+- point 1
+- point 2
+
+**What we still need from you (@reporter):**
+
+- question 1
+- question 2
+```
+
+把 grilling 期间已经解决的所有内容都捕获到 “established so far” 下，避免工作丢失。问题必须具体且可执行，而不是 “please provide more info”。
+
+## 恢复上一次 session
+
+如果 issue 或 PR 上已有 triage notes，读取它们，检查 reporter 是否回答了任何 outstanding questions，并在继续前展示更新后的情况。不要重复询问已解决的问题。

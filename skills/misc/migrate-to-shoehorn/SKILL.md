@@ -1,1 +1,118 @@
-LS0tDQpuYW1lOiBtaWdyYXRlLXRvLXNob2Vob3JuDQpkZXNjcmlwdGlvbjog5bCG5rWL6K+V5paH5Lu25LuOIGBhc2Ag57G75Z6L5pat6KiA6L+B56e75YiwIEB0b3RhbC10eXBlc2NyaXB0L3Nob2Vob3Ju44CC6YCC55So5LqO55So5oi35o+Q5YiwIHNob2Vob3Ju44CB5oOz5pu/5o2i5rWL6K+V5Lit55qEIGBhc2DvvIzmiJbpnIDopoHlsYDpg6jmtYvor5XmlbDmja7ml7bjgIINCi0tLQ0KDQojIOi/geenu+WIsCBTaG9laG9ybg0KDQojIyDkuLrku4DkuYjnlKggc2hvZWhvcm7vvJ8NCg0KYHNob2Vob3JuYCDlhYHorrjkvaDlnKggdGVzdHMg5Lit5Lyg5YWlIHBhcnRpYWwgZGF0Ye+8jOWQjOaXtuS/neaMgSBUeXBlU2NyaXB0IOa7oeaEj+OAguWug+eUqCB0eXBlLXNhZmUgYWx0ZXJuYXRpdmVzIOabv+aNoiBgYXNgIGFzc2VydGlvbnPjgIINCg0KKirlj6rnlKjkuo4gdGVzdCBjb2Rl44CCKiog5rC46L+c5LiN6KaB5ZyoIHByb2R1Y3Rpb24gY29kZSDkuK3kvb/nlKggc2hvZWhvcm7jgIINCg0KVGVzdHMg5LitIGBhc2Ag55qE6Zeu6aKY77yaDQoNCi0g57uP6L+H6K6t57uD77yM5LiN5Y675L2/55So5a6DDQotIOW/hemhu+aJi+WKqOaMh+WumiB0YXJnZXQgdHlwZQ0KLSDlr7nmlYXmhI/plJnor6/nmoTmlbDmja7pnIDopoEgZG91YmxlLWFz77yIYGFzIHVua25vd24gYXMgVHlwZWDvvIkNCg0KIyMg5a6J6KOFDQoNCmBgYGJhc2gNCm5wbSBpIEB0b3RhbC10eXBlc2NyaXB0L3Nob2Vob3JuDQpgYGANCg0KIyMg6L+B56e75qih5byPDQoNCiMjIyDlj6rpnIDopoHlsJHmlbDlsZ7mgKfnmoTlpKflnosgb2JqZWN0cw0KDQpCZWZvcmU6DQoNCmBgYHRzDQp0eXBlIFJlcXVlc3QgPSB7DQogIGJvZHk6IHsgaWQ6IHN0cmluZyB9Ow0KICBoZWFkZXJzOiBSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+Ow0KICBjb29raWVzOiBSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+Ow0KICAvLyAuLi4yMCBtb3JlIHByb3BlcnRpZXMNCn07DQoNCml0KCJnZXRzIHVzZXIgYnkgaWQiLCAoKSA9PiB7DQogIC8vIE9ubHkgY2FyZSBhYm91dCBib2R5LmlkIGJ1dCBtdXN0IGZha2UgZW50aXJlIFJlcXVlc3QNCiAgZ2V0VXNlcih7DQogICAgYm9keTogeyBpZDogIjEyMyIgfSwNCiAgICBoZWFkZXJzOiB7fSwNCiAgICBjb29raWVzOiB7fSwNCiAgICAvLyAuLi5mYWtlIGFsbCAyMCBwcm9wZXJ0aWVzDQogIH0pOw0KfSk7DQpgYGANCg0KQWZ0ZXI6DQoNCmBgYHRzDQppbXBvcnQgeyBmcm9tUGFydGlhbCB9IGZyb20gIkB0b3RhbC10eXBlc2NyaXB0L3Nob2Vob3JuIjsNCg0KaXQoImdldHMgdXNlciBieSBpZCIsICgpID0+IHsNCiAgZ2V0VXNlcigNCiAgICBmcm9tUGFydGlhbCh7DQogICAgICBib2R5OiB7IGlkOiAiMTIzIiB9LA0KICAgIH0pLA0KICApOw0KfSk7DQpgYGANCg0KIyMjIGBhcyBUeXBlYCDihpIgYGZyb21QYXJ0aWFsKClgDQoNCkJlZm9yZToNCg0KYGBgdHMNCmdldFVzZXIoeyBib2R5OiB7IGlkOiAiMTIzIiB9IH0gYXMgUmVxdWVzdCk7DQpgYGANCg0KQWZ0ZXI6DQoNCmBgYHRzDQppbXBvcnQgeyBmcm9tUGFydGlhbCB9IGZyb20gIkB0b3RhbC10eXBlc2NyaXB0L3Nob2Vob3JuIjsNCg0KZ2V0VXNlcihmcm9tUGFydGlhbCh7IGJvZHk6IHsgaWQ6ICIxMjMiIH0gfSkpOw0KYGBgDQoNCiMjIyBgYXMgdW5rbm93biBhcyBUeXBlYCDihpIgYGZyb21BbnkoKWANCg0KQmVmb3JlOg0KDQpgYGB0cw0KZ2V0VXNlcih7IGJvZHk6IHsgaWQ6IDEyMyB9IH0gYXMgdW5rbm93biBhcyBSZXF1ZXN0KTsgLy8gd3JvbmcgdHlwZSBvbiBwdXJwb3NlDQpgYGANCg0KQWZ0ZXI6DQoNCmBgYHRzDQppbXBvcnQgeyBmcm9tQW55IH0gZnJvbSAiQHRvdGFsLXR5cGVzY3JpcHQvc2hvZWhvcm4iOw0KDQpnZXRVc2VyKGZyb21BbnkoeyBib2R5OiB7IGlkOiAxMjMgfSB9KSk7DQpgYGANCg0KIyMg5L2V5pe25L2/55So5ZOq5LiA5LiqDQoNCnwgRnVuY3Rpb24gICAgICAgIHwgVXNlIGNhc2UgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfA0KfCAtLS0tLS0tLS0tLS0tLS0gfCAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSB8DQp8IGBmcm9tUGFydGlhbCgpYCB8IOS8oOWFpeS7jeiDvSB0eXBlLWNoZWNrIOeahCBwYXJ0aWFsIGRhdGEgICAgICAgICAgICAgICAgfA0KfCBgZnJvbUFueSgpYCAgICAgfCDkvKDlhaXmlYXmhI/plJnor6/nmoTmlbDmja7vvIjkv53nlZkgYXV0b2NvbXBsZXRl77yJICAgICAgICAgICAgIHwNCnwgYGZyb21FeGFjdCgpYCAgIHwg5by65Yi2IGZ1bGwgb2JqZWN077yI5LmL5ZCO5Y+v5o2i5oiQIGZyb21QYXJ0aWFs77yJICAgICAgICAgIHwNCg0KIyMg5bel5L2c5rWBDQoNCjEuICoqR2F0aGVyIHJlcXVpcmVtZW50cyoqIC0g6K+i6Zeu55So5oi377yaDQogICAtIOWTquS6myB0ZXN0IGZpbGVzIOS4reeahCBgYXNgIGFzc2VydGlvbnMg6YCg5oiQ6Zeu6aKY77yfDQogICAtIOaYr+WQpuWcqOWkhOeQhuWkp+WeiyBvYmplY3Rz77yM5L2G5Y+q5YWz5b+D6YOo5YiGIHByb3BlcnRpZXPvvJ8NCiAgIC0g5piv5ZCm6ZyA6KaB5Lyg5YWl5pWF5oSP6ZSZ6K+v55qE5pWw5o2u5p2l5rWL6K+VIGVycm9yIHBhdGhz77yfDQoNCjIuICoqSW5zdGFsbCBhbmQgbWlncmF0ZSoq77yaDQogICAtIFsgXSBJbnN0YWxsOiBgbnBtIGkgQHRvdGFsLXR5cGVzY3JpcHQvc2hvZWhvcm5gDQogICAtIFsgXSDmn6Xmib4gdGVzdCBmaWxlcyDkuK3nmoQgYGFzYCBhc3NlcnRpb25zOiBgZ3JlcCAtciAiIGFzIFtBLVpdIiAtLWluY2x1ZGU9IioudGVzdC50cyIgLS1pbmNsdWRlPSIqLnNwZWMudHMiYA0KICAgLSBbIF0g55SoIGBmcm9tUGFydGlhbCgpYCDmm7/mjaIgYGFzIFR5cGVgDQogICAtIFsgXSDnlKggYGZyb21BbnkoKWAg5pu/5o2iIGBhcyB1bmtub3duIGFzIFR5cGVgDQogICAtIFsgXSDmt7vliqDmnaXoh6ogYEB0b3RhbC10eXBlc2NyaXB0L3Nob2Vob3JuYCDnmoQgaW1wb3J0cw0KICAgLSBbIF0g6L+Q6KGMIHR5cGUgY2hlY2sg6aqM6K+BDQo=
+---
+name: migrate-to-shoehorn
+description: 将测试文件从 `as` 类型断言迁移到 @total-typescript/shoehorn。适用于用户提到 shoehorn、想替换测试中的 `as`，或需要局部测试数据时。
+---
+
+# 迁移到 Shoehorn
+
+## 为什么用 shoehorn？
+
+`shoehorn` 允许你在 tests 中传入 partial data，同时保持 TypeScript 满意。它用 type-safe alternatives 替换 `as` assertions。
+
+**只用于 test code。** 永远不要在 production code 中使用 shoehorn。
+
+Tests 中 `as` 的问题：
+
+- 经过训练，不去使用它
+- 必须手动指定 target type
+- 对故意错误的数据需要 double-as（`as unknown as Type`）
+
+## 安装
+
+```bash
+npm i @total-typescript/shoehorn
+```
+
+## 迁移模式
+
+### 只需要少数属性的大型 objects
+
+Before:
+
+```ts
+type Request = {
+  body: { id: string };
+  headers: Record<string, string>;
+  cookies: Record<string, string>;
+  // ...20 more properties
+};
+
+it("gets user by id", () => {
+  // Only care about body.id but must fake entire Request
+  getUser({
+    body: { id: "123" },
+    headers: {},
+    cookies: {},
+    // ...fake all 20 properties
+  });
+});
+```
+
+After:
+
+```ts
+import { fromPartial } from "@total-typescript/shoehorn";
+
+it("gets user by id", () => {
+  getUser(
+    fromPartial({
+      body: { id: "123" },
+    }),
+  );
+});
+```
+
+### `as Type` → `fromPartial()`
+
+Before:
+
+```ts
+getUser({ body: { id: "123" } } as Request);
+```
+
+After:
+
+```ts
+import { fromPartial } from "@total-typescript/shoehorn";
+
+getUser(fromPartial({ body: { id: "123" } }));
+```
+
+### `as unknown as Type` → `fromAny()`
+
+Before:
+
+```ts
+getUser({ body: { id: 123 } } as unknown as Request); // wrong type on purpose
+```
+
+After:
+
+```ts
+import { fromAny } from "@total-typescript/shoehorn";
+
+getUser(fromAny({ body: { id: 123 } }));
+```
+
+## 何时使用哪一个
+
+| Function        | Use case                                           |
+| --------------- | -------------------------------------------------- |
+| `fromPartial()` | 传入仍能 type-check 的 partial data                |
+| `fromAny()`     | 传入故意错误的数据（保留 autocomplete）             |
+| `fromExact()`   | 强制 full object（之后可换成 fromPartial）          |
+
+## 工作流
+
+1. **Gather requirements** - 询问用户：
+   - 哪些 test files 中的 `as` assertions 造成问题？
+   - 是否在处理大型 objects，但只关心部分 properties？
+   - 是否需要传入故意错误的数据来测试 error paths？
+
+2. **Install and migrate**：
+   - [ ] Install: `npm i @total-typescript/shoehorn`
+   - [ ] 查找 test files 中的 `as` assertions: `grep -r " as [A-Z]" --include="*.test.ts" --include="*.spec.ts"`
+   - [ ] 用 `fromPartial()` 替换 `as Type`
+   - [ ] 用 `fromAny()` 替换 `as unknown as Type`
+   - [ ] 添加来自 `@total-typescript/shoehorn` 的 imports
+   - [ ] 运行 type check 验证

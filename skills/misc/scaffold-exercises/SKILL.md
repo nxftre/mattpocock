@@ -1,1 +1,106 @@
-LS0tDQpuYW1lOiBzY2FmZm9sZC1leGVyY2lzZXMNCmRlc2NyaXB0aW9uOiDliJvlu7rljIXlkKvnq6DoioLjgIHpopjnm67jgIHnrZTmoYjlkozorrLop6PnmoTnu4PkuaDnm67lvZXnu5PmnoTvvIzlubbnoa7kv53pgJrov4cgbGludGluZ+OAgumAgueUqOS6jueUqOaIt+aDsyBzY2FmZm9sZCBleGVyY2lzZXPjgIHliJvlu7ogZXhlcmNpc2Ugc3R1YnPvvIzmiJborr7nva7mlrDnmoTor77nqIvnq6DoioLml7bjgIINCi0tLQ0KDQojIOaQreW7uue7g+S5oA0KDQrliJvlu7rog73pgJrov4cgYHBucG0gYWktaGVyby1jbGkgaW50ZXJuYWwgbGludGAg55qEIGV4ZXJjaXNlIGRpcmVjdG9yeSBzdHJ1Y3R1cmVz77yM54S25ZCO55SoIGBnaXQgY29tbWl0YCDmj5DkuqTjgIINCg0KIyMg55uu5b2V5ZG95ZCNDQoNCi0gKipTZWN0aW9ucyoq77yaYGV4ZXJjaXNlcy9gIOS4i+eahCBgWFgtc2VjdGlvbi1uYW1lL2DvvIjkvovlpoIgYDAxLXJldHJpZXZhbC1za2lsbC1idWlsZGluZ2DvvIkNCi0gKipFeGVyY2lzZXMqKu+8mnNlY3Rpb24g5LiL55qEIGBYWC5ZWS1leGVyY2lzZS1uYW1lL2DvvIjkvovlpoIgYDAxLjAzLXJldHJpZXZhbC13aXRoLWJtMjVg77yJDQotIFNlY3Rpb24gbnVtYmVyID0gYFhYYO+8jGV4ZXJjaXNlIG51bWJlciA9IGBYWC5ZWWANCi0gTmFtZXMg5L2/55SoIGRhc2gtY2FzZe+8iOWwj+WGmeOAgei/nuWtl+espu+8iQ0KDQojIyBFeGVyY2lzZSDlj5jkvZMNCg0K5q+P5LiqIGV4ZXJjaXNlIOiHs+WwkemcgOimgei/meS6myBzdWJmb2xkZXJzIOS4reeahOS4gOS4qu+8mg0KDQotIGBwcm9ibGVtL2AgLSBzdHVkZW50IHdvcmtzcGFjZe+8jOWMheWQqyBUT0RPcw0KLSBgc29sdXRpb24vYCAtIHJlZmVyZW5jZSBpbXBsZW1lbnRhdGlvbg0KLSBgZXhwbGFpbmVyL2AgLSBjb25jZXB0dWFsIG1hdGVyaWFs77yM5LiN5ZCrIFRPRE9zDQoNCuWIm+W7uiBzdHViIOaXtu+8jOmZpOmdniBwbGFuIOaMh+WumuWFtuS7liB2YXJpYW5077yM5ZCm5YiZ6buY6K6k5L2/55SoIGBleHBsYWluZXIvYOOAgg0KDQojIyDlv4XpnIDmlofku7YNCg0K5q+P5LiqIHN1YmZvbGRlcu+8iGBwcm9ibGVtL2DjgIFgc29sdXRpb24vYOOAgWBleHBsYWluZXIvYO+8iemDvemcgOimgeS4gOS4qiBgcmVhZG1lLm1kYO+8jOimgeaxgu+8mg0KDQotICoq6Z2e56m6KirvvIjlv4XpobvmnInnnJ/lrp7lhoXlrrnvvIzljbPkvb/lj6rmnInkuIDooYwgdGl0bGUg5Lmf5Y+v5Lul77yJDQotIOayoeaciSBicm9rZW4gbGlua3MNCg0K5Yib5bu6IHN0dWIg5pe277yM55Sf5oiQ5bimIHRpdGxlIOWSjCBkZXNjcmlwdGlvbiDnmoTmnIDlsI8gcmVhZG1l77yaDQoNCmBgYG1kDQojIEV4ZXJjaXNlIFRpdGxlDQoNCkRlc2NyaXB0aW9uIGhlcmUNCmBgYA0KDQrlpoLmnpwgc3ViZm9sZGVyIOaciSBjb2Rl77yM6L+Y6ZyA6KaBIGBtYWluLnRzYO+8iD4xIOihjO+8ieOAguS9huWvuSBzdHVicyDmnaXor7TvvIxyZWFkbWUtb25seSBleGVyY2lzZSDlj6/ku6XmjqXlj5fjgIINCg0KIyMg5bel5L2c5rWBDQoNCjEuICoqUGFyc2UgdGhlIHBsYW4qKiAtIOaPkOWPliBzZWN0aW9uIG5hbWVz44CBZXhlcmNpc2UgbmFtZXMg5ZKMIHZhcmlhbnQgdHlwZXMNCjIuICoqQ3JlYXRlIGRpcmVjdG9yaWVzKiogLSDlr7nmr4/kuKogcGF0aCDmiafooYwgYG1rZGlyIC1wYA0KMy4gKipDcmVhdGUgc3R1YiByZWFkbWVzKiogLSDmr4/kuKogdmFyaWFudCBmb2xkZXIg5LiA5Liq5bimIHRpdGxlIOeahCBgcmVhZG1lLm1kYA0KNC4gKipSdW4gbGludCoqIC0g5omn6KGMIGBwbnBtIGFpLWhlcm8tY2xpIGludGVybmFsIGxpbnRgIOmqjOivgQ0KNS4gKipGaXggYW55IGVycm9ycyoqIC0g6L+t5Luj55u05YiwIGxpbnQg6YCa6L+HDQoNCiMjIExpbnQg6KeE5YiZ5pGY6KaBDQoNCmxpbnRlcu+8iGBwbnBtIGFpLWhlcm8tY2xpIGludGVybmFsIGxpbnRg77yJ5qOA5p+l77yaDQoNCi0g5q+P5LiqIGV4ZXJjaXNlIOaciSBzdWJmb2xkZXJz77yIYHByb2JsZW0vYOOAgWBzb2x1dGlvbi9g44CBYGV4cGxhaW5lci9g77yJDQotIOiHs+WwkeWtmOWcqCBgcHJvYmxlbS9g44CBYGV4cGxhaW5lci9gIOaIliBgZXhwbGFpbmVyLjEvYCDkuYvkuIANCi0gcHJpbWFyeSBzdWJmb2xkZXIg5Lit5a2Y5Zyo6Z2e56m6IGByZWFkbWUubWRgDQotIOayoeaciSBgLmdpdGtlZXBgIGZpbGVzDQotIOayoeaciSBgc3BlYWtlci1ub3Rlcy5tZGAgZmlsZXMNCi0gcmVhZG1lcyDkuK3msqHmnIkgYnJva2VuIGxpbmtzDQotIHJlYWRtZXMg5Lit5rKh5pyJIGBwbnBtIHJ1biBleGVyY2lzZWAgY29tbWFuZHMNCi0g6Zmk6Z2e5pivIHJlYWRtZS1vbmx577yM5ZCm5YiZ5q+P5LiqIHN1YmZvbGRlciDpg73pnIDopoEgYG1haW4udHNgDQoNCiMjIOenu+WKqC/ph43lkb3lkI0gZXhlcmNpc2VzDQoNCumHjeaWsOe8luWPt+aIluenu+WKqCBleGVyY2lzZXMg5pe277yaDQoNCjEuIOS9v+eUqCBgZ2l0IG12YO+8iOS4jeaYryBgbXZg77yJ6YeN5ZG95ZCNIGRpcmVjdG9yaWVz77yM5L+d55WZIGdpdCBoaXN0b3J5DQoyLiDmm7TmlrAgbnVtZXJpYyBwcmVmaXgg5Lul57u05oyB6aG65bqPDQozLiDnp7vliqjlkI7ph43mlrDov5DooYwgbGludA0KDQpFeGFtcGxlOg0KDQpgYGBiYXNoDQpnaXQgbXYgZXhlcmNpc2VzLzAxLXJldHJpZXZhbC8wMS4wMy1lbWJlZGRpbmdzIGV4ZXJjaXNlcy8wMS1yZXRyaWV2YWwvMDEuMDQtZW1iZWRkaW5ncw0KYGBgDQoNCiMjIOekuuS+i++8muS7jiBwbGFuIOeUn+aIkCBzdHVicw0KDQrnu5nlrprov5nmoLfnmoQgcGxhbu+8mg0KDQpgYGANClNlY3Rpb24gMDU6IE1lbW9yeSBTa2lsbCBCdWlsZGluZw0KLSAwNS4wMSBJbnRyb2R1Y3Rpb24gdG8gTWVtb3J5DQotIDA1LjAyIFNob3J0LXRlcm0gTWVtb3J5IChleHBsYWluZXIgKyBwcm9ibGVtICsgc29sdXRpb24pDQotIDA1LjAzIExvbmctdGVybSBNZW1vcnkNCmBgYA0KDQrliJvlu7rvvJoNCg0KYGBgYmFzaA0KbWtkaXIgLXAgZXhlcmNpc2VzLzA1LW1lbW9yeS1za2lsbC1idWlsZGluZy8wNS4wMS1pbnRyb2R1Y3Rpb24tdG8tbWVtb3J5L2V4cGxhaW5lcg0KbWtkaXIgLXAgZXhlcmNpc2VzLzA1LW1lbW9yeS1za2lsbC1idWlsZGluZy8wNS4wMi1zaG9ydC10ZXJtLW1lbW9yeS97ZXhwbGFpbmVyLHByb2JsZW0sc29sdXRpb259DQpta2RpciAtcCBleGVyY2lzZXMvMDUtbWVtb3J5LXNraWxsLWJ1aWxkaW5nLzA1LjAzLWxvbmctdGVybS1tZW1vcnkvZXhwbGFpbmVyDQpgYGANCg0K54S25ZCO5Yib5bu6IHJlYWRtZSBzdHVic++8mg0KDQpgYGANCmV4ZXJjaXNlcy8wNS1tZW1vcnktc2tpbGwtYnVpbGRpbmcvMDUuMDEtaW50cm9kdWN0aW9uLXRvLW1lbW9yeS9leHBsYWluZXIvcmVhZG1lLm1kIC0+ICIjIEludHJvZHVjdGlvbiB0byBNZW1vcnkiDQpleGVyY2lzZXMvMDUtbWVtb3J5LXNraWxsLWJ1aWxkaW5nLzA1LjAyLXNob3J0LXRlcm0tbWVtb3J5L2V4cGxhaW5lci9yZWFkbWUubWQgLT4gIiMgU2hvcnQtdGVybSBNZW1vcnkiDQpleGVyY2lzZXMvMDUtbWVtb3J5LXNraWxsLWJ1aWxkaW5nLzA1LjAyLXNob3J0LXRlcm0tbWVtb3J5L3Byb2JsZW0vcmVhZG1lLm1kIC0+ICIjIFNob3J0LXRlcm0gTWVtb3J5Ig0KZXhlcmNpc2VzLzA1LW1lbW9yeS1za2lsbC1idWlsZGluZy8wNS4wMi1zaG9ydC10ZXJtLW1lbW9yeS9zb2x1dGlvbi9yZWFkbWUubWQgLT4gIiMgU2hvcnQtdGVybSBNZW1vcnkiDQpleGVyY2lzZXMvMDUtbWVtb3J5LXNraWxsLWJ1aWxkaW5nLzA1LjAzLWxvbmctdGVybS1tZW1vcnkvZXhwbGFpbmVyL3JlYWRtZS5tZCAtPiAiIyBMb25nLXRlcm0gTWVtb3J5Ig0KYGBgDQo=
+---
+name: scaffold-exercises
+description: 创建包含章节、题目、答案和讲解的练习目录结构，并确保通过 linting。适用于用户想 scaffold exercises、创建 exercise stubs，或设置新的课程章节时。
+---
+
+# 搭建练习
+
+创建能通过 `pnpm ai-hero-cli internal lint` 的 exercise directory structures，然后用 `git commit` 提交。
+
+## 目录命名
+
+- **Sections**：`exercises/` 下的 `XX-section-name/`（例如 `01-retrieval-skill-building`）
+- **Exercises**：section 下的 `XX.YY-exercise-name/`（例如 `01.03-retrieval-with-bm25`）
+- Section number = `XX`，exercise number = `XX.YY`
+- Names 使用 dash-case（小写、连字符）
+
+## Exercise 变体
+
+每个 exercise 至少需要这些 subfolders 中的一个：
+
+- `problem/` - student workspace，包含 TODOs
+- `solution/` - reference implementation
+- `explainer/` - conceptual material，不含 TODOs
+
+创建 stub 时，除非 plan 指定其他 variant，否则默认使用 `explainer/`。
+
+## 必需文件
+
+每个 subfolder（`problem/`、`solution/`、`explainer/`）都需要一个 `readme.md`，要求：
+
+- **非空**（必须有真实内容，即使只有一行 title 也可以）
+- 没有 broken links
+
+创建 stub 时，生成带 title 和 description 的最小 readme：
+
+```md
+# Exercise Title
+
+Description here
+```
+
+如果 subfolder 有 code，还需要 `main.ts`（>1 行）。但对 stubs 来说，readme-only exercise 可以接受。
+
+## 工作流
+
+1. **Parse the plan** - 提取 section names、exercise names 和 variant types
+2. **Create directories** - 对每个 path 执行 `mkdir -p`
+3. **Create stub readmes** - 每个 variant folder 一个带 title 的 `readme.md`
+4. **Run lint** - 执行 `pnpm ai-hero-cli internal lint` 验证
+5. **Fix any errors** - 迭代直到 lint 通过
+
+## Lint 规则摘要
+
+linter（`pnpm ai-hero-cli internal lint`）检查：
+
+- 每个 exercise 有 subfolders（`problem/`、`solution/`、`explainer/`）
+- 至少存在 `problem/`、`explainer/` 或 `explainer.1/` 之一
+- primary subfolder 中存在非空 `readme.md`
+- 没有 `.gitkeep` files
+- 没有 `speaker-notes.md` files
+- readmes 中没有 broken links
+- readmes 中没有 `pnpm run exercise` commands
+- 除非是 readme-only，否则每个 subfolder 都需要 `main.ts`
+
+## 移动/重命名 exercises
+
+重新编号或移动 exercises 时：
+
+1. 使用 `git mv`（不是 `mv`）重命名 directories，保留 git history
+2. 更新 numeric prefix 以维持顺序
+3. 移动后重新运行 lint
+
+Example:
+
+```bash
+git mv exercises/01-retrieval/01.03-embeddings exercises/01-retrieval/01.04-embeddings
+```
+
+## 示例：从 plan 生成 stubs
+
+给定这样的 plan：
+
+```
+Section 05: Memory Skill Building
+- 05.01 Introduction to Memory
+- 05.02 Short-term Memory (explainer + problem + solution)
+- 05.03 Long-term Memory
+```
+
+创建：
+
+```bash
+mkdir -p exercises/05-memory-skill-building/05.01-introduction-to-memory/explainer
+mkdir -p exercises/05-memory-skill-building/05.02-short-term-memory/{explainer,problem,solution}
+mkdir -p exercises/05-memory-skill-building/05.03-long-term-memory/explainer
+```
+
+然后创建 readme stubs：
+
+```
+exercises/05-memory-skill-building/05.01-introduction-to-memory/explainer/readme.md -> "# Introduction to Memory"
+exercises/05-memory-skill-building/05.02-short-term-memory/explainer/readme.md -> "# Short-term Memory"
+exercises/05-memory-skill-building/05.02-short-term-memory/problem/readme.md -> "# Short-term Memory"
+exercises/05-memory-skill-building/05.02-short-term-memory/solution/readme.md -> "# Short-term Memory"
+exercises/05-memory-skill-building/05.03-long-term-memory/explainer/readme.md -> "# Long-term Memory"
+```

@@ -1,1 +1,20 @@
-IyBQcm9kdWN0aXZpdHkNCg0K6YCa55So5bel5L2c5rWB5bel5YW377yM5LiN6ZmQ5LqO5Luj56CB44CCDQoNCiMjIFVzZXItaW52b2tlZA0KDQrlj6rmnInlnKjkvaDmmL7lvI/ovpPlhaXlkI3np7Dml7bmiY3og73osIPnlKjvvIhDbGF1ZGUgQ29kZe+8mmBkaXNhYmxlLW1vZGVsLWludm9jYXRpb246IHRydWVg77ybQ29kZXjvvJpgYWdlbnRzL29wZW5haS55YW1sYCDkuK3nmoQgYHBvbGljeS5hbGxvd19pbXBsaWNpdF9pbnZvY2F0aW9uOiBmYWxzZWDvvInjgIINCg0KLSAqKltncmlsbC1tZV0oLi9ncmlsbC1tZS9TS0lMTC5tZCkqKiAtIOWbtOe7leiuoeWIkuaIluiuvuiuoei/m+ihjOaMgee7rei/vemXru+8jOebtOWIsCBkZWNpc2lvbiB0cmVlIOeahOavj+S4quWIhuaUr+mDveiiq+ino+WGs+OAgg0KLSAqKltoYW5kb2ZmXSguL2hhbmRvZmYvU0tJTEwubWQpKiogLSDmiorlvZPliY3lr7nor53ljovnvKnmiJAgaGFuZG9mZiBkb2N1bWVudO+8jOiuqeWPpuS4gOS4qiBhZ2VudCDlj6/ku6Xnu6fnu63jgIINCi0gKipbdGVhY2hdKC4vdGVhY2gvU0tJTEwubWQpKiogLSDkvb/nlKjlvZPliY3nm67lvZXkvZzkuLogc3RhdGVmdWwgdGVhY2hpbmcgd29ya3NwYWNl77yM5Zyo5aSa5LiqIHNlc3Npb25zIOS4reaVmeeUqOaIt+S4gOS4quaWsCBza2lsbCDmiJbmpoLlv7XjgIINCi0gKipbdG8tcXVlc3Rpb25uYWlyZV0oLi90by1xdWVzdGlvbm5haXJlL1NLSUxMLm1kKSoqIC0g5oqK5L2g5peg5rOV54us6Ieq5Zue562U55qEIGRlY2lzaW9uIOi9rOaIkOS4gOS7veS6pOe7meWUr+S4gOiDveWbnuetlOS5i+S6uueahCBNYXJrZG93biBxdWVzdGlvbm5haXJl77ya5byC5q2l5aGr5YaZ77yM5oiW5Zyo5Lya6K6u5Lit5LiA6LW35aGr5YaZ44CCDQotICoqW3dhaXQtd2hhdF0oLi93YWl0LXdoYXQvU0tJTEwubWQpKiogLSDlvZPkuIDmnaHmtojmga/msqHooqvnkIbop6Pml7bnq4vljbPop6blj5HjgIJhZ2VudCDnlKjkvaDnvLrlpLHnmoTkuIrkuIvmlofjgIHku6Xnm7Tnmb3nmoTor63oqIDjgIHlgJ/liqnkvaDnmoQgYEdMT1NTQVJZLm1kYCDor43msYfph43mlrDop6Pph4rjgIINCg0KIyMgTW9kZWwtaW52b2tlZA0KDQrmqKHlnovmiJbnlKjmiLfpg73lj6/ku6XosIPnlKjvvIhkZXNjcmlwdGlvbiDljIXlkKvotrPlpJ/kuLDlr4znmoTop6blj5Hmjqrovp7vvIzmlrnkvr/mqKHlnovoh6rliqjmib7liLDlroPku6zvvInjgIINCg0KLSAqKltncmlsbGluZ10oLi9ncmlsbGluZy9TS0lMTC5tZCkqKiAtIOWbtOe7leiuoeWIkuOAgWRlY2lzaW9uIOaIliBpZGVhIOaMgee7reiuv+iwiOeUqOaIt++8jOebtOWIsCBkZWNpc2lvbiB0cmVlIOeahOavj+S4quWIhuaUr+mDveiiq+ino+WGs+OAgg0KLSAqKlt3cml0aW5nLWZvci1hZ2VudHNdKC4vd3JpdGluZy1mb3ItYWdlbnRzL1NLSUxMLm1kKSoqIC0g5Li6IGFnZW50IOe8luWGmeaWh+aho++8mnNraWxsc+OAgWBBR0VOVFMubWRgL2BDTEFVREUubWRg77yM5Lul5Y+K5Lu75L2VIGFnZW50IOmAmui/h+aMh+mSiOinpui+vueahOaWh+aho+OAgg0K
+# Productivity
+
+通用工作流工具，不限于代码。
+
+## User-invoked
+
+只有在你显式输入名称时才能调用（Claude Code：`disable-model-invocation: true`；Codex：`agents/openai.yaml` 中的 `policy.allow_implicit_invocation: false`）。
+
+- **[grill-me](./grill-me/SKILL.md)** - 围绕计划或设计进行持续追问，直到 decision tree 的每个分支都被解决。
+- **[handoff](./handoff/SKILL.md)** - 把当前对话压缩成 handoff document，让另一个 agent 可以继续。
+- **[teach](./teach/SKILL.md)** - 使用当前目录作为 stateful teaching workspace，在多个 sessions 中教用户一个新 skill 或概念。
+- **[to-questionnaire](./to-questionnaire/SKILL.md)** - 把你无法独自回答的 decision 转成一份交给唯一能回答之人的 Markdown questionnaire：异步填写，或在会议中一起填写。
+- **[wait-what](./wait-what/SKILL.md)** - 当一条消息没被理解时立即触发。agent 用你缺失的上下文、以直白的语言、借助你的 `GLOSSARY.md` 词汇重新解释。
+
+## Model-invoked
+
+模型或用户都可以调用（description 包含足够丰富的触发措辞，方便模型自动找到它们）。
+
+- **[grilling](./grilling/SKILL.md)** - 围绕计划、decision 或 idea 持续访谈用户，直到 decision tree 的每个分支都被解决。
+- **[writing-for-agents](./writing-for-agents/SKILL.md)** - 为 agent 编写文档：skills、`AGENTS.md`/`CLAUDE.md`，以及任何 agent 通过指针触达的文档。

@@ -1,1 +1,5 @@
-aW50ZXJmYWNlOg0KICBkaXNwbGF5X25hbWU6ICJXYXlmaW5kZXIiDQogIHNob3J0X2Rlc2NyaXB0aW9uOiAi5oqK5aSn5Z6L5bel5L2c57uY5Yi25oiQIGRlY2lzaW9uIHRpY2tldHMiDQpwb2xpY3k6DQogIGFsbG93X2ltcGxpY2l0X2ludm9jYXRpb246IGZhbHNlDQo=
+interface:
+  display_name: "Wayfinder"
+  short_description: "把大型工作绘制成 decision tickets"
+policy:
+  allow_implicit_invocation: false

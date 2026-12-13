@@ -1,1 +1,14 @@
-IyBNaXNjDQoNCuS/neeVmeS9huW+iOWwkeS9v+eUqOeahOW3peWFt++8jOS4jeWcqCBwbHVnaW4g5Lit5o6o5bm/44CCDQoNCiMjIFVzZXItaW52b2tlZA0KDQotIOW9k+WJjeayoeaciSB1c2VyLWludm9rZWQgc2tpbGxz44CCDQoNCiMjIE1vZGVsLWludm9rZWQNCg0KLSAqKltnaXQtZ3VhcmRyYWlscy1jbGF1ZGUtY29kZV0oLi9naXQtZ3VhcmRyYWlscy1jbGF1ZGUtY29kZS9TS0lMTC5tZCkqKiAtIOiuvue9riBDbGF1ZGUgQ29kZSBob29rc++8jOWcqOWNsemZqSBnaXQg5ZG95Luk77yIcHVzaOOAgXJlc2V0IC0taGFyZOOAgWNsZWFuIOetie+8ieaJp+ihjOWJjemYu+atouWug+S7rOOAgg0KLSAqKlttaWdyYXRlLXRvLXNob2Vob3JuXSguL21pZ3JhdGUtdG8tc2hvZWhvcm4vU0tJTEwubWQpKiogLSDlsIbmtYvor5Xmlofku7bkuK3nmoQgYGFzYCDnsbvlnovmlq3oqIDov4Hnp7vliLAgQHRvdGFsLXR5cGVzY3JpcHQvc2hvZWhvcm7jgIINCi0gKipbc2NhZmZvbGQtZXhlcmNpc2VzXSguL3NjYWZmb2xkLWV4ZXJjaXNlcy9TS0lMTC5tZCkqKiAtIOWIm+W7uuWMheWQqyBzZWN0aW9uc+OAgXByb2JsZW1z44CBc29sdXRpb25zIOWSjCBleHBsYWluZXJzIOeahOe7g+S5oOebruW9lee7k+aehOOAgg0KLSAqKltzZXR1cC1wcmUtY29tbWl0XSguL3NldHVwLXByZS1jb21taXQvU0tJTEwubWQpKiogLSDorr7nva4gSHVza3kgcHJlLWNvbW1pdCBob29rc++8jOmbhuaIkCBsaW50LXN0YWdlZOOAgVByZXR0aWVy44CBdHlwZSBjaGVja2luZyDlkowgdGVzdHPjgIINCg==
+# Misc
+
+保留但很少使用的工具，不在 plugin 中推广。
+
+## User-invoked
+
+- 当前没有 user-invoked skills。
+
+## Model-invoked
+
+- **[git-guardrails-claude-code](./git-guardrails-claude-code/SKILL.md)** - 设置 Claude Code hooks，在危险 git 命令（push、reset --hard、clean 等）执行前阻止它们。
+- **[migrate-to-shoehorn](./migrate-to-shoehorn/SKILL.md)** - 将测试文件中的 `as` 类型断言迁移到 @total-typescript/shoehorn。
+- **[scaffold-exercises](./scaffold-exercises/SKILL.md)** - 创建包含 sections、problems、solutions 和 explainers 的练习目录结构。
+- **[setup-pre-commit](./setup-pre-commit/SKILL.md)** - 设置 Husky pre-commit hooks，集成 lint-staged、Prettier、type checking 和 tests。

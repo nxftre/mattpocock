@@ -1,1 +1,5 @@
-aW50ZXJmYWNlOg0KICBkaXNwbGF5X25hbWU6ICJTZXR1cCBUUyBEZWVwIE1vZHVsZXMiDQogIHNob3J0X2Rlc2NyaXB0aW9uOiAi5by65Yi25omn6KGMIGRlZXAgVHlwZVNjcmlwdCBtb2R1bGVzIg0KcG9saWN5Og0KICBhbGxvd19pbXBsaWNpdF9pbnZvY2F0aW9uOiBmYWxzZQ0K
+interface:
+  display_name: "Setup TS Deep Modules"
+  short_description: "强制执行 deep TypeScript modules"
+policy:
+  allow_implicit_invocation: false

@@ -1,1 +1,89 @@
-LS0tDQpuYW1lOiBjb2RlLXJldmlldw0KZGVzY3JpcHRpb246ICLku47lm7rlrprngrnvvIhjb21taXTjgIFicmFuY2jjgIF0YWcg5oiWIG1lcmdlLWJhc2XvvInlvIDlp4vvvIzmjIkgU3RhbmRhcmRz77yI5Luj56CB5piv5ZCm56ym5ZCI5pys5LuT5bqT6K6w5b2V55qE57yW56CB5qCH5YeG77yf77yJ5ZKMIFNwZWPvvIjku6PnoIHmmK/lkKbnrKblkIjmnaXmupAgaXNzdWUvc3BlYyDnmoTopoHmsYLvvJ/vvInkuKTkuKrovbTnur/lrqHmn6Xlj5jmm7TjgILkuKTkuKrlrqHmn6XkvJrlnKjlubbooYzlrZDku6PnkIbkuK3ov5DooYzvvIzlubblubbmjpLmiqXlkYrjgILpgILnlKjkuo7nlKjmiLfmg7PlrqHmn6UgYnJhbmNo44CBUFLjgIHov5vooYzkuK3nmoTlj5jmm7TvvIzmiJbopoHmsYLigJxyZXZpZXcgc2luY2UgWOKAneaXtuOAgiINCi0tLQ0KDQrlr7nnlKjmiLfmj5DkvpvnmoQgZml4ZWQgcG9pbnQg5LiOIGBIRUFEYCDkuYvpl7TnmoQgZGlmZiDlgZrlj4zovbQgcmV2aWV377yaDQoNCi0gKipTdGFuZGFyZHMqKu+8muS7o+eggeaYr+WQpuespuWQiOi/meS4qiByZXBvIOiusOW9leS4i+adpeeahCBjb2Rpbmcgc3RhbmRhcmRz77yfDQotICoqU3BlYyoq77ya5Luj56CB5piv5ZCm5b+g5a6e5a6e546w5p2l5rqQIGlzc3VlIC8gc3BlY++8nw0KDQrkuKTkuKrovbTnur/pg73kvZzkuLoqKuW5tuihjCBzdWItYWdlbnRzKirov5DooYzvvIzpgb/lhY3kupLnm7jmsaHmn5MgY29udGV4dO+8m+eEtuWQjui/meS4qiBza2lsbCDogZrlkIjlroPku6znmoQgZmluZGluZ3PjgILmr4/kuKogc3ViLWFnZW50IOmDveimgeS9v+eUqOWFqOaWsOeahCBjb250ZXh0IHdpbmRvdyDlkK/liqjjgIINCg0KSXNzdWUgdHJhY2tlciDlupTor6Xlt7Lnu4/mj5Dkvpvnu5nkvaDvvJvlpoLmnpzmsqHmnInvvIzor7forqnnlKjmiLfov5DooYwgYC9zZXR1cC1tYXR0LXBvY29jay1za2lsbHNg44CCDQoNCiMjIOa1geeoiw0KDQojIyMgMS4g56Gu5a6aIGZpeGVkIHBvaW50DQoNCueUqOaIt+ivtOeahOS7u+S9leWGheWuuemDveaYryBmaXhlZCBwb2ludO+8mmNvbW1pdCBTSEHjgIFicmFuY2ggbmFtZeOAgXRhZ+OAgWBtYWluYOOAgWBIRUFEfjVgIOetieOAguWmguaenOeUqOaIt+ayoeacieaMh+Wumu+8jOWwseivoumXruOAgg0KDQrlhYjmjZXojrfkuIDmrKEgZGlmZiBjb21tYW5k77yaYGdpdCBkaWZmIDxmaXhlZC1wb2ludD4uLi5IRUFEYO+8iHRocmVlLWRvdO+8jOWboOatpOavlOi+g+WvueixoeaYryBtZXJnZS1iYXNl77yJ44CC5ZCM5pe255SoIGBnaXQgbG9nIDxmaXhlZC1wb2ludD4uLkhFQUQgLS1vbmVsaW5lYCDorrDlvZUgY29tbWl0cyDliJfooajjgIINCg0K57un57ut5YmN77yM56Gu6K6kIGZpeGVkIHBvaW50IOiDveino+aekO+8iGBnaXQgcmV2LXBhcnNlIDxmaXhlZC1wb2ludD5g77yJ77yM5bm25LiUIGRpZmYg6Z2e56m644CC6ZSZ6K+vIHJlZiDmiJbnqbogZGlmZiDlupTor6XlnKjov5nph4zlpLHotKXvvIzogIzkuI3mmK/ov5vlhaXkuKTkuKrlubbooYwgc3ViLWFnZW50cyDlkI7miY3lpLHotKXjgIINCg0KIyMjIDIuIOaJvuWIsCBzcGVjIOadpea6kA0KDQrmjInku6XkuIvpobrluo/lr7vmib7mnaXmupAgc3BlY++8mg0KDQoxLiBDb21taXQgbWVzc2FnZXMg5Lit55qEIGlzc3VlIHJlZmVyZW5jZXPvvIhgIzEyM2DjgIFgQ2xvc2VzICM0NWDjgIFHaXRMYWIgYCE2N2Ag562J77yJ77yM5oyJIHRyYWNrZXIgZG9jIOS4reeahCB3b3JrZmxvdyDojrflj5bjgIINCjIuIOeUqOaIt+S9nOS4uiBhcmd1bWVudCDkvKDlhaXnmoQgcGF0aOOAgg0KMy4gYGRvY3MvYOOAgWBzcGVjcy9gIOaIliBgLnNjcmF0Y2gvYCDkuIvkuI4gYnJhbmNoIG5hbWUg5oiWIGZlYXR1cmUg5Yy56YWN55qEIHNwZWMg5paH5Lu244CCDQo0LiDlpoLmnpzku4DkuYjpg73mib7kuI3liLDvvIzor6Lpl67nlKjmiLcgc3BlYyDlnKjlk6rph4zjgILlpoLmnpznlKjmiLfor7TmsqHmnIkgc3BlY++8jCoqU3BlYyoqIHN1Yi1hZ2VudCDot7Pov4flubbmiqXlkYog4oCcbm8gc3BlYyBhdmFpbGFibGXigJ3jgIINCg0KIyMjIDMuIOaJvuWIsCBzdGFuZGFyZHMg5p2l5rqQDQoNCuaQnOe0oiByZXBvIOS4reaJgOacieiusOW9leS7o+eggeW6lOivpeWmguS9leWGmeeahOaWh+S7tuOAguW9kyBgQ09ESU5HX1NUQU5EQVJEUy5tZGAg5oiWIGBDT05UUklCVVRJTkcubWRgIOWtmOWcqOaXtu+8jOW/hemhu+WIl+WFpea4heWNleOAgg0KDQrlnKggcmVwbyDoh6rlt7HorrDlvZXnmoQgc3RhbmRhcmRzIOS5i+Wklu+8jFN0YW5kYXJkcyDovbTnur/lp4vnu4jluKbmnInkuIvpnaLnmoQgKipzbWVsbCBiYXNlbGluZSoq77ya5LiA57uE5Zu65a6a55qEIEZvd2xlciBjb2RlIHNtZWxsc++8iF9SZWZhY3RvcmluZ18g56ysIDMg56ug77yJ77yM5Y2z5L2/IHJlcG8g5rKh5pyJ5Lu75L2V57qm5a6a5Lmf6YCC55So44CC5pyJ5Lik5p2h6KeE5YiZ77yaDQoNCi0gKipUaGUgcmVwbyBvdmVycmlkZXMuKiog5bey6K6w5b2V55qEIHJlcG8gc3RhbmRhcmQg5rC46L+c5LyY5YWI77yb5aaC5p6c5a6D6K6k5Y+vIGJhc2VsaW5lIOS8muagh+iusOeahOS4nOilv++8jOWwseWOi+WItuivpSBzbWVsbOOAgg0KLSAqKkFsd2F5cyBhIGp1ZGdlbWVudCBjYWxsLioqIOavj+S4qiBzbWVsbCDpg73mmK/luKYgbGFiZWwg55qEIGhldXJpc3RpY++8iOS+i+WmgiAicG9zc2libGUgRmVhdHVyZSBFbnZ5Iu+8ie+8jOS4jeaYr+ehrOaAp+i/neinhO+8m+WSjOi/memHjOeahOWFtuS7liBzdGFuZGFyZCDkuIDmoLfvvIzot7Pov4cgdG9vbGluZyDlt7Lnu4/lvLrliLbmo4Dmn6XnmoTlhoXlrrnjgIINCg0K5q+P5LiqIHNtZWxsIOaMiSBfd2hhdCBpdCBpc18gLT4gX2hvdyB0byBmaXhfIOivu+WPlu+8jOW5tuWvueeFpyBkaWZm77yaDQoNCi0gKipNeXN0ZXJpb3VzIE5hbWUqKu+8mmZ1bmN0aW9u44CBdmFyaWFibGUg5oiWIHR5cGUg55qE5ZCN56ew5rKh5pyJ6K+05piO5a6D5YGa5LuA5LmI5oiW6KOF5LuA5LmI44CCLT4gcmVuYW1lIGl077yb5aaC5p6c5om+5LiN5Yiw6K+a5a6e5ZCN56ew77yM6K6+6K6h5pys6Lqr5Y+v6IO95rWR5rWK44CCDQotICoqRHVwbGljYXRlZCBDb2RlKirvvJrlkIzkuIAgbG9naWMgc2hhcGUg5Ye6546w5Zyo5aSa5LiqIGh1bmsg5oiWIGZpbGUg5Lit44CCLT4g5oq95Ye65YWx5Lqr5b2i54q277yM6K6p5Lik6L656LCD55So44CCDQotICoqRmVhdHVyZSBFbnZ5KirvvJptZXRob2Qg6K6/6Zeu5Y+m5LiA5LiqIG9iamVjdCDnmoQgZGF0YSDlpJrkuo7oh6rlt7HnmoQgZGF0YeOAgi0+IOaKiiBtZXRob2Qg56e75Yiw5a6D576h5oWV55qE5pWw5o2u5LiK44CCDQotICoqRGF0YSBDbHVtcHMqKu+8muWQjOWHoOe7hCBmaWVsZHMg5oiWIHBhcmFtcyDmgLvmmK/kuIDotbflh7rnjrDjgIItPiDljIXmiJDkuIDkuKogdHlwZSDmnaXkvKDjgIINCi0gKipQcmltaXRpdmUgT2JzZXNzaW9uKirvvJpwcmltaXRpdmUg5oiWIHN0cmluZyDku6Pmm7/kuoblgLzlvpfmi6XmnInoh6rmnIkgdHlwZSDnmoQgZG9tYWluIGNvbmNlcHTjgIItPiDnu5nor6UgY29uY2VwdCDkuIDkuKrlsI8gdHlwZeOAgg0KLSAqKlJlcGVhdGVkIFN3aXRjaGVzKirvvJrlr7nlkIzkuIAgdHlwZSDnmoTnm7jlkIwgYHN3aXRjaGAvYGlmYCBjYXNjYWRlIOWcqOaUueWKqOS4remHjeWkjeOAgi0+IOaNouaIkCBwb2x5bW9ycGhpc23vvIzmiJblhbHkuqvkuIDkuKogbWFw44CCDQotICoqU2hvdGd1biBTdXJnZXJ5KirvvJrkuIDkuKogbG9naWNhbCBjaGFuZ2Ug6L+r5L2/IGRpZmYg5YiG5pWj5L+u5pS55b6I5aSa5paH5Lu244CCLT4g5oqK5LiA6LW35Y+Y5YyW55qE5Lic6KW/5pS25oui6L+b5LiA5LiqIG1vZHVsZeOAgg0KLSAqKkRpdmVyZ2VudCBDaGFuZ2UqKu+8muS4gOS4qiBmaWxlIOaIliBtb2R1bGUg5Zug5aSa5Liq5peg5YWz5Y6f5Zug6KKr5L+u5pS544CCLT4g5ouG5YiG77yM6K6p5q+P5LiqIG1vZHVsZSDlj6rlm6DkuIDkuKrljp/lm6Dlj5jljJbjgIINCi0gKipTcGVjdWxhdGl2ZSBHZW5lcmFsaXR5KirvvJrkuLogc3BlYyDmsqHmnInnmoTpnIDmsYLlop7liqAgYWJzdHJhY3Rpb27jgIFwYXJhbXMg5oiWIGhvb2tz44CCLT4g5Yig6Zmk5a6D77yMaW5saW5lIOWbnuadpe+8jOebtOWIsOacieecn+WunumcgOimgeOAgg0KLSAqKk1lc3NhZ2UgQ2hhaW5zKirvvJpjYWxsZXIg5LiN6K+l5L6d6LWW55qE6ZW/6ZO+5byP5a+86IiqIGBhLmIoKS5jKCkuZCgpYOOAgi0+IOaKiui/meauteWvvOiIquiXj+WIsOesrOS4gOS4qiBvYmplY3Qg55qE5LiA5LiqIG1ldGhvZCDlkI7pnaLjgIINCi0gKipNaWRkbGUgTWFuKirvvJpjbGFzcyDmiJYgZnVuY3Rpb24g5Z+65pys5Y+q5piv5Zyo57un57ut5aeU5omY44CCLT4g5Yig5o6J5a6D77yM55u05o6l6LCD55So55yf5a6e55uu5qCH44CCDQotICoqUmVmdXNlZCBCZXF1ZXN0KirvvJpzdWJjbGFzcyDmiJYgaW1wbGVtZW50ZXIg5b+955Wl5oiWIG92ZXJyaWRlIOS6hue7p+aJv+adpeeahOWkp+mDqOWIhuWGheWuueOAgi0+IOWOu+aOiSBpbmhlcml0YW5jZe+8jOS9v+eUqCBjb21wb3NpdGlvbuOAgg0KDQojIyMgNC4g5bm26KGM5ZCv5Yqo5Lik5LiqIHN1Yi1hZ2VudHMNCg0K5oqK5Lik5LiqIHN1Yi1hZ2VudCDosIPnlKjkuIDotbflj5Hlh7rvvIzlnKjliY3lj7Dov5DooYzvvIzlubbogZrlkIjlroPku6zov5Tlm57nmoTmiqXlkYrjgIINCg0KKipTdGFuZGFyZHMgc3ViLWFnZW50IHByb21wdCoqIOWMheWQq++8mg0KDQotIOWujOaVtCBkaWZmIGNvbW1hbmQg5ZKMIGNvbW1pdCBsaXN044CCDQotIFN0ZXAgMyDkuK3mib7liLDnmoQgc3RhbmRhcmRzLXNvdXJjZSBmaWxlcyDliJfooajvvIwqKuS7peWPiiBTdGVwIDMg55qEIHNtZWxsIGJhc2VsaW5lIOWFqOaWhyoq77ybc3ViLWFnZW50IOayoeacieWFtuS7luaWueW8j+ivu+WPluWug+OAgg0KLSBCcmllZu+8miJSZXBvcnQsIHBlciBmaWxlL2h1bmsgd2hlcmUgcmVsZXZhbnQsIChhKSBldmVyeSBwbGFjZSB0aGUgZGlmZiB2aW9sYXRlcyBhIGRvY3VtZW50ZWQgc3RhbmRhcmQ6IGNpdGUgdGhlIHN0YW5kYXJkIChmaWxlICsgdGhlIHJ1bGUpOyBhbmQgKGIpIGFueSBiYXNlbGluZSBzbWVsbCB5b3Ugc3BvdDogbmFtZSBpdCBhbmQgcXVvdGUgdGhlIGh1bmsuIERpc3Rpbmd1aXNoIGhhcmQgdmlvbGF0aW9ucyBmcm9tIGp1ZGdlbWVudCBjYWxsczogZG9jdW1lbnRlZC1zdGFuZGFyZCBicmVhY2hlcyBjYW4gYmUgaGFyZCwgYnV0IGJhc2VsaW5lIHNtZWxscyBhcmUgYWx3YXlzIGp1ZGdlbWVudCBjYWxscywgYW5kIGEgZG9jdW1lbnRlZCByZXBvIHN0YW5kYXJkIG92ZXJyaWRlcyB0aGUgYmFzZWxpbmUuIFNraXAgYW55dGhpbmcgdG9vbGluZyBlbmZvcmNlcy4gVW5kZXIgNDAwIHdvcmRzLiINCg0KKipTcGVjIHN1Yi1hZ2VudCBwcm9tcHQqKiDljIXlkKvvvJoNCg0KLSBEaWZmIGNvbW1hbmQg5ZKMIGNvbW1pdCBsaXN044CCDQotIFNwZWMg55qEIHBhdGgg5oiW5bey6I635Y+W5YaF5a6544CCDQotIEJyaWVm77yaIlJlcG9ydDogKGEpIHJlcXVpcmVtZW50cyB0aGUgc3BlYyBhc2tlZCBmb3IgdGhhdCBhcmUgbWlzc2luZyBvciBwYXJ0aWFsOyAoYikgYmVoYXZpb3VyIGluIHRoZSBkaWZmIHRoYXQgd2Fzbid0IGFza2VkIGZvciAoc2NvcGUgY3JlZXApOyAoYykgcmVxdWlyZW1lbnRzIHRoYXQgbG9vayBpbXBsZW1lbnRlZCBidXQgd2hlcmUgdGhlIGltcGxlbWVudGF0aW9uIGxvb2tzIHdyb25nLiBRdW90ZSB0aGUgc3BlYyBsaW5lIGZvciBlYWNoIGZpbmRpbmcuIFVuZGVyIDQwMCB3b3Jkcy4iDQoNCuWmguaenOe8uuWwkSBzcGVj77yM6Lez6L+HIFNwZWMgc3ViLWFnZW5077yM5bm25Zyo5pyA57uI5oql5ZGK5Lit6K+05piO44CCDQoNCiMjIyA1LiDmsYfmgLsNCg0K5ZyoIGAjIyBTdGFuZGFyZHNgIOWSjCBgIyMgU3BlY2AgaGVhZGluZ3Mg5LiL5bGV56S65Lik5LiqIHJlcG9ydHPvvIzlj6/ljp/moLfmiJbovbvlvq7muIXnkIbjgIIqKuS4jeimgSoq5ZCI5bm25oiW6YeN5paw5o6S5bqPIGZpbmRpbmdz77yb6L+Z5Lik5Liq6L2057q/5Yi75oSP5L+d5oyB5YiG56a777yI6KeBIF/kuLrku4DkuYjmmK/kuKTmnaHovbTnur9f77yJ44CCDQoNCuacgOWQjueUqOS4gOihjOaAu+e7k++8muavj+S4qui9tOe6v+eahCBmaW5kaW5ncyDmgLvmlbDvvIzku6Xlj4rmr4/kuKrovbTnur/lhoXmnIDkuKXph43nmoTpl67popjvvIjlpoLmnpzmnInvvInjgILkuI3opoHot6jovbTnur/pgInkuIDkuKrmgLvlhqDlhpvvvJvliIbnprvlsLHmmK/kuLrkuobpgb/lhY3ov5nnp40gcmVyYW5raW5n44CCDQoNCiMjIOS4uuS7gOS5iOaYr+S4pOadoei9tOe6vw0KDQrkuIDkuKrlj5jmm7Tlj6/og73pgJrov4flhbbkuK3kuIDkuKrovbTnur/vvIzkvYblpLHotKXlnKjlj6bkuIDkuKrovbTnur/vvJoNCg0KLSDku6PnoIHnrKblkIjmiYDmnIkgc3RhbmRhcmTvvIzkvYblrp7njrDkuobplJnor6/nmoTkuJzopb8gLT4gKipTdGFuZGFyZHMgcGFzcywgU3BlYyBmYWlsLioqDQotIOS7o+eggeWujOWFqOespuWQiCBpc3N1ZSDopoHmsYLvvIzkvYbnoLTlnY/kuobpobnnm67nuqblrpogLT4gKipTcGVjIHBhc3MsIFN0YW5kYXJkcyBmYWlsLioqDQoNCuWIhuW8gOaKpeWRiuiDvemBv+WFjeS4gOS4qui9tOe6v+aOqeebluWPpuS4gOS4qui9tOe6v+OAgg0K
+---
+name: code-review
+description: "从固定点（commit、branch、tag 或 merge-base）开始，按 Standards（代码是否符合本仓库记录的编码标准？）和 Spec（代码是否符合来源 issue/spec 的要求？）两个轴线审查变更。两个审查会在并行子代理中运行，并并排报告。适用于用户想审查 branch、PR、进行中的变更，或要求“review since X”时。"
+---
+
+对用户提供的 fixed point 与 `HEAD` 之间的 diff 做双轴 review：
+
+- **Standards**：代码是否符合这个 repo 记录下来的 coding standards？
+- **Spec**：代码是否忠实实现来源 issue / spec？
+
+两个轴线都作为**并行 sub-agents**运行，避免互相污染 context；然后这个 skill 聚合它们的 findings。每个 sub-agent 都要使用全新的 context window 启动。
+
+Issue tracker 应该已经提供给你；如果没有，请让用户运行 `/setup-matt-pocock-skills`。
+
+## 流程
+
+### 1. 确定 fixed point
+
+用户说的任何内容都是 fixed point：commit SHA、branch name、tag、`main`、`HEAD~5` 等。如果用户没有指定，就询问。
+
+先捕获一次 diff command：`git diff <fixed-point>...HEAD`（three-dot，因此比较对象是 merge-base）。同时用 `git log <fixed-point>..HEAD --oneline` 记录 commits 列表。
+
+继续前，确认 fixed point 能解析（`git rev-parse <fixed-point>`），并且 diff 非空。错误 ref 或空 diff 应该在这里失败，而不是进入两个并行 sub-agents 后才失败。
+
+### 2. 找到 spec 来源
+
+按以下顺序寻找来源 spec：
+
+1. Commit messages 中的 issue references（`#123`、`Closes #45`、GitLab `!67` 等），按 tracker doc 中的 workflow 获取。
+2. 用户作为 argument 传入的 path。
+3. `docs/`、`specs/` 或 `.scratch/` 下与 branch name 或 feature 匹配的 spec 文件。
+4. 如果什么都找不到，询问用户 spec 在哪里。如果用户说没有 spec，**Spec** sub-agent 跳过并报告 “no spec available”。
+
+### 3. 找到 standards 来源
+
+搜索 repo 中所有记录代码应该如何写的文件。当 `CODING_STANDARDS.md` 或 `CONTRIBUTING.md` 存在时，必须列入清单。
+
+在 repo 自己记录的 standards 之外，Standards 轴线始终带有下面的 **smell baseline**：一组固定的 Fowler code smells（_Refactoring_ 第 3 章），即使 repo 没有任何约定也适用。有两条规则：
+
+- **The repo overrides.** 已记录的 repo standard 永远优先；如果它认可 baseline 会标记的东西，就压制该 smell。
+- **Always a judgement call.** 每个 smell 都是带 label 的 heuristic（例如 "possible Feature Envy"），不是硬性违规；和这里的其他 standard 一样，跳过 tooling 已经强制检查的内容。
+
+每个 smell 按 _what it is_ -> _how to fix_ 读取，并对照 diff：
+
+- **Mysterious Name**：function、variable 或 type 的名称没有说明它做什么或装什么。-> rename it；如果找不到诚实名称，设计本身可能浑浊。
+- **Duplicated Code**：同一 logic shape 出现在多个 hunk 或 file 中。-> 抽出共享形状，让两边调用。
+- **Feature Envy**：method 访问另一个 object 的 data 多于自己的 data。-> 把 method 移到它羡慕的数据上。
+- **Data Clumps**：同几组 fields 或 params 总是一起出现。-> 包成一个 type 来传。
+- **Primitive Obsession**：primitive 或 string 代替了值得拥有自有 type 的 domain concept。-> 给该 concept 一个小 type。
+- **Repeated Switches**：对同一 type 的相同 `switch`/`if` cascade 在改动中重复。-> 换成 polymorphism，或共享一个 map。
+- **Shotgun Surgery**：一个 logical change 迫使 diff 分散修改很多文件。-> 把一起变化的东西收拢进一个 module。
+- **Divergent Change**：一个 file 或 module 因多个无关原因被修改。-> 拆分，让每个 module 只因一个原因变化。
+- **Speculative Generality**：为 spec 没有的需求增加 abstraction、params 或 hooks。-> 删除它，inline 回来，直到有真实需要。
+- **Message Chains**：caller 不该依赖的长链式导航 `a.b().c().d()`。-> 把这段导航藏到第一个 object 的一个 method 后面。
+- **Middle Man**：class 或 function 基本只是在继续委托。-> 删掉它，直接调用真实目标。
+- **Refused Bequest**：subclass 或 implementer 忽略或 override 了继承来的大部分内容。-> 去掉 inheritance，使用 composition。
+
+### 4. 并行启动两个 sub-agents
+
+把两个 sub-agent 调用一起发出，在前台运行，并聚合它们返回的报告。
+
+**Standards sub-agent prompt** 包含：
+
+- 完整 diff command 和 commit list。
+- Step 3 中找到的 standards-source files 列表，**以及 Step 3 的 smell baseline 全文**；sub-agent 没有其他方式读取它。
+- Brief："Report, per file/hunk where relevant, (a) every place the diff violates a documented standard: cite the standard (file + the rule); and (b) any baseline smell you spot: name it and quote the hunk. Distinguish hard violations from judgement calls: documented-standard breaches can be hard, but baseline smells are always judgement calls, and a documented repo standard overrides the baseline. Skip anything tooling enforces. Under 400 words."
+
+**Spec sub-agent prompt** 包含：
+
+- Diff command 和 commit list。
+- Spec 的 path 或已获取内容。
+- Brief："Report: (a) requirements the spec asked for that are missing or partial; (b) behaviour in the diff that wasn't asked for (scope creep); (c) requirements that look implemented but where the implementation looks wrong. Quote the spec line for each finding. Under 400 words."
+
+如果缺少 spec，跳过 Spec sub-agent，并在最终报告中说明。
+
+### 5. 汇总
+
+在 `## Standards` 和 `## Spec` headings 下展示两个 reports，可原样或轻微清理。**不要**合并或重新排序 findings；这两个轴线刻意保持分离（见 _为什么是两条轴线_）。
+
+最后用一行总结：每个轴线的 findings 总数，以及每个轴线内最严重的问题（如果有）。不要跨轴线选一个总冠军；分离就是为了避免这种 reranking。
+
+## 为什么是两条轴线
+
+一个变更可能通过其中一个轴线，但失败在另一个轴线：
+
+- 代码符合所有 standard，但实现了错误的东西 -> **Standards pass, Spec fail.**
+- 代码完全符合 issue 要求，但破坏了项目约定 -> **Spec pass, Standards fail.**
+
+分开报告能避免一个轴线掩盖另一个轴线。

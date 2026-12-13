@@ -1,1 +1,47 @@
-IyBBRFIg5qC85byPDQoNCkFEUnMg5L2N5LqOIGBkb2NzL2Fkci9g77yM5L2/55So6L+e57ut57yW5Y+377yaYDAwMDEtc2x1Zy5tZGDjgIFgMDAwMi1zbHVnLm1kYCDnrYnjgIINCg0K5oyJ6ZyA5oeS5Yib5bu6IGBkb2NzL2Fkci9gIOebruW9le+8muWPquacieesrOS4gOS4qiBBRFIg6ZyA6KaB5Ye6546w5pe25omN5Yib5bu644CCDQoNCiMjIOaooeadvw0KDQpgYGBtZA0KIyB7U2hvcnQgdGl0bGUgb2YgdGhlIGRlY2lzaW9ufQ0KDQp7MS0zIHNlbnRlbmNlczogd2hhdCdzIHRoZSBjb250ZXh0LCB3aGF0IGRpZCB3ZSBkZWNpZGUsIGFuZCB3aHkufQ0KYGBgDQoNCuWwsei/meS6m+OAgkFEUiDlj6/ku6Xlj6rmnInkuIDkuKrmrrXokL3jgILku7flgLzlnKjkuo7orrDlvZUgKuWBmuWHuuS6huafkOS4quWGs+Wumiog5Lul5Y+KICrkuLrku4DkuYgq77yM6ICM5LiN5piv5aGr5ruh56ug6IqC44CCDQoNCiMjIOWPr+mAieeroOiKgg0KDQrlj6rmnInlnKjnnJ/mraPlop7liqDku7flgLzml7bmiY3ljIXlkKvov5nkupvjgILlpJrmlbAgQURScyDkuI3pnIDopoHjgIINCg0KLSAqKlN0YXR1cyoqIGZyb250bWF0dGVy77yIYHByb3Bvc2VkIHwgYWNjZXB0ZWQgfCBkZXByZWNhdGVkIHwgc3VwZXJzZWRlZCBieSBBRFItTk5OTmDvvIktIOW9kyBkZWNpc2lvbnMg5Lya6KKr6YeN5paw5a6h6KeG5pe25pyJ55SoDQotICoqQ29uc2lkZXJlZCBPcHRpb25zKiogLSDlj6rmnInooqvmi5Lnu53nmoQgYWx0ZXJuYXRpdmVzIOWAvOW+l+iusOS9j+aXtuaJjeWGmQ0KLSAqKkNvbnNlcXVlbmNlcyoqIC0g5Y+q5pyJ6ZyA6KaB5oyH5Ye66Z2e5pi+6ICM5piT6KeB55qE5LiL5ri45b2x5ZON5pe25omN5YaZDQoNCiMjIOe8luWPtw0KDQrmiavmj48gYGRvY3MvYWRyL2Ag5Lit5bey5pyJ55qE5pyA6auY57yW5Y+35bm26YCS5aKe5LiA44CCDQoNCiMjIOS9leaXtuaPkOiuriBBRFINCg0K5Lul5LiL5LiJ6aG55b+F6aG75YWo6YOo5oiQ56uL77yaDQoNCjEuICoqSGFyZCB0byByZXZlcnNlKiogLSDkuYvlkI7mlLnlj5jkuLvmhI/nmoTmiJDmnKzmnInmhI/kuYkNCjIuICoqU3VycHJpc2luZyB3aXRob3V0IGNvbnRleHQqKiAtIOacquadpeivu+iAheeci+WIsOS7o+eggeS8mueWkeaDkSAid2h5IG9uIGVhcnRoIGRpZCB0aGV5IGRvIGl0IHRoaXMgd2F5PyINCjMuICoqVGhlIHJlc3VsdCBvZiBhIHJlYWwgdHJhZGUtb2ZmKiogLSDnoa7lrp7lrZjlnKjmm7/ku6PmlrnmoYjvvIzogIzkvaDln7rkuo7lhbfkvZPnkIbnlLHpgInmi6nkuoblhbbkuK3kuIDkuKoNCg0K5aaC5p6c5Yaz5a6a5b6I5a655piT5Y+N6L2s77yM5bCx6Lez6L+H77yb5L2g5Lya55u05o6l5Y+N6L2s5a6D44CC5aaC5p6c5a6D5LiN5oSP5aSW77yM5bCx5rKh5Lq65Lya6Zeu5Li65LuA5LmI44CC5aaC5p6c5rKh5pyJ55yf5q2jIGFsdGVybmF0aXZl77yM5bCx5rKh5pyJ6LaF6L+HICJ3ZSBkaWQgdGhlIG9idmlvdXMgdGhpbmciIOeahOWGheWuueWPr+iusOW9leOAgg0KDQojIyMg56ym5ZCI5p2h5Lu255qE5oOF5b2iDQoNCi0gKipBcmNoaXRlY3R1cmFsIHNoYXBlLioqICJXZSdyZSB1c2luZyBhIG1vbm9yZXBvLiIgIlRoZSB3cml0ZSBtb2RlbCBpcyBldmVudC1zb3VyY2VkLCB0aGUgcmVhZCBtb2RlbCBpcyBwcm9qZWN0ZWQgaW50byBQb3N0Z3Jlcy4iDQotICoqSW50ZWdyYXRpb24gcGF0dGVybnMgYmV0d2VlbiBjb250ZXh0cy4qKiAiT3JkZXJpbmcgYW5kIEJpbGxpbmcgY29tbXVuaWNhdGUgdmlhIGRvbWFpbiBldmVudHMsIG5vdCBzeW5jaHJvbm91cyBIVFRQLiINCi0gKipUZWNobm9sb2d5IGNob2ljZXMgdGhhdCBjYXJyeSBsb2NrLWluLioqIERhdGFiYXNl44CBbWVzc2FnZSBidXPjgIFhdXRoIHByb3ZpZGVy44CBZGVwbG95bWVudCB0YXJnZXTjgILkuI3mmK/mr4/kuKogbGlicmFyee+8jOWPquaciemCo+S6m+abv+aNouimgeiKseS4gOS4quWto+W6pueahOOAgg0KLSAqKkJvdW5kYXJ5IGFuZCBzY29wZSBkZWNpc2lvbnMuKiogIkN1c3RvbWVyIGRhdGEgaXMgb3duZWQgYnkgdGhlIEN1c3RvbWVyIGNvbnRleHQ7IG90aGVyIGNvbnRleHRzIHJlZmVyZW5jZSBpdCBieSBJRCBvbmx5LiIg5piO56Gu55qEIG5vIOWSjCB5ZXMg5LiA5qC35pyJ5Lu35YC844CCDQotICoqRGVsaWJlcmF0ZSBkZXZpYXRpb25zIGZyb20gdGhlIG9idmlvdXMgcGF0aC4qKiAiV2UncmUgdXNpbmcgbWFudWFsIFNRTCBpbnN0ZWFkIG9mIGFuIE9STSBiZWNhdXNlIFguIiDku7vkvZXlkIjnkIbor7vogIXkvJrpu5jorqTnm7jlj43mlrnmoYjnmoTlnLDmlrnvvIzpg73lgLzlvpforrDlvZXvvIzpgb/lhY3kuIvkuIDkuKogZW5naW5lZXIg5oqKIGRlbGliZXJhdGUgY2hvaWNlICLkv67mjoki44CCDQotICoqQ29uc3RyYWludHMgbm90IHZpc2libGUgaW4gdGhlIGNvZGUuKiogIldlIGNhbid0IHVzZSBBV1MgYmVjYXVzZSBvZiBjb21wbGlhbmNlIHJlcXVpcmVtZW50cy4iICJSZXNwb25zZSB0aW1lcyBtdXN0IGJlIHVuZGVyIDIwMG1zIGJlY2F1c2Ugb2YgdGhlIHBhcnRuZXIgQVBJIGNvbnRyYWN0LiINCi0gKipSZWplY3RlZCBhbHRlcm5hdGl2ZXMgd2hlbiB0aGUgcmVqZWN0aW9uIGlzIG5vbi1vYnZpb3VzLioqIOWmguaenOS9oOiAg+iZkei/hyBHcmFwaFFM77yM5Y205Zug5Li65b6u5aaZ5Y6f5Zug6YCJ5oupIFJFU1TvvIzlsLHorrDlvZXvvJvlkKbliJnlha3kuKrmnIjlkI7ov5jkvJrmnInkurrlho3mj5AgR3JhcGhRTOOAgg0K
+# ADR 格式
+
+ADRs 位于 `docs/adr/`，使用连续编号：`0001-slug.md`、`0002-slug.md` 等。
+
+按需懒创建 `docs/adr/` 目录：只有第一个 ADR 需要出现时才创建。
+
+## 模板
+
+```md
+# {Short title of the decision}
+
+{1-3 sentences: what's the context, what did we decide, and why.}
+```
+
+就这些。ADR 可以只有一个段落。价值在于记录 *做出了某个决定* 以及 *为什么*，而不是填满章节。
+
+## 可选章节
+
+只有在真正增加价值时才包含这些。多数 ADRs 不需要。
+
+- **Status** frontmatter（`proposed | accepted | deprecated | superseded by ADR-NNNN`）- 当 decisions 会被重新审视时有用
+- **Considered Options** - 只有被拒绝的 alternatives 值得记住时才写
+- **Consequences** - 只有需要指出非显而易见的下游影响时才写
+
+## 编号
+
+扫描 `docs/adr/` 中已有的最高编号并递增一。
+
+## 何时提议 ADR
+
+以下三项必须全部成立：
+
+1. **Hard to reverse** - 之后改变主意的成本有意义
+2. **Surprising without context** - 未来读者看到代码会疑惑 "why on earth did they do it this way?"
+3. **The result of a real trade-off** - 确实存在替代方案，而你基于具体理由选择了其中一个
+
+如果决定很容易反转，就跳过；你会直接反转它。如果它不意外，就没人会问为什么。如果没有真正 alternative，就没有超过 "we did the obvious thing" 的内容可记录。
+
+### 符合条件的情形
+
+- **Architectural shape.** "We're using a monorepo." "The write model is event-sourced, the read model is projected into Postgres."
+- **Integration patterns between contexts.** "Ordering and Billing communicate via domain events, not synchronous HTTP."
+- **Technology choices that carry lock-in.** Database、message bus、auth provider、deployment target。不是每个 library，只有那些替换要花一个季度的。
+- **Boundary and scope decisions.** "Customer data is owned by the Customer context; other contexts reference it by ID only." 明确的 no 和 yes 一样有价值。
+- **Deliberate deviations from the obvious path.** "We're using manual SQL instead of an ORM because X." 任何合理读者会默认相反方案的地方，都值得记录，避免下一个 engineer 把 deliberate choice "修掉"。
+- **Constraints not visible in the code.** "We can't use AWS because of compliance requirements." "Response times must be under 200ms because of the partner API contract."
+- **Rejected alternatives when the rejection is non-obvious.** 如果你考虑过 GraphQL，却因为微妙原因选择 REST，就记录；否则六个月后还会有人再提 GraphQL。

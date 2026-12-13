@@ -1,1 +1,51 @@
-IyDpoobln5/mlofmoaMNCg0KRW5naW5lZXJpbmcgc2tpbGxzIOaOoue0oiBjb2RlYmFzZSDml7bvvIzlupTlpoLkvZXmtojotLnov5nkuKogcmVwbyDnmoQgZG9tYWluIGRvY3VtZW50YXRpb27jgIINCg0KIyMg5o6i57Si5YmN5YWI6K+75Y+W6L+Z5LqbDQoNCi0gcmVwbyDmoLnnm67lvZXnmoQgKipgR0xPU1NBUlkubWRgKirvvIzmiJYNCi0gcmVwbyDmoLnnm67lvZXnmoQgKipgR0xPU1NBUlktTUFQLm1kYCoq77yI5aaC5p6c5a2Y5Zyo77yJ77ya5a6D5oyH5ZCR5q+P5LiqIGNvbnRleHQg55qE5LiA5LiqIGBHTE9TU0FSWS5tZGDjgILor7vlj5bkuI7lvZPliY3or53popjnm7jlhbPnmoTmr4/kuKrmlofku7bjgIINCi0gKipgZG9jcy9hZHIvYCoq77ya6K+75Y+W5LiO5L2g5Y2z5bCG5aSE55CG5Yy65Z+f55u45YWz55qEIEFEUnPjgILlnKggbXVsdGktY29udGV4dCByZXBvcyDkuK3vvIzkuZ/mo4Dmn6UgYHNyYy88Y29udGV4dD4vZG9jcy9hZHIvYCDkuK3nmoQgY29udGV4dC1zY29wZWQgZGVjaXNpb25z44CCDQoNCuWmguaenOi/meS6m+aWh+S7tuS4jeWtmOWcqO+8jCoq6Z2Z6buY57un57utKirjgILkuI3opoHmoIforrDnvLrlpLHvvJvkuI3opoHmj5DliY3lu7rorq7liJvlu7rjgIJgL2RvbWFpbi1tb2RlbGluZ2Agc2tpbGzvvIjnu4/nlLEgYC9ncmlsbC13aXRoLWRvY3NgIOWSjCBgL2ltcHJvdmUtY29kZWJhc2UtYXJjaGl0ZWN0dXJlYCDosIPnlKjvvInkvJrlnKggdGVybXMg5oiWIGRlY2lzaW9ucyDlrp7pmYXooqvop6PlhrPml7bmh5LliJvlu7rlroPku6zjgIINCg0KIyMg5paH5Lu257uT5p6EDQoNClNpbmdsZS1jb250ZXh0IHJlcG/vvIjlpKflpJrmlbAgcmVwb3PvvInvvJoNCg0KYGBgDQovDQrilJzilIDilIAgR0xPU1NBUlkubWQNCuKUnOKUgOKUgCBkb2NzL2Fkci8NCuKUgiAgIOKUnOKUgOKUgCAwMDAxLWV2ZW50LXNvdXJjZWQtb3JkZXJzLm1kDQrilIIgICDilJTilIDilIAgMDAwMi1wb3N0Z3Jlcy1mb3Itd3JpdGUtbW9kZWwubWQNCuKUlOKUgOKUgCBzcmMvDQpgYGANCg0KTXVsdGktY29udGV4dCByZXBv77yI5qC555uu5b2V5a2Y5ZyoIGBHTE9TU0FSWS1NQVAubWRg77yJ77yaDQoNCmBgYA0KLw0K4pSc4pSA4pSAIEdMT1NTQVJZLU1BUC5tZA0K4pSc4pSA4pSAIGRvY3MvYWRyLyAgICAgICAgICAgICAgICAgICAgICAgICAg4oaQIHN5c3RlbS13aWRlIGRlY2lzaW9ucw0K4pSU4pSA4pSAIHNyYy8NCiAgICDilJzilIDilIAgb3JkZXJpbmcvDQogICAg4pSCICAg4pSc4pSA4pSAIEdMT1NTQVJZLm1kDQogICAg4pSCICAg4pSU4pSA4pSAIGRvY3MvYWRyLyAgICAgICAgICAgICAgICAgIOKGkCBjb250ZXh0LXNwZWNpZmljIGRlY2lzaW9ucw0KICAgIOKUlOKUgOKUgCBiaWxsaW5nLw0KICAgICAgICDilJzilIDilIAgR0xPU1NBUlkubWQNCiAgICAgICAg4pSU4pSA4pSAIGRvY3MvYWRyLw0KYGBgDQoNCiMjIOS9v+eUqCBnbG9zc2FyeSDnmoTor43msYcNCg0K5b2T5L2g55qE6L6T5Ye65ZG95ZCN5p+Q5LiqIGRvbWFpbiBjb25jZXB0IOaXtu+8iGlzc3VlIHRpdGxl44CBcmVmYWN0b3IgcHJvcG9zYWzjgIFoeXBvdGhlc2lz44CBdGVzdCBuYW1l77yJ77yM5L2/55SoIGBHTE9TU0FSWS5tZGAg5Lit5a6a5LmJ55qEIHRlcm3jgILkuI3opoHmvILnp7vliLAgZ2xvc3Nhcnkg5piO56Gu6YG/5YWN55qEIHN5bm9ueW1z44CCDQoNCuWmguaenOS9oOmcgOimgeeahOamguW/tei/mOS4jeWcqCBnbG9zc2FyeSDkuK3vvIzov5nmmK/kuIDkuKrkv6Hlj7fvvJropoHkuYjkvaDmraPlnKjlj5HmmI7pobnnm67msqHmnInkvb/nlKjnmoTor63oqIDvvIjph43mlrDogIPomZHvvInvvIzopoHkuYjnoa7lrp7lrZjlnKjnvLrlj6PvvIjkuLogYC9kb21haW4tbW9kZWxpbmdgIOiusOW9le+8ieOAgg0KDQojIyDmoIforrAgQURSIOWGsueqgQ0KDQrlpoLmnpzkvaDnmoTovpPlh7rkuI7njrDmnIkgQURSIOefm+ebvu+8jOaYjuehruaMh+WHuu+8jOiAjOS4jeaYr+mdmem7mOimhueblu+8mg0KDQo+IF9Db250cmFkaWN0cyBBRFItMDAwNyAoZXZlbnQtc291cmNlZCBvcmRlcnMpLCBidXQgd29ydGggcmVvcGVuaW5nIGJlY2F1c2XigKZfDQo=
+# 领域文档
+
+Engineering skills 探索 codebase 时，应如何消费这个 repo 的 domain documentation。
+
+## 探索前先读取这些
+
+- repo 根目录的 **`GLOSSARY.md`**，或
+- repo 根目录的 **`GLOSSARY-MAP.md`**（如果存在）：它指向每个 context 的一个 `GLOSSARY.md`。读取与当前话题相关的每个文件。
+- **`docs/adr/`**：读取与你即将处理区域相关的 ADRs。在 multi-context repos 中，也检查 `src/<context>/docs/adr/` 中的 context-scoped decisions。
+
+如果这些文件不存在，**静默继续**。不要标记缺失；不要提前建议创建。`/domain-modeling` skill（经由 `/grill-with-docs` 和 `/improve-codebase-architecture` 调用）会在 terms 或 decisions 实际被解决时懒创建它们。
+
+## 文件结构
+
+Single-context repo（大多数 repos）：
+
+```
+/
+├── GLOSSARY.md
+├── docs/adr/
+│   ├── 0001-event-sourced-orders.md
+│   └── 0002-postgres-for-write-model.md
+└── src/
+```
+
+Multi-context repo（根目录存在 `GLOSSARY-MAP.md`）：
+
+```
+/
+├── GLOSSARY-MAP.md
+├── docs/adr/                          ← system-wide decisions
+└── src/
+    ├── ordering/
+    │   ├── GLOSSARY.md
+    │   └── docs/adr/                  ← context-specific decisions
+    └── billing/
+        ├── GLOSSARY.md
+        └── docs/adr/
+```
+
+## 使用 glossary 的词汇
+
+当你的输出命名某个 domain concept 时（issue title、refactor proposal、hypothesis、test name），使用 `GLOSSARY.md` 中定义的 term。不要漂移到 glossary 明确避免的 synonyms。
+
+如果你需要的概念还不在 glossary 中，这是一个信号：要么你正在发明项目没有使用的语言（重新考虑），要么确实存在缺口（为 `/domain-modeling` 记录）。
+
+## 标记 ADR 冲突
+
+如果你的输出与现有 ADR 矛盾，明确指出，而不是静默覆盖：
+
+> _Contradicts ADR-0007 (event-sourced orders), but worth reopening because…_

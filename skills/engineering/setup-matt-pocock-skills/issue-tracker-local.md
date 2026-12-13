@@ -1,1 +1,30 @@
-IyBJc3N1ZSB0cmFja2Vy77ya5pys5ZywIE1hcmtkb3duDQoNCui/meS4qiByZXBvIOeahCBpc3N1ZXMg5ZKMIHNwZWNzIOS9nOS4uiBtYXJrZG93biDmlofku7blrZjmlL7lnKggYC5zY3JhdGNoL2Ag5Lit44CCDQoNCiMjIOe6puWumg0KDQotIOavj+S4qiBmZWF0dXJlIOS4gOS4quebruW9le+8mmAuc2NyYXRjaC88ZmVhdHVyZS1zbHVnPi9gDQotIFNwZWMg5pivIGAuc2NyYXRjaC88ZmVhdHVyZS1zbHVnPi9zcGVjLm1kYA0KLSDmr4/pobnlrp7njrDku7vliqHlr7nlupTkuIDkuKogaXNzdWUg5paH5Lu277yM6Lev5b6E5Li6IGAuc2NyYXRjaC88ZmVhdHVyZS1zbHVnPi9pc3N1ZXMvPE5OPi08c2x1Zz4ubWRg77yM5LuOIGAwMWAg5byA5aeL57yW5Y+377yb57ud5LiN5oqK5aSa6aG55Lu75Yqh5ZCI5bm25Yiw5LiA5Liq5paH5Lu2DQotIFRyaWFnZSBzdGF0ZSDorrDlvZXkuLrmr4/kuKogaXNzdWUgZmlsZSDpobbpg6jpmYTov5HnmoQgYFN0YXR1czpgIOihjO+8iHJvbGUg5a2X56ym5Liy6KeBIGB0cmlhZ2UtbGFiZWxzLm1kYO+8iQ0KLSBDb21tZW50cyDlkowgY29udmVyc2F0aW9uIGhpc3Rvcnkg6L+95Yqg5Yiw5paH5Lu25bqV6YOo55qEIGAjIyBDb21tZW50c2AgaGVhZGluZyDkuIsNCg0KIyMg5b2TIHNraWxsIOivtCAicHVibGlzaCB0byB0aGUgaXNzdWUgdHJhY2tlciIg5pe2DQoNCuWcqCBgLnNjcmF0Y2gvPGZlYXR1cmUtc2x1Zz4vYCDkuIvliJvlu7rmlrDmlofku7bvvIjlv4XopoHml7bliJvlu7rnm67lvZXvvInjgIINCg0KIyMg5b2TIHNraWxsIOivtCAiZmV0Y2ggdGhlIHJlbGV2YW50IHRpY2tldCIg5pe2DQoNCuivu+WPluW8leeUqOi3r+W+hOWkhOeahOaWh+S7tuOAgueUqOaIt+mAmuW4uOS8muebtOaOpeS8oOWFpei3r+W+hOaIliBpc3N1ZSBudW1iZXLjgIINCg0KIyMgV2F5ZmluZGluZyDmk43kvZwNCg0K5L6bIGAvd2F5ZmluZGVyYCDkvb/nlKjjgIIqKm1hcCoqIOaYr+S4gOS4quaWh+S7tu+8jOavj+S4qiB0aWNrZXQg5a+55bqU5LiA5LiqICoqY2hpbGQqKiDmlofku7bjgIINCg0KLSAqKk1hcCoqOiBgLnNjcmF0Y2gvPGVmZm9ydD4vbWFwLm1kYO+8iE5vdGVzIC8gRGVjaXNpb25zLXNvLWZhciAvIEZvZyBib2R577yJ44CCDQotICoqQ2hpbGQgdGlja2V0Kio6IGAuc2NyYXRjaC88ZWZmb3J0Pi9pc3N1ZXMvTk4tPHNsdWc+Lm1kYO+8jOS7jiBgMDFgIOW8gOWni+e8luWPt++8jGJvZHkg5Lit5piv6Zeu6aKY44CCYFR5cGU6YCDooYzorrDlvZUgdGlja2V0IOexu+Wei++8iGByZXNlYXJjaGAvYHByb3RvdHlwZWAvYGdyaWxsaW5nYC9gdGFza2DvvInvvJtgU3RhdHVzOmAg6KGM6K6w5b2VIGBjbGFpbWVkYC9gcmVzb2x2ZWRg44CCDQotICoqQmxvY2tpbmcqKjog6aG26YOo6ZmE6L+R55qEIGBCbG9ja2VkIGJ5OiBOTiwgTk5gIOihjOOAguW9k+Wug+WIl+WHuueahOavj+S4quaWh+S7tumDveaYryBgcmVzb2x2ZWRgIOaXtu+8jHRpY2tldCDljbPkuLogdW5ibG9ja2Vk44CCDQotICoqRnJvbnRpZXIqKjog5omr5o+PIGAuc2NyYXRjaC88ZWZmb3J0Pi9pc3N1ZXMvYCDkuK0gb3BlbuOAgXVuYmxvY2tlZCDkuJQgdW5jbGFpbWVkIOeahOaWh+S7tu+8m+aMiee8luWPt+esrOS4gOS4quiDnOWHuuOAgg0KLSAqKkNsYWltKio6IOWcqOS7u+S9leW3peS9nOW8gOWni+WJjeiuvue9riBgU3RhdHVzOiBjbGFpbWVkYCDlubbkv53lrZjjgIINCi0gKipSZXNvbHZlKio6IOaKiuetlOahiOi/veWKoOWIsCBgIyMgQW5zd2VyYCBoZWFkaW5nIOS4i++8jOiuvue9riBgU3RhdHVzOiByZXNvbHZlZGDvvIznhLblkI7lkJEgYG1hcC5tZGAg5LitIG1hcCDnmoQgRGVjaXNpb25zLXNvLWZhciDov73liqAgY29udGV4dCBwb2ludGVy77yIZ2lzdCArIGxpbmvvvInjgIINCg==
+# Issue tracker：本地 Markdown
+
+这个 repo 的 issues 和 specs 作为 markdown 文件存放在 `.scratch/` 中。
+
+## 约定
+
+- 每个 feature 一个目录：`.scratch/<feature-slug>/`
+- Spec 是 `.scratch/<feature-slug>/spec.md`
+- 每项实现任务对应一个 issue 文件，路径为 `.scratch/<feature-slug>/issues/<NN>-<slug>.md`，从 `01` 开始编号；绝不把多项任务合并到一个文件
+- Triage state 记录为每个 issue file 顶部附近的 `Status:` 行（role 字符串见 `triage-labels.md`）
+- Comments 和 conversation history 追加到文件底部的 `## Comments` heading 下
+
+## 当 skill 说 "publish to the issue tracker" 时
+
+在 `.scratch/<feature-slug>/` 下创建新文件（必要时创建目录）。
+
+## 当 skill 说 "fetch the relevant ticket" 时
+
+读取引用路径处的文件。用户通常会直接传入路径或 issue number。
+
+## Wayfinding 操作
+
+供 `/wayfinder` 使用。**map** 是一个文件，每个 ticket 对应一个 **child** 文件。
+
+- **Map**: `.scratch/<effort>/map.md`（Notes / Decisions-so-far / Fog body）。
+- **Child ticket**: `.scratch/<effort>/issues/NN-<slug>.md`，从 `01` 开始编号，body 中是问题。`Type:` 行记录 ticket 类型（`research`/`prototype`/`grilling`/`task`）；`Status:` 行记录 `claimed`/`resolved`。
+- **Blocking**: 顶部附近的 `Blocked by: NN, NN` 行。当它列出的每个文件都是 `resolved` 时，ticket 即为 unblocked。
+- **Frontier**: 扫描 `.scratch/<effort>/issues/` 中 open、unblocked 且 unclaimed 的文件；按编号第一个胜出。
+- **Claim**: 在任何工作开始前设置 `Status: claimed` 并保存。
+- **Resolve**: 把答案追加到 `## Answer` heading 下，设置 `Status: resolved`，然后向 `map.md` 中 map 的 Decisions-so-far 追加 context pointer（gist + link）。

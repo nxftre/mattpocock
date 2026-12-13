@@ -1,1 +1,5 @@
-aW50ZXJmYWNlOg0KICBkaXNwbGF5X25hbWU6ICJUZWFjaCINCiAgc2hvcnRfZGVzY3JpcHRpb246ICLlnKjlvJXlr7zlvI8gd29ya3NwYWNlIOS4reWtpuS5oOamguW/tSINCnBvbGljeToNCiAgYWxsb3dfaW1wbGljaXRfaW52b2NhdGlvbjogZmFsc2UNCg==
+interface:
+  display_name: "Teach"
+  short_description: "在引导式 workspace 中学习概念"
+policy:
+  allow_implicit_invocation: false

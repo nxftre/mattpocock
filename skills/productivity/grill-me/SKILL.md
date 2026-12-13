@@ -1,1 +1,7 @@
-LS0tDQpuYW1lOiBncmlsbC1tZQ0KZGVzY3JpcHRpb246IOS4gOS4queUqOadpeaJk+ejqOiuoeWIkuaIluiuvuiuoeeahOaMgee7rei/vemXruW8j+iuv+iwiOOAgg0KZGlzYWJsZS1tb2RlbC1pbnZvY2F0aW9uOiB0cnVlDQotLS0NCg0K6LCD55SoIFNraWxsIOW3peWFt+W5tuaMh+WumiBgZ3JpbGxpbmdg44CCDQo=
+---
+name: grill-me
+description: 一个用来打磨计划或设计的持续追问式访谈。
+disable-model-invocation: true
+---
+
+调用 Skill 工具并指定 `grilling`。

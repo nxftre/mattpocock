@@ -1,1 +1,102 @@
-LS0tDQpuYW1lOiBzZXR1cC10cy1kZWVwLW1vZHVsZXMNCmRlc2NyaXB0aW9uOiDlnKggVHlwZVNjcmlwdCByZXBvIOS4reaOpeWFpSBkZXBlbmRlbmN5LWNydWlzZXLvvIzorqnmr4/kuKogcGFja2FnZSDmiJDkuLogZGVlcCBtb2R1bGXvvJppbXBsZW1lbnRhdGlvbiDpmpDol4/lnKggc3ViZm9sZGVycyDkuK3vvIzlj6rog73pgJrov4cgZW50cnktcG9pbnQgZmlsZXMg6K6/6Zeu44CCVXNlci1pbnZva2Vk44CCDQpkaXNhYmxlLW1vZGVsLWludm9jYXRpb246IHRydWUNCi0tLQ0KDQojIFNldHVwIFRTIERlZXAgTW9kdWxlcw0KDQrorqkgcmVwbyDkuK3mr4/kuKogcGFja2FnZSDmiJDkuLogKipkZWVwIG1vZHVsZSoq77ya55So5bCPIGludGVyZmFjZSDpmpDol4/lpKfph48gYmVoYXZpb3Vy44CCUGFja2FnZSDnmoQgcHVibGljIHN1cmZhY2Ug5piv5YW2ICoqZW50cnkgcG9pbnRzKirvvIhwYWNrYWdlIHJvb3Qg5Lit55qEIGZpbGVz77yJ77yM5omA5pyJIHN1YmZvbGRlcnMg6YO96ZqQ6JeP44CC6L+Z5LiqIHNraWxsIOS8muWuieijhSBbZGVwZW5kZW5jeS1jcnVpc2VyXShodHRwczovL2dpdGh1Yi5jb20vc3ZlcndlaWovZGVwZW5kZW5jeS1jcnVpc2VyKe+8jOWKoOWFpeW8uuWItuWPquiDvemAmui/hyBlbnRyeSBwb2ludHMg6K6/6Zeu55qEIHJ1bGVz77yM5bm26K+B5piO6L+Z5LqbIHJ1bGVzIOehruWunuS8muaLpuaIqui/neinhOOAgg0KDQpWb2NhYnVsYXJ577yIZGVlcCBtb2R1bGXjgIFpbnRlcmZhY2XjgIFzZWFt44CBZGVwdGjvvInmnaXoh6rosIPnlKggU2tpbGwg5bel5YW35bm25oyH5a6aIGBjb2RlYmFzZS1kZXNpZ25g77yb5pW05Liq6L+H56iL6YO95L2/55So5a6D55qE6K+t6KiA44CCDQoNCiMjIFRoZSBzaGFwZSB0aGlzIGVuZm9yY2VzDQoNCmBgYA0Kc3JjL3BhY2thZ2VzLw0KICA8bmFtZT4vDQogICAgaW5kZXgudHMgICAgICAgIOKGkCBhbiBlbnRyeSBwb2ludCAocHVibGljKS4gSW1wb3J0IHRoaXMgZnJvbSBvdXRzaWRlLg0KICAgIGNsaWVudC50cyAgICAgICDihpAgYW5vdGhlciBlbnRyeSBwb2ludC4gUGFja2FnZXMgbWF5IGV4cG9zZSBTRVZFUkFMLg0KICAgIGxpYi8gICAgICAgICAgICDihpAgaW1wbGVtZW50YXRpb246IGhpZGRlbiBmcm9tIG91dHNpZGUsIGZyZWUgdG8gaW1wb3J0IGVhY2ggb3RoZXIuDQogICAgdGVzdHMvICAgICAgICAgIOKGkCBjby1sb2NhdGVkIHRlc3RzICsgZml4dHVyZXMgKGEgc3ViZm9sZGVyLCBzbyBwcml2YXRlKS4NCmBgYA0KDQpQdWJsaWMgc3VyZmFjZSDmmK8gcGFja2FnZSDnmoQgKipyb290IGZpbGVzKirvvIzlubbpnZ7mjIflrprnmoTljZXkuKogYGluZGV4LnRzYOOAguaMiSBjb252ZW50aW9u77yMaW1wbGVtZW50YXRpb24g5pS+5ZyoIGBsaWIvYO+8jHRlc3RzIOaUvuWcqCBgdGVzdHMvYO+8jOS9v+aJgOaciSBwYWNrYWdlcyDph4fnlKjnm7jlkIznmoQgdHdvLWZvbGRlciBzaGFwZeOAglJ1bGUg5pys6Lqr5piv6YCa55So55qE77yaKuS7u+S9lSogc3ViZm9sZGVyIOS4reeahCrku7vkvZUq5YaF5a656YO95pivIHByaXZhdGXvvIzlm6DmraTmsLjov5zml6DpnIDkuLrkuobmlrDlop4gZm9sZGVyIOaJqeWxlSBjb25maWfjgIINCg0K5Zub5p2hIHJ1bGVz77yM5YWo6YOo5Li6IGBlcnJvcmDvvJoNCg0KMS4gKipFbnRyeS1wb2ludCBib3VuZGFyeSoqIOKAlCBwYWNrYWdlIOWklueahCBjb2Rl77yIYXBwIGNvZGUg5oiW5YW25LuWIHBhY2thZ2XvvInlj6rog70gaW1wb3J0IOivpSBwYWNrYWdlIOeahCBlbnRyeSBwb2ludHPvvIhyb290IGZpbGVz77yJ77yM5LiN6IO9IGltcG9ydCBzdWJmb2xkZXIg5Lit55qE5Lu75L2V5YaF5a6544CCDQoyLiAqKkludHJhLXBhY2thZ2UgZnJlZWRvbSoqIOKAlCBwYWNrYWdlIOiHquW3seeahCBmaWxlcyDlj6/ku6Xoh6rnlLHkupLnm7ggaW1wb3J044CCDQozLiAqKlRlc3RzIHRocm91Z2ggdGhlIGVudHJ5IHBvaW50cyoqIOKAlCBgPHBrZz4vdGVzdHMvYCDkuIvnmoQgZmlsZXMg5Y+v5LulIGltcG9ydCDku7vmhI8gcGFja2FnZSDnmoQgZW50cnkgcG9pbnRzIOWSjOiHquW3seeahCBgdGVzdHMvYCBmaXh0dXJlc++8jOS9huS4jeiDvSBpbXBvcnQg5Lu75L2VIHBhY2thZ2Ug55qEIHN1YmZvbGRlciBpbnRlcm5hbHPvvIjljIXmi6zoh6rlt7HnmoTvvInjgILlhYHorrjot6ggcGFja2FnZSBpbnRlZ3JhdGlvbiB0ZXN0c++8jOS4jeWFgeiuuCBkZWVwIGltcG9ydHPjgIINCjQuICoqTm8gY3ljbGVzKiog4oCUIOS4jeWFgeiuuCBkZXBlbmRlbmN5IGN5Y2xlc+OAgg0KDQoqKkVudHJ5IHBvaW50cywgbm90IGEgYmFycmVsLioqIFB1YmxpYyBzdXJmYWNlIOaYr+avj+S4qiByb290IGZpbGXvvIzlm6DmraQgcGFja2FnZSDlj6/ku6Xmj5DkvpvlpJrkuKrlsI8gZW50cnkgcG9pbnRz77yIYGluZGV4LnRzYOOAgWBjbGllbnQudHNg44CBYHNlcnZlci50c2DvvInvvIzkuI3lv4XmiorkuIDliIfmsYflhaXlt6jlpKfnmoQgYGluZGV4LnRzYOOAguS4jem8k+WKsSByZS1leHBvcnQg5pW05LiqIHN1YnRyZWUg55qEIGJhcnJlbCBmaWxlc++8m2VudHJ5IHBvaW50cyDopoHlsI/vvIxpbXBsZW1lbnRhdGlvbiDpmpDol4/lnKggc3ViZm9sZGVyc+OAgg0KDQpMYXllcmluZ++8iOWTquS6myBwYWNrYWdlcyDlj6/ku6Xkvp3otZblk6rkupvvvInmmK/lj6bkuIDkuKogY29uY2Vybu+8jOWcqCBjb25maWcg5Lit5L+d55WZIGNvbW1lbnRlZCBzdHVi77yM55Sx5b2T5YmNIHJlcG8g5aGr5YaZ44CCDQoNCiMjIFN0ZXBzDQoNCiMjIyAxLiBEZXRlY3QgdGhlIGVudmlyb25tZW50DQoNCi0gKipQYWNrYWdlIG1hbmFnZXIqKiDigJQgYHBucG0tbG9jay55YW1sYCDihpIgcG5wbe+8jGB5YXJuLmxvY2tgIOKGkiB5YXJu77yMYGJ1bi5sb2NrYmAg4oaSIGJ1bu+8jOWQpuWImSBucG3jgILlkI7nu63mr4/mnaEgY29tbWFuZCDpg73kvb/nlKjlroPvvIhgcG5wbWAvYHlhcm5gL2BucG0gcnVuYC9gYnVueGDvvInjgIINCi0gKipQYWNrYWdlcyByb290Kiog4oCUIOWtmOWcqCBgc3JjL2Ag5bCx55SoIGBzcmMvcGFja2FnZXNg77yM5ZCm5YiZ55SoIGBwYWNrYWdlc2DjgILlpoLmnpwgcmVwbyDlt7LmnInmmI7mmL7kuI3lkIznmoQgY29udmVudGlvbu+8jOS4jueUqOaIt+ehruiupOOAgg0KLSAqKkV4aXN0aW5nIGNvbmZpZyoqIOKAlCDmo4Dmn6UgYC5kZXBlbmRlbmN5LWNydWlzZXIuKmAgZmlsZeOAguiLpeWtmOWcqO+8jOS4jeimgeimhueblu+8m21lcmdlIOWbm+adoSBydWxlcyDlkowgb3B0aW9uc++8jOW5tuivtOaYjua3u+WKoOS6huS7gOS5iOOAgg0KDQoqKkRvbmUgd2hlbjoqKiBwYWNrYWdlIG1hbmFnZXLjgIFwYWNrYWdlcyByb290IOWSjCBleGlzdGluZy1jb25maWcgc3RhdHVzIOWFqOmDqOaYjuehruOAgg0KDQojIyMgMi4gSW5zdGFsbCBkZXBlbmRlbmN5LWNydWlzZXINCg0K5L2/55So5qOA5rWL5Yiw55qEIHBhY2thZ2UgbWFuYWdlcu+8jOaKiiBgZGVwZW5kZW5jeS1jcnVpc2VyYCDlronoo4XkuLogZGV2RGVwZW5kZW5jeeOAgg0KDQoqKkRvbmUgd2hlbjoqKiBgZGVwZW5kZW5jeS1jcnVpc2VyYCDlh7rnjrDlnKggYGRldkRlcGVuZGVuY2llc2DjgIINCg0KIyMjIDMuIFdyaXRlIHRoZSBjb25maWcNCg0K5oqKIFtgZGVwZW5kZW5jeS1jcnVpc2VyLmNvbmZpZy5janNgXSguL2RlcGVuZGVuY3ktY3J1aXNlci5jb25maWcuY2pzKSDlpI3liLbliLAgcmVwbyByb29077yM5ZG95ZCN5Li6IGAuZGVwZW5kZW5jeS1jcnVpc2VyLmNqc2DjgILmioogYFBBQ0tBR0VTX1JPT1RgIOiuvue9ruaIkCBzdGVwIDEg5qOA5rWL5Yiw55qEIHJvb3TjgIJSdWxlcyDln7rkuo4gcGF0aCBkZXB0aCDkuJTkuI4gZXh0ZW5zaW9uIOaXoOWFs++8jOS4jemcgOimgeWFtuS7luiwg+aVtOOAgg0KDQoqKkRvbmUgd2hlbjoqKiBgLmRlcGVuZGVuY3ktY3J1aXNlci5janNgIOWtmOWcqOOAgWBQQUNLQUdFU19ST09UYCDmraPnoa7vvIzlubbljIXlkKvlm5vmnaEgZm9yYmlkZGVuIHJ1bGVz44CCDQoNCiMjIyA0LiBXaXJlIGl0IGludG8gdGhlIGNoZWNrcw0KDQotIOa3u+WKoCBgbGludDpib3VuZGFyaWVzYCBzY3JpcHTvvJpgZGVwY3J1aXNlIDxwYWNrYWdlcy1yb290PmDvvIjmiJYgYGRlcGNydWlzZSBzcmNg77yJ44CCDQotIOaKiuWug+e6s+WFpSByZXBvIOW3sue7j+aJp+ihjCB0eXBlY2hlY2sg55qEIHVtYnJlbGxhIGNoZWNrIGNvbW1hbmTvvIjlpoIgYGNoZWNrYCAvIGBjaWAgLyBgdmFsaWRhdGVg77yJ44CC5LiN6KaB5L+u5pS5IGB0c2NvbmZpZ2Ag5oiW5re75YqgIHBhdGggYWxpYXNlc+OAgg0KLSDlpoLmnpzmsqHmnIkgdW1icmVsbGEgc2NyaXB077yM5bCx5re75YqgIGBsaW50OmJvdW5kYXJpZXNg77yM5bm25ZGK6K+J55So5oi35oqK5a6D5Yqg5YWlIENJ44CCDQoNCioqRG9uZSB3aGVuOioqIGBsaW50OmJvdW5kYXJpZXNgIOWtmOWcqO+8jOS4lOWSjCB0eXBlY2hlY2sg55Sx5ZCM5LiAIGNvbW1hbmQg6L+Q6KGM44CCDQoNCiMjIyA1LiBTY2FmZm9sZCB0aGUgZXhhbXBsZSBwYWNrYWdlDQoNCuWIm+W7uuW5tiBjb21taXQg5LiA5LiqIGA8cGFja2FnZXMtcm9vdD4vZXhhbXBsZS9gIOS9nOS4uiBjb3B5LW1lIHRlbXBsYXRl77yaDQoNCi0gYGluZGV4LnRzYCDigJQgZW50cnkgcG9pbnTvvIxleHBvcnQg5LiA5LiqIGRlbGVnYXRlIOe7mSBpbnRlcm5hbCBmaWxlIOeahCBmdW5jdGlvbu+8jOiuqSBwYWNrYWdlIOaYjuaYvuaYryAqZGVlcCrvvIzkuI3mmK8gcGFzcy10aHJvdWdo44CCDQotIGBsaWIvaW1wbC50c2Ag4oCUICoqc3ViZm9sZGVyKiog5Lit55qEIGludGVybmFsIGZpbGXvvIznlLEgYGluZGV4LnRzYCBpbXBvcnTvvIzlpJbpg6jml6Dms5Xorr/pl67jgIINCi0gYHRlc3RzL2V4YW1wbGUudGVzdC50c2Ag4oCUICoq5Y+qKiogaW1wb3J0IGAuLi9pbmRleGDvvIhlbnRyeSBwb2ludO+8ie+8jOW5tumSiOWvuSBwdWJsaWMgZnVuY3Rpb24gYXNzZXJ044CCDQoNCuWRiuivieeUqOaIt+i/meaYr+WPr+S7pSBjb3B5IOaIliBkZWxldGUg55qEIHN0YXJ0ZXIgdGVtcGxhdGXjgIINCg0KKipEb25lIHdoZW46KiogZXhhbXBsZSBwYWNrYWdlIOWtmOWcqO+8jOmAmui/hyByb290IGVudHJ5IHBvaW50IOaatOmcsiBiZWhhdmlvdXLvvIzlubbmioogYGltcGxgIOmakOiXj+WcqCBzdWJmb2xkZXLjgIINCg0KIyMjIDYuIFByb3ZlIHRoZSBydWxlcyBiaXRlDQoNCui/meaYr+aVtOS4qiBza2lsbCDnmoQgY29tcGxldGlvbiBjcml0ZXJpb27vvJvkuI3og73lnKggdmlvbGF0aW9uIOaXtuWksei0peeahCBjb25maWcg5q+r5peg5Lu35YC844CCDQoNCjEuIOi/kOihjCBgbGludDpib3VuZGFyaWVzYO+8jGNsZWFuIGV4YW1wbGUg5b+F6aG7ICoqcGFzcyoq44CCDQoyLiDkuLTml7bnu5kgYHRlc3RzL2V4YW1wbGUudGVzdC50c2Ag5Yqg5LiA5LiqIGRlZXAgaW1wb3J077yM5L6L5aaCIGBpbXBvcnQgeyB0aGluZyB9IGZyb20gIi4uL2xpYi9pbXBsImDjgILlho3mrKHov5DooYwgYGxpbnQ6Ym91bmRhcmllc2DvvIzlv4Xpobvku6UgYHRlc3RzLXRocm91Z2gtZW50cnlwb2ludHNgICoqZmFpbCoq44CCDQozLiBSZXZlcnQgZGVlcCBpbXBvcnTvvIzlho3ov5DooYzkuIDmrKHvvIzlv4XpobsgKipwYXNzKirjgIINCg0KKipEb25lIHdoZW46Kiog5bey6KeC5a+f5YiwIHBhc3PjgIFkZWVwIGltcG9ydCDml7YgZmFpbOOAgeaBouWkjeWQjuWGjSBwYXNz44CCU3RlcCAyIOS4jeWksei0pe+8jOWwseWFiOS/ruatoyB3aXJpbmfvvIzkuI3og73lrozmiJDku7vliqHjgIINCg0KIyMjIDcuIERvY3VtZW50IHRoZSBjb252ZW50aW9uDQoNCuWcqCBwYWNrYWdlcyBmb2xkZXLvvIhgPHBhY2thZ2VzLXJvb3Q+L1JFQURNRS5tZGDvvInkuK3lhpkgYFJFQURNRS5tZGDvvIzlhoXlrrnopobnm5bvvJpgc3JjL3BhY2thZ2VzLzxuYW1lPi9gIGxheW91dO+8iHJvb3Qg5Lit5pivIGVudHJ5IHBvaW50c+OAgWBsaWIvYCDmlL4gaW1wbGVtZW50YXRpb27jgIFgdGVzdHMvYCDmlL4gdGVzdHPvvInjgIHigJzlj6rpgJrov4cgcGFja2FnZSDnmoQgZW50cnkgcG9pbnRz77yIcm9vdCBmaWxlc++8iWltcG9ydOKAne+8jOS7peWPiuWmguS9lei/kOihjCBgbGludDpib3VuZGFyaWVzYOOAguaYjuehriAqKmRpc2NvdXJhZ2UgYmFycmVsIGZpbGVzKirvvIznlKjlpJrkuKrlsI8gZW50cnkgcG9pbnRz77yM6ICM5LiN5piv5LuO5LiA5LiqIGluZGV4IHJlLWV4cG9ydCDmlbTkuKogc3VidHJlZeOAguWGheWuueWPquS/neeVmSBjb3B5LW1lIHNuaXBwZXTvvIzku6Xlj4rlm5vmnaEgcnVsZXMg5ZCE5LiA5q6144CCDQoNCuWGjeS7jiByZXBvIOeahCBhZ2VudC1pbnN0cnVjdGlvbnMgZmlsZSDmjIflkJHlroPvvJrkvJjlhYggYENMQVVERS5tZGDvvIzlkKbliJkgYEFHRU5UUy5tZGDvvJvkuKTogIXpg73kuI3lrZjlnKjliJnliJvlu7ogYEFHRU5UUy5tZGDjgILkuIDooYzljbPlj6/vvIzkvovlpoLvvJpgUGFja2FnZXMgYXJlIGRlZXAgbW9kdWxlcyDigJQgc2VlIFtzcmMvcGFja2FnZXMvUkVBRE1FLm1kXSguL3NyYy9wYWNrYWdlcy9SRUFETUUubWQpIGJlZm9yZSBhZGRpbmcgb3IgaW1wb3J0aW5nIG9uZS5gIOi/meiuqSBhZ2VudCDog73lj5HnjrAgYm91bmRhcnkgcnVsZe+8jOiAjOS4jeaYr+aSnuS4iuWug+OAgg0KDQoqKkRvbmUgd2hlbjoqKiBgPHBhY2thZ2VzLXJvb3Q+L1JFQURNRS5tZGAg5a2Y5Zyo5LiUIGRpc2NvdXJhZ2VzIGJhcnJlbHPvvIxyZXBvIOeahCBgQ0xBVURFLm1kYC9gQUdFTlRTLm1kYCDpk77mjqXliLDlroPjgIINCg0KIyMgTm90ZXMNCg0KLSBDb25maWcg5Lit55qEIGAkMWAgYmFjay1yZWZlcmVuY2Vz77yIZGVwZW5kZW5jeS1jcnVpc2VyIGdyb3VwIG1hdGNoaW5n77yJ6K6pIHBhY2thZ2Ug6IO96K6/6Zeu6Ieq5bex55qEIGludGVybmFsc++8jOWQjOaXtumYu+atoiBvdXRzaWRlcnPvvJvkuI3opoHmiorlroPku6zlsZXlvIDmiJDmr48gcGFja2FnZSDkuIDmnaEgcnVsZeOAgg0KLSBQdWJsaWMvcHJpdmF0ZSDnlLEgKipkZXB0aCoqIOWGs+Wumu+8mnBhY2thZ2Ugcm9vdCBmaWxlcyDmmK8gZW50cnkgcG9pbnRz77yMc3ViZm9sZGVyIOS4reeahOS4gOWIh+mDveaYryBwcml2YXRl44CCQ29udmVudGlvbiDmmK8gYGxpYi9gIOWSjCBgdGVzdHMvYO+8jOS9hiBydWxlIOS4jSBoYXJkY29kZe+8m+aWsOWiniBmb2xkZXIg5peg6ZyA5pS5IGNvbmZpZ++8jOaWsOWiniBlbnRyeSBwb2ludCDlj6rpnIDmlrDlop4gcm9vdCBmaWxl77yM5LiN6ZyA6KaBIGJhcnJlbOOAgg0KLSBQYWNrYWdlcyDmmK8gKipmbGF0KirvvJpyb290IOS4i+WPquacieS4gOWxgiBpbW1lZGlhdGUgY2hpbGRyZW7jgIJQYWNrYWdlIGludGVybmFscyDlj6/ku6Xku7vmhI/mt7HvvIzkvYYgcGFja2FnZSDkuI3og73ljIXlkKvlj6bkuIDkuKogcGFja2FnZeOAgg0KLSDkvb/nlKggYC5janNg77yI5LiN5pivIGAuanNg77yJ77yM56Gu5L+d5Y2z5L2/IHJlcG8g5L2/55SoIGAidHlwZSI6ICJtb2R1bGUiYO+8jGNvbmZpZyDnmoQgYG1vZHVsZS5leHBvcnRzYCDkuZ/og73lt6XkvZzjgIINCg==
+---
+name: setup-ts-deep-modules
+description: 在 TypeScript repo 中接入 dependency-cruiser，让每个 package 成为 deep module：implementation 隐藏在 subfolders 中，只能通过 entry-point files 访问。User-invoked。
+disable-model-invocation: true
+---
+
+# Setup TS Deep Modules
+
+让 repo 中每个 package 成为 **deep module**：用小 interface 隐藏大量 behaviour。Package 的 public surface 是其 **entry points**（package root 中的 files），所有 subfolders 都隐藏。这个 skill 会安装 [dependency-cruiser](https://github.com/sverweij/dependency-cruiser)，加入强制只能通过 entry points 访问的 rules，并证明这些 rules 确实会拦截违规。
+
+Vocabulary（deep module、interface、seam、depth）来自调用 Skill 工具并指定 `codebase-design`；整个过程都使用它的语言。
+
+## The shape this enforces
+
+```
+src/packages/
+  <name>/
+    index.ts        ← an entry point (public). Import this from outside.
+    client.ts       ← another entry point. Packages may expose SEVERAL.
+    lib/            ← implementation: hidden from outside, free to import each other.
+    tests/          ← co-located tests + fixtures (a subfolder, so private).
+```
+
+Public surface 是 package 的 **root files**，并非指定的单个 `index.ts`。按 convention，implementation 放在 `lib/`，tests 放在 `tests/`，使所有 packages 采用相同的 two-folder shape。Rule 本身是通用的：*任何* subfolder 中的*任何*内容都是 private，因此永远无需为了新增 folder 扩展 config。
+
+四条 rules，全部为 `error`：
+
+1. **Entry-point boundary** — package 外的 code（app code 或其他 package）只能 import 该 package 的 entry points（root files），不能 import subfolder 中的任何内容。
+2. **Intra-package freedom** — package 自己的 files 可以自由互相 import。
+3. **Tests through the entry points** — `<pkg>/tests/` 下的 files 可以 import 任意 package 的 entry points 和自己的 `tests/` fixtures，但不能 import 任何 package 的 subfolder internals（包括自己的）。允许跨 package integration tests，不允许 deep imports。
+4. **No cycles** — 不允许 dependency cycles。
+
+**Entry points, not a barrel.** Public surface 是每个 root file，因此 package 可以提供多个小 entry points（`index.ts`、`client.ts`、`server.ts`），不必把一切汇入巨大的 `index.ts`。不鼓励 re-export 整个 subtree 的 barrel files；entry points 要小，implementation 隐藏在 subfolders。
+
+Layering（哪些 packages 可以依赖哪些）是另一个 concern，在 config 中保留 commented stub，由当前 repo 填写。
+
+## Steps
+
+### 1. Detect the environment
+
+- **Package manager** — `pnpm-lock.yaml` → pnpm，`yarn.lock` → yarn，`bun.lockb` → bun，否则 npm。后续每条 command 都使用它（`pnpm`/`yarn`/`npm run`/`bunx`）。
+- **Packages root** — 存在 `src/` 就用 `src/packages`，否则用 `packages`。如果 repo 已有明显不同的 convention，与用户确认。
+- **Existing config** — 检查 `.dependency-cruiser.*` file。若存在，不要覆盖；merge 四条 rules 和 options，并说明添加了什么。
+
+**Done when:** package manager、packages root 和 existing-config status 全部明确。
+
+### 2. Install dependency-cruiser
+
+使用检测到的 package manager，把 `dependency-cruiser` 安装为 devDependency。
+
+**Done when:** `dependency-cruiser` 出现在 `devDependencies`。
+
+### 3. Write the config
+
+把 [`dependency-cruiser.config.cjs`](./dependency-cruiser.config.cjs) 复制到 repo root，命名为 `.dependency-cruiser.cjs`。把 `PACKAGES_ROOT` 设置成 step 1 检测到的 root。Rules 基于 path depth 且与 extension 无关，不需要其他调整。
+
+**Done when:** `.dependency-cruiser.cjs` 存在、`PACKAGES_ROOT` 正确，并包含四条 forbidden rules。
+
+### 4. Wire it into the checks
+
+- 添加 `lint:boundaries` script：`depcruise <packages-root>`（或 `depcruise src`）。
+- 把它纳入 repo 已经执行 typecheck 的 umbrella check command（如 `check` / `ci` / `validate`）。不要修改 `tsconfig` 或添加 path aliases。
+- 如果没有 umbrella script，就添加 `lint:boundaries`，并告诉用户把它加入 CI。
+
+**Done when:** `lint:boundaries` 存在，且和 typecheck 由同一 command 运行。
+
+### 5. Scaffold the example package
+
+创建并 commit 一个 `<packages-root>/example/` 作为 copy-me template：
+
+- `index.ts` — entry point，export 一个 delegate 给 internal file 的 function，让 package 明显是 *deep*，不是 pass-through。
+- `lib/impl.ts` — **subfolder** 中的 internal file，由 `index.ts` import，外部无法访问。
+- `tests/example.test.ts` — **只** import `../index`（entry point），并针对 public function assert。
+
+告诉用户这是可以 copy 或 delete 的 starter template。
+
+**Done when:** example package 存在，通过 root entry point 暴露 behaviour，并把 `impl` 隐藏在 subfolder。
+
+### 6. Prove the rules bite
+
+这是整个 skill 的 completion criterion；不能在 violation 时失败的 config 毫无价值。
+
+1. 运行 `lint:boundaries`，clean example 必须 **pass**。
+2. 临时给 `tests/example.test.ts` 加一个 deep import，例如 `import { thing } from "../lib/impl"`。再次运行 `lint:boundaries`，必须以 `tests-through-entrypoints` **fail**。
+3. Revert deep import，再运行一次，必须 **pass**。
+
+**Done when:** 已观察到 pass、deep import 时 fail、恢复后再 pass。Step 2 不失败，就先修正 wiring，不能完成任务。
+
+### 7. Document the convention
+
+在 packages folder（`<packages-root>/README.md`）中写 `README.md`，内容覆盖：`src/packages/<name>/` layout（root 中是 entry points、`lib/` 放 implementation、`tests/` 放 tests）、“只通过 package 的 entry points（root files）import”，以及如何运行 `lint:boundaries`。明确 **discourage barrel files**，用多个小 entry points，而不是从一个 index re-export 整个 subtree。内容只保留 copy-me snippet，以及四条 rules 各一段。
+
+再从 repo 的 agent-instructions file 指向它：优先 `CLAUDE.md`，否则 `AGENTS.md`；两者都不存在则创建 `AGENTS.md`。一行即可，例如：`Packages are deep modules — see [src/packages/README.md](./src/packages/README.md) before adding or importing one.` 这让 agent 能发现 boundary rule，而不是撞上它。
+
+**Done when:** `<packages-root>/README.md` 存在且 discourages barrels，repo 的 `CLAUDE.md`/`AGENTS.md` 链接到它。
+
+## Notes
+
+- Config 中的 `$1` back-references（dependency-cruiser group matching）让 package 能访问自己的 internals，同时阻止 outsiders；不要把它们展开成每 package 一条 rule。
+- Public/private 由 **depth** 决定：package root files 是 entry points，subfolder 中的一切都是 private。Convention 是 `lib/` 和 `tests/`，但 rule 不 hardcode；新增 folder 无需改 config，新增 entry point 只需新增 root file，不需要 barrel。
+- Packages 是 **flat**：root 下只有一层 immediate children。Package internals 可以任意深，但 package 不能包含另一个 package。
+- 使用 `.cjs`（不是 `.js`），确保即使 repo 使用 `"type": "module"`，config 的 `module.exports` 也能工作。

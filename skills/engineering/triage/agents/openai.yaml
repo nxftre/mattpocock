@@ -1,1 +1,5 @@
-aW50ZXJmYWNlOg0KICBkaXNwbGF5X25hbWU6ICJUcmlhZ2UiDQogIHNob3J0X2Rlc2NyaXB0aW9uOiAi5oyJIHRyaWFnZSByb2xlcyDmjqjov5sgaXNzdWVzIg0KcG9saWN5Og0KICBhbGxvd19pbXBsaWNpdF9pbnZvY2F0aW9uOiBmYWxzZQ0K
+interface:
+  display_name: "Triage"
+  short_description: "按 triage roles 推进 issues"
+policy:
+  allow_implicit_invocation: false

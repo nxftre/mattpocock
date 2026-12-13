@@ -1,1 +1,77 @@
-IyDlpb3mtYvor5XkuI7lnY/mtYvor5UNCg0KIyMg5aW95rWL6K+VDQoNCioqSW50ZWdyYXRpb24tc3R5bGUqKu+8mumAmui/h+ecn+WuniBpbnRlcmZhY2VzIOa1i+ivle+8jOiAjOS4jeaYryBtb2NrIGludGVybmFsIHBhcnRz44CCDQoNCmBgYHR5cGVzY3JpcHQNCi8vIEdPT0Q6IFRlc3RzIG9ic2VydmFibGUgYmVoYXZpb3INCnRlc3QoInVzZXIgY2FuIGNoZWNrb3V0IHdpdGggdmFsaWQgY2FydCIsIGFzeW5jICgpID0+IHsNCiAgY29uc3QgY2FydCA9IGNyZWF0ZUNhcnQoKTsNCiAgY2FydC5hZGQocHJvZHVjdCk7DQogIGNvbnN0IHJlc3VsdCA9IGF3YWl0IGNoZWNrb3V0KGNhcnQsIHBheW1lbnRNZXRob2QpOw0KICBleHBlY3QocmVzdWx0LnN0YXR1cykudG9CZSgiY29uZmlybWVkIik7DQp9KTsNCmBgYA0KDQpDaGFyYWN0ZXJpc3RpY3PvvJoNCg0KLSDmtYvor5UgdXNlcnMvY2FsbGVycyDlhbPlv4PnmoQgYmVoYXZpb3INCi0g5Y+q5L2/55SoIHB1YmxpYyBBUEkNCi0g6IO95om/5Y+XIGludGVybmFsIHJlZmFjdG9ycw0KLSDmj4/ov7AgV0hBVO+8jOiAjOS4jeaYryBIT1cNCi0g5q+P5LiqIHRlc3Qg5LiA5LiqIGxvZ2ljYWwgYXNzZXJ0aW9uDQoNCiMjIOWdj+a1i+ivlQ0KDQoqKkltcGxlbWVudGF0aW9uLWRldGFpbCB0ZXN0cyoq77ya5LiOIGludGVybmFsIHN0cnVjdHVyZSDogKblkIjjgIINCg0KYGBgdHlwZXNjcmlwdA0KLy8gQkFEOiBUZXN0cyBpbXBsZW1lbnRhdGlvbiBkZXRhaWxzDQp0ZXN0KCJjaGVja291dCBjYWxscyBwYXltZW50U2VydmljZS5wcm9jZXNzIiwgYXN5bmMgKCkgPT4gew0KICBjb25zdCBtb2NrUGF5bWVudCA9IGplc3QubW9jayhwYXltZW50U2VydmljZSk7DQogIGF3YWl0IGNoZWNrb3V0KGNhcnQsIHBheW1lbnQpOw0KICBleHBlY3QobW9ja1BheW1lbnQucHJvY2VzcykudG9IYXZlQmVlbkNhbGxlZFdpdGgoY2FydC50b3RhbCk7DQp9KTsNCmBgYA0KDQpSZWQgZmxhZ3PvvJoNCg0KLSBNb2NraW5nIGludGVybmFsIGNvbGxhYm9yYXRvcnMNCi0gVGVzdGluZyBwcml2YXRlIG1ldGhvZHMNCi0gQXNzZXJ0aW5nIG9uIGNhbGwgY291bnRzL29yZGVyDQotIFJlZmFjdG9yIOS9hiBiZWhhdmlvciDmnKrlj5jml7YgdGVzdCBicmVha3MNCi0gVGVzdCBuYW1lIOaPj+i/sCBIT1cg6ICM5LiN5pivIFdIQVQNCi0g57uV6L+HIGludGVyZmFjZSDnlKjlpJbpg6jmlrnlvI/pqozor4ENCg0KYGBgdHlwZXNjcmlwdA0KLy8gQkFEOiBCeXBhc3NlcyBpbnRlcmZhY2UgdG8gdmVyaWZ5DQp0ZXN0KCJjcmVhdGVVc2VyIHNhdmVzIHRvIGRhdGFiYXNlIiwgYXN5bmMgKCkgPT4gew0KICBhd2FpdCBjcmVhdGVVc2VyKHsgbmFtZTogIkFsaWNlIiB9KTsNCiAgY29uc3Qgcm93ID0gYXdhaXQgZGIucXVlcnkoIlNFTEVDVCAqIEZST00gdXNlcnMgV0hFUkUgbmFtZSA9ID8iLCBbIkFsaWNlIl0pOw0KICBleHBlY3Qocm93KS50b0JlRGVmaW5lZCgpOw0KfSk7DQoNCi8vIEdPT0Q6IFZlcmlmaWVzIHRocm91Z2ggaW50ZXJmYWNlDQp0ZXN0KCJjcmVhdGVVc2VyIG1ha2VzIHVzZXIgcmV0cmlldmFibGUiLCBhc3luYyAoKSA9PiB7DQogIGNvbnN0IHVzZXIgPSBhd2FpdCBjcmVhdGVVc2VyKHsgbmFtZTogIkFsaWNlIiB9KTsNCiAgY29uc3QgcmV0cmlldmVkID0gYXdhaXQgZ2V0VXNlcih1c2VyLmlkKTsNCiAgZXhwZWN0KHJldHJpZXZlZC5uYW1lKS50b0JlKCJBbGljZSIpOw0KfSk7DQpgYGANCg0KKipUYXV0b2xvZ2ljYWwgdGVzdHMqKu+8mmV4cGVjdGVkIHZhbHVlIOWkjei/sOS6hiBpbXBsZW1lbnRhdGlvbu+8jOWboOatpCB0ZXN0IOWkqeeEtumAmui/h+OAgg0KDQpgYGB0eXBlc2NyaXB0DQovLyBCQUQ6IEV4cGVjdGVkIHZhbHVlIGlzIHJlY29tcHV0ZWQgdGhlIHdheSB0aGUgY29kZSBjb21wdXRlcyBpdA0KdGVzdCgiY2FsY3VsYXRlVG90YWwgc3VtcyBsaW5lIGl0ZW1zIiwgKCkgPT4gew0KICBjb25zdCBpdGVtcyA9IFt7IHByaWNlOiAxMCB9LCB7IHByaWNlOiA1IH1dOw0KICBjb25zdCBleHBlY3RlZCA9IGl0ZW1zLnJlZHVjZSgoc3VtLCBpKSA9PiBzdW0gKyBpLnByaWNlLCAwKTsNCiAgZXhwZWN0KGNhbGN1bGF0ZVRvdGFsKGl0ZW1zKSkudG9CZShleHBlY3RlZCk7DQp9KTsNCg0KLy8gR09PRDogRXhwZWN0ZWQgdmFsdWUgaXMgYW4gaW5kZXBlbmRlbnQsIGtub3duIGxpdGVyYWwNCnRlc3QoImNhbGN1bGF0ZVRvdGFsIHN1bXMgbGluZSBpdGVtcyIsICgpID0+IHsNCiAgZXhwZWN0KGNhbGN1bGF0ZVRvdGFsKFt7IHByaWNlOiAxMCB9LCB7IHByaWNlOiA1IH1dKSkudG9CZSgxNSk7DQp9KTsNCmBgYA0K
+# 好测试与坏测试
+
+## 好测试
+
+**Integration-style**：通过真实 interfaces 测试，而不是 mock internal parts。
+
+```typescript
+// GOOD: Tests observable behavior
+test("user can checkout with valid cart", async () => {
+  const cart = createCart();
+  cart.add(product);
+  const result = await checkout(cart, paymentMethod);
+  expect(result.status).toBe("confirmed");
+});
+```
+
+Characteristics：
+
+- 测试 users/callers 关心的 behavior
+- 只使用 public API
+- 能承受 internal refactors
+- 描述 WHAT，而不是 HOW
+- 每个 test 一个 logical assertion
+
+## 坏测试
+
+**Implementation-detail tests**：与 internal structure 耦合。
+
+```typescript
+// BAD: Tests implementation details
+test("checkout calls paymentService.process", async () => {
+  const mockPayment = jest.mock(paymentService);
+  await checkout(cart, payment);
+  expect(mockPayment.process).toHaveBeenCalledWith(cart.total);
+});
+```
+
+Red flags：
+
+- Mocking internal collaborators
+- Testing private methods
+- Asserting on call counts/order
+- Refactor 但 behavior 未变时 test breaks
+- Test name 描述 HOW 而不是 WHAT
+- 绕过 interface 用外部方式验证
+
+```typescript
+// BAD: Bypasses interface to verify
+test("createUser saves to database", async () => {
+  await createUser({ name: "Alice" });
+  const row = await db.query("SELECT * FROM users WHERE name = ?", ["Alice"]);
+  expect(row).toBeDefined();
+});
+
+// GOOD: Verifies through interface
+test("createUser makes user retrievable", async () => {
+  const user = await createUser({ name: "Alice" });
+  const retrieved = await getUser(user.id);
+  expect(retrieved.name).toBe("Alice");
+});
+```
+
+**Tautological tests**：expected value 复述了 implementation，因此 test 天然通过。
+
+```typescript
+// BAD: Expected value is recomputed the way the code computes it
+test("calculateTotal sums line items", () => {
+  const items = [{ price: 10 }, { price: 5 }];
+  const expected = items.reduce((sum, i) => sum + i.price, 0);
+  expect(calculateTotal(items)).toBe(expected);
+});
+
+// GOOD: Expected value is an independent, known literal
+test("calculateTotal sums line items", () => {
+  expect(calculateTotal([{ price: 10 }, { price: 5 }])).toBe(15);
+});
+```

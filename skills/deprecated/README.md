@@ -1,1 +1,3 @@
-IyBEZXByZWNhdGVkDQoNCuaIkeW3suS4jeWGjeS9v+eUqOeahCBza2lsbHPjgILov5nkuKogYnVja2V0IOebruWJjeaYr+epuueahOKAlOKAlOS4gOS4qumAgOS8keeahCBza2lsbCDkvJrooqvliKDpmaTvvIznp7vpmaTlroPnmoQgY2hhbmdlc2V0IOS8muivtOaYjuaYr+S7gOS5iOWPluS7o+S6huWug+OAgg==
+# Deprecated
+
+我已不再使用的 skills。这个 bucket 目前是空的——一个退休的 skill 会被删除，移除它的 changeset 会说明是什么取代了它。

@@ -1,1 +1,3 @@
-aW50ZXJmYWNlOg0KICBkaXNwbGF5X25hbWU6ICJEb21haW4gTW9kZWxpbmciDQogIHNob3J0X2Rlc2NyaXB0aW9uOiAi5p6E5bu65bm25omT56Oo6aKG5Z+f5qih5Z6LIg0K
+interface:
+  display_name: "Domain Modeling"
+  short_description: "构建并打磨领域模型"

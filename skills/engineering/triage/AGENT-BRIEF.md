@@ -1,1 +1,208 @@
-IyDnvJblhpkgQWdlbnQgQnJpZWZzDQoNCkFnZW50IGJyaWVmIOaYryBHaXRIdWIgaXNzdWUg5oiWIFBSIOenu+WKqOWIsCBgcmVhZHktZm9yLWFnZW50YCDml7blj5HluIPlnKjlhbbkuIrnmoTnu5PmnoTljJYgY29tbWVudOOAguWug+aYryBBRksgYWdlbnQg5ZCO57ut5bel5L2c55qE5p2D5aiBIHNwZWPjgILljp/lp4sgYm9keSDlkozorqjorrrmmK8gY29udGV4dO+8m2FnZW50IGJyaWVmIOaYryBjb250cmFjdOOAgg0KDQpCcmllZiDor7TmmI4gKiphZ2VudCDlupTor6XlgZrku4DkuYgqKu+8jOi/meW7tuS8uOWIsOS4pOenjSBzdXJmYWNl77ya5a+5IGlzc3Vl77yM5piv5LuO6Zu25p6E5bu6IGNoYW5nZe+8m+WvuSBQUu+8jOaYryrlnKjnjrDmnIkgZGlmZiDkuIoq6L+Y5Ymp5LuA5LmI6KaB5YGa77ya5a6M5oiQ5a6D44CB6KGl6b2Q57y65Y+j44CB5aSE55CGIHJldmlldyDmhI/op4HjgILkuKTnp43mg4XlhrXljp/liJnnm7jlkIzvvJvkuIvpnaLnmoQgUFIg56S65L6L5bGV56S65LqG5beu5byC44CCDQoNCiMjIOWOn+WImQ0KDQojIyMg5oyB5LmF5LyY5LqO57K+56GuDQoNCklzc3VlIOWPr+iDveS8muWcqCBgcmVhZHktZm9yLWFnZW50YCDkuK3lgZznlZnmlbDlpKnmiJbmlbDlkajjgILmnJ/pl7QgY29kZWJhc2Ug5Lya5Y+Y5YyW44CC5YaZIGJyaWVmIOaXtuimgeiuqeWug+WcqOaWh+S7tuiiq+mHjeWRveWQjeOAgeenu+WKqOaIliByZWZhY3RvciDlkI7ku43nhLbmnInnlKjjgIINCg0KLSAqKkRvKiog5o+P6L+wIGludGVyZmFjZXPjgIF0eXBlcyDlkowgYmVoYXZpb3JhbCBjb250cmFjdHMNCi0gKipEbyoqIOWRveWQjSBhZ2VudCDlupTor6Xmn6Xmib7miJbkv67mlLnnmoTlhbfkvZMgdHlwZXPjgIFmdW5jdGlvbiBzaWduYXR1cmVzIOaIliBjb25maWcgc2hhcGVzDQotICoqRG9uJ3QqKiDlvJXnlKggZmlsZSBwYXRoc++8m+Wug+S7rOS8mui/h+acnw0KLSAqKkRvbid0Kiog5byV55SoIGxpbmUgbnVtYmVycw0KLSAqKkRvbid0Kiog5YGH6K6+5b2T5YmNIGltcGxlbWVudGF0aW9uIHN0cnVjdHVyZSDkvJrkv53mjIHkuI3lj5gNCg0KIyMjIOihjOS4uuiAjOmdnui/h+eoiw0KDQrmj4/ov7Dns7vnu5/lupTor6XlgZoqKuS7gOS5iCoq77yM6ICM5LiN5pivKirlpoLkvZUqKuWunueOsOOAgkFnZW50IOS8mumHjeaWsOaOoue0oiBjb2RlYmFzZe+8jOW5tuWBmuWHuuiHquW3seeahCBpbXBsZW1lbnRhdGlvbiBkZWNpc2lvbnPjgIINCg0KLSAqKkdvb2Q6KiogIlRoZSBgU2tpbGxDb25maWdgIHR5cGUgc2hvdWxkIGFjY2VwdCBhbiBvcHRpb25hbCBgc2NoZWR1bGVgIGZpZWxkIG9mIHR5cGUgYENyb25FeHByZXNzaW9uYCINCi0gKipCYWQ6KiogIk9wZW4gc3JjL3R5cGVzL3NraWxsLnRzIGFuZCBhZGQgYSBzY2hlZHVsZSBmaWVsZCBvbiBsaW5lIDQyIg0KLSAqKkdvb2Q6KiogIldoZW4gYSB1c2VyIHJ1bnMgYC90cmlhZ2VgIHdpdGggbm8gYXJndW1lbnRzLCB0aGV5IHNob3VsZCBzZWUgYSBzdW1tYXJ5IG9mIGlzc3VlcyBuZWVkaW5nIGF0dGVudGlvbiINCi0gKipCYWQ6KiogIkFkZCBhIHN3aXRjaCBzdGF0ZW1lbnQgaW4gdGhlIG1haW4gaGFuZGxlciBmdW5jdGlvbiINCg0KIyMjIOWujOaVtOeahCBhY2NlcHRhbmNlIGNyaXRlcmlhDQoNCkFnZW50IOmcgOimgeefpemBk+S7gOS5iOaXtuWAmeeul+WujOaIkOOAguavj+S4qiBhZ2VudCBicmllZiDpg73lv4XpobvmnInlhbfkvZPjgIHlj6/mtYvor5XnmoQgYWNjZXB0YW5jZSBjcml0ZXJpYeOAguavj+adoSBjcml0ZXJpb24g6YO95bqU6K+l6IO954us56uL6aqM6K+B44CCDQoNCi0gKipHb29kOioqICJSdW5uaW5nIGBnaCBpc3N1ZSBsaXN0IC0tbGFiZWwgbmVlZHMtdHJpYWdlYCByZXR1cm5zIGlzc3VlcyB0aGF0IGhhdmUgYmVlbiB0aHJvdWdoIGluaXRpYWwgY2xhc3NpZmljYXRpb24iDQotICoqQmFkOioqICJUcmlhZ2Ugc2hvdWxkIHdvcmsgY29ycmVjdGx5Ig0KDQojIyMg5piO56Gu55qEIHNjb3BlIOi+ueeVjA0KDQror7TmmI7ku4DkuYjkuI3lnKjojIPlm7TlhoXjgILov5nlj6/ku6XpmLLmraIgYWdlbnQgZ29sZC1wbGF0aW5nIOaIluWvueebuOmCu+WKn+iDveWBmuWBh+iuvuOAgg0KDQojIyDmqKHmnb8NCg0KYGBgbWFya2Rvd24NCiMjIEFnZW50IEJyaWVmDQoNCioqQ2F0ZWdvcnk6KiogYnVnIC8gZW5oYW5jZW1lbnQNCioqU3VtbWFyeToqKiBvbmUtbGluZSBkZXNjcmlwdGlvbiBvZiB3aGF0IG5lZWRzIHRvIGhhcHBlbg0KDQoqKkN1cnJlbnQgYmVoYXZpb3I6KioNCkRlc2NyaWJlIHdoYXQgaGFwcGVucyBub3cuIEZvciBidWdzLCB0aGlzIGlzIHRoZSBicm9rZW4gYmVoYXZpb3IuDQpGb3IgZW5oYW5jZW1lbnRzLCB0aGlzIGlzIHRoZSBzdGF0dXMgcXVvIHRoZSBmZWF0dXJlIGJ1aWxkcyBvbi4NCg0KKipEZXNpcmVkIGJlaGF2aW9yOioqDQpEZXNjcmliZSB3aGF0IHNob3VsZCBoYXBwZW4gYWZ0ZXIgdGhlIGFnZW50J3Mgd29yayBpcyBjb21wbGV0ZS4NCkJlIHNwZWNpZmljIGFib3V0IGVkZ2UgY2FzZXMgYW5kIGVycm9yIGNvbmRpdGlvbnMuDQoNCioqS2V5IGludGVyZmFjZXM6KioNCi0gYFR5cGVOYW1lYDogd2hhdCBuZWVkcyB0byBjaGFuZ2UgYW5kIHdoeQ0KLSBgZnVuY3Rpb25OYW1lKClgIHJldHVybiB0eXBlOiB3aGF0IGl0IGN1cnJlbnRseSByZXR1cm5zIHZzIHdoYXQgaXQgc2hvdWxkIHJldHVybg0KLSBDb25maWcgc2hhcGU6IGFueSBuZXcgY29uZmlndXJhdGlvbiBvcHRpb25zIG5lZWRlZA0KDQoqKkFjY2VwdGFuY2UgY3JpdGVyaWE6KioNCi0gWyBdIFNwZWNpZmljLCB0ZXN0YWJsZSBjcml0ZXJpb24gMQ0KLSBbIF0gU3BlY2lmaWMsIHRlc3RhYmxlIGNyaXRlcmlvbiAyDQotIFsgXSBTcGVjaWZpYywgdGVzdGFibGUgY3JpdGVyaW9uIDMNCg0KKipPdXQgb2Ygc2NvcGU6KioNCi0gVGhpbmcgdGhhdCBzaG91bGQgTk9UIGJlIGNoYW5nZWQgb3IgYWRkcmVzc2VkIGluIHRoaXMgaXNzdWUNCi0gQWRqYWNlbnQgZmVhdHVyZSB0aGF0IG1pZ2h0IHNlZW0gcmVsYXRlZCBidXQgaXMgc2VwYXJhdGUNCmBgYA0KDQojIyDnpLrkvosNCg0KIyMjIOWlveeahCBhZ2VudCBicmllZu+8iGJ1Z++8iQ0KDQpgYGBtYXJrZG93bg0KIyMgQWdlbnQgQnJpZWYNCg0KKipDYXRlZ29yeToqKiBidWcNCioqU3VtbWFyeToqKiBTa2lsbCBkZXNjcmlwdGlvbiB0cnVuY2F0aW9uIGRyb3BzIG1pZC13b3JkLCBwcm9kdWNpbmcgYnJva2VuIG91dHB1dA0KDQoqKkN1cnJlbnQgYmVoYXZpb3I6KioNCldoZW4gYSBza2lsbCBkZXNjcmlwdGlvbiBleGNlZWRzIDEwMjQgY2hhcmFjdGVycywgaXQgaXMgdHJ1bmNhdGVkIGF0IGV4YWN0bHkNCjEwMjQgY2hhcmFjdGVycyByZWdhcmRsZXNzIG9mIHdvcmQgYm91bmRhcmllcy4gVGhpcyBwcm9kdWNlcyBkZXNjcmlwdGlvbnMNCnRoYXQgZW5kIG1pZC13b3JkIChlLmcuICJVc2Ugd2hlbiB0aGUgdXNlciB3YW50cyB0byBjb25maSIpLg0KDQoqKkRlc2lyZWQgYmVoYXZpb3I6KioNClRydW5jYXRpb24gc2hvdWxkIGJyZWFrIGF0IHRoZSBsYXN0IHdvcmQgYm91bmRhcnkgYmVmb3JlIDEwMjQgY2hhcmFjdGVycw0KYW5kIGFwcGVuZCAiLi4uIiB0byBpbmRpY2F0ZSB0cnVuY2F0aW9uLg0KDQoqKktleSBpbnRlcmZhY2VzOioqDQotIFRoZSBgU2tpbGxNZXRhZGF0YWAgdHlwZSdzIGBkZXNjcmlwdGlvbmAgZmllbGQ6IG5vIHR5cGUgY2hhbmdlIG5lZWRlZCwNCiAgYnV0IHRoZSB2YWxpZGF0aW9uL3Byb2Nlc3NpbmcgbG9naWMgdGhhdCBwb3B1bGF0ZXMgaXQgbmVlZHMgdG8gcmVzcGVjdA0KICB3b3JkIGJvdW5kYXJpZXMNCi0gQW55IGZ1bmN0aW9uIHRoYXQgcmVhZHMgU0tJTEwubWQgZnJvbnRtYXR0ZXIgYW5kIGV4dHJhY3RzIHRoZSBkZXNjcmlwdGlvbg0KDQoqKkFjY2VwdGFuY2UgY3JpdGVyaWE6KioNCi0gWyBdIERlc2NyaXB0aW9ucyB1bmRlciAxMDI0IGNoYXJzIGFyZSB1bmNoYW5nZWQNCi0gWyBdIERlc2NyaXB0aW9ucyBvdmVyIDEwMjQgY2hhcnMgYXJlIHRydW5jYXRlZCBhdCB0aGUgbGFzdCB3b3JkIGJvdW5kYXJ5DQogICAgICBiZWZvcmUgMTAyNCBjaGFycw0KLSBbIF0gVHJ1bmNhdGVkIGRlc2NyaXB0aW9ucyBlbmQgd2l0aCAiLi4uIg0KLSBbIF0gVGhlIHRvdGFsIGxlbmd0aCBpbmNsdWRpbmcgIi4uLiIgZG9lcyBub3QgZXhjZWVkIDEwMjQgY2hhcnMNCg0KKipPdXQgb2Ygc2NvcGU6KioNCi0gQ2hhbmdpbmcgdGhlIDEwMjQgY2hhciBsaW1pdCBpdHNlbGYNCi0gTXVsdGktbGluZSBkZXNjcmlwdGlvbiBzdXBwb3J0DQpgYGANCg0KIyMjIOWlveeahCBhZ2VudCBicmllZu+8iGVuaGFuY2VtZW5077yJDQoNCmBgYG1hcmtkb3duDQojIyBBZ2VudCBCcmllZg0KDQoqKkNhdGVnb3J5OioqIGVuaGFuY2VtZW50DQoqKlN1bW1hcnk6KiogQWRkIGAub3V0LW9mLXNjb3BlL2AgZGlyZWN0b3J5IHN1cHBvcnQgZm9yIHRyYWNraW5nIHJlamVjdGVkIGZlYXR1cmUgcmVxdWVzdHMNCg0KKipDdXJyZW50IGJlaGF2aW9yOioqDQpXaGVuIGEgZmVhdHVyZSByZXF1ZXN0IGlzIHJlamVjdGVkLCB0aGUgaXNzdWUgaXMgY2xvc2VkIHdpdGggYSBgd29udGZpeGAgbGFiZWwNCmFuZCBhIGNvbW1lbnQuIFRoZXJlIGlzIG5vIHBlcnNpc3RlbnQgcmVjb3JkIG9mIHRoZSBkZWNpc2lvbiBvciByZWFzb25pbmcuDQpGdXR1cmUgc2ltaWxhciByZXF1ZXN0cyByZXF1aXJlIHRoZSBtYWludGFpbmVyIHRvIHJlY2FsbCBvciBzZWFyY2ggZm9yIHRoZQ0KcHJpb3IgZGlzY3Vzc2lvbi4NCg0KKipEZXNpcmVkIGJlaGF2aW9yOioqDQpSZWplY3RlZCBmZWF0dXJlIHJlcXVlc3RzIHNob3VsZCBiZSBkb2N1bWVudGVkIGluIGAub3V0LW9mLXNjb3BlLzxjb25jZXB0Pi5tZGANCmZpbGVzIHRoYXQgY2FwdHVyZSB0aGUgZGVjaXNpb24sIHJlYXNvbmluZywgYW5kIGxpbmtzIHRvIGFsbCBpc3N1ZXMgdGhhdA0KcmVxdWVzdGVkIHRoZSBmZWF0dXJlLiBXaGVuIHRyaWFnaW5nIG5ldyBpc3N1ZXMsIHRoZXNlIGZpbGVzIHNob3VsZCBiZQ0KY2hlY2tlZCBmb3IgbWF0Y2hlcy4NCg0KKipLZXkgaW50ZXJmYWNlczoqKg0KLSBNYXJrZG93biBmaWxlIGZvcm1hdCBpbiBgLm91dC1vZi1zY29wZS9gOiBlYWNoIGZpbGUgc2hvdWxkIGhhdmUgYQ0KICBgIyBDb25jZXB0IE5hbWVgIGhlYWRpbmcsIGEgYCoqRGVjaXNpb246KipgIGxpbmUsIGEgYCoqUmVhc29uOioqYCBsaW5lLA0KICBhbmQgYSBgKipQcmlvciByZXF1ZXN0czoqKmAgbGlzdCB3aXRoIGlzc3VlIGxpbmtzDQotIFRoZSB0cmlhZ2Ugd29ya2Zsb3cgc2hvdWxkIHJlYWQgYWxsIGAub3V0LW9mLXNjb3BlLyoubWRgIGZpbGVzIGVhcmx5DQogIGFuZCBtYXRjaCBpbmNvbWluZyBpc3N1ZXMgYWdhaW5zdCB0aGVtIGJ5IGNvbmNlcHQgc2ltaWxhcml0eQ0KDQoqKkFjY2VwdGFuY2UgY3JpdGVyaWE6KioNCi0gWyBdIENsb3NpbmcgYSBmZWF0dXJlIGFzIHdvbnRmaXggY3JlYXRlcy91cGRhdGVzIGEgZmlsZSBpbiBgLm91dC1vZi1zY29wZS9gDQotIFsgXSBUaGUgZmlsZSBpbmNsdWRlcyB0aGUgZGVjaXNpb24sIHJlYXNvbmluZywgYW5kIGxpbmsgdG8gdGhlIGNsb3NlZCBpc3N1ZQ0KLSBbIF0gSWYgYSBtYXRjaGluZyBgLm91dC1vZi1zY29wZS9gIGZpbGUgYWxyZWFkeSBleGlzdHMsIHRoZSBuZXcgaXNzdWUgaXMNCiAgICAgIGFwcGVuZGVkIHRvIGl0cyAiUHJpb3IgcmVxdWVzdHMiIGxpc3QgcmF0aGVyIHRoYW4gY3JlYXRpbmcgYSBkdXBsaWNhdGUNCi0gWyBdIER1cmluZyB0cmlhZ2UsIGV4aXN0aW5nIGAub3V0LW9mLXNjb3BlL2AgZmlsZXMgYXJlIGNoZWNrZWQgYW5kIHN1cmZhY2VkDQogICAgICB3aGVuIGEgbmV3IGlzc3VlIG1hdGNoZXMgYSBwcmlvciByZWplY3Rpb24NCg0KKipPdXQgb2Ygc2NvcGU6KioNCi0gQXV0b21hdGVkIG1hdGNoaW5nIChodW1hbiBjb25maXJtcyB0aGUgbWF0Y2gpDQotIFJlb3BlbmluZyBwcmV2aW91c2x5IHJlamVjdGVkIGZlYXR1cmVzDQotIEJ1ZyByZXBvcnRzIChvbmx5IGVuaGFuY2VtZW50IHJlamVjdGlvbnMgZ28gdG8gYC5vdXQtb2Ytc2NvcGUvYCkNCmBgYA0KDQojIyMg5aW955qEIGFnZW50IGJyaWVm77yIUFLvvIkNCg0K5a+5IFBSIOiAjOiogO+8jOKAnEN1cnJlbnQgYmVoYXZpb3LigJ0g5o+P6L+w55qE5pivIGRpZmYg55qE54q25oCB77yMYnJpZWYg6KaB5rGCIGFnZW50IOWujOaIkOaIluS/ruWkjeWug++8jOiAjOS4jeaYr+S7jumbtuaehOW7uuOAgg0KDQpgYGBtYXJrZG93bg0KIyMgQWdlbnQgQnJpZWYNCg0KKipDYXRlZ29yeToqKiBlbmhhbmNlbWVudA0KKipTdW1tYXJ5OioqIEZpbmlzaCB0aGUgY29udHJpYnV0b3IncyBgLS1qc29uYCBvdXRwdXQgZmxhZyBmb3IgYHRyaWFnZSBsaXN0YA0KDQoqKkN1cnJlbnQgYmVoYXZpb3I6KioNClRoZSBQUiBhZGRzIGEgYC0tanNvbmAgZmxhZyB0aGF0IHNlcmlhbGl6ZXMgdGhlIGlzc3VlIGxpc3QgdG8gSlNPTi4gVGhlIGhhcHB5DQpwYXRoIHdvcmtzIGFuZCB0aGUgZGlmZiBtYXRjaGVzIHRoZSBwcm9qZWN0J3MgY29tbWFuZCBzdHJ1Y3R1cmUuIFR3byBnYXBzDQpyZW1haW46IGVycm9ycyBhcmUgc3RpbGwgcHJpbnRlZCBhcyBodW1hbiB0ZXh0IChub3QgSlNPTiksIGFuZCB0aGUgbmV3IGZsYWcgaGFzDQpubyB0ZXN0IGNvdmVyYWdlLg0KDQoqKkRlc2lyZWQgYmVoYXZpb3I6KioNCldpdGggYC0tanNvbmAsIGFsbCBvdXRwdXQgKGluY2x1ZGluZyBlcnJvcnMpIGlzIHdlbGwtZm9ybWVkIEpTT04gb24gc3Rkb3V0LA0KYW5kIHRoZSBjb21tYW5kJ3MgZXhpdCBjb2RlcyBhcmUgdW5jaGFuZ2VkLiBUaGUgZXhpc3RpbmcgaHVtYW4tcmVhZGFibGUgb3V0cHV0DQppcyB1bnRvdWNoZWQgd2hlbiB0aGUgZmxhZyBpcyBhYnNlbnQuDQoNCioqS2V5IGludGVyZmFjZXM6KioNCi0gVGhlIGNvbW1hbmQncyBlcnJvciBwYXRoIHNob3VsZCBlbWl0IGB7ICJlcnJvciI6IHN0cmluZyB9YCB1bmRlciBgLS1qc29uYA0KICBpbnN0ZWFkIG9mIHRoZSBwbGFpbi10ZXh0IGVycm9yDQotIFJldXNlIHRoZSBleGlzdGluZyBzZXJpYWxpemVyIHRoZSBQUiBhbHJlYWR5IGFkZGVkOyBkb24ndCBpbnRyb2R1Y2UgYSBzZWNvbmQNCg0KKipBY2NlcHRhbmNlIGNyaXRlcmlhOioqDQotIFsgXSBgdHJpYWdlIGxpc3QgLS1qc29uYCBlbWl0cyB2YWxpZCBKU09OIGZvciBib3RoIHN1Y2Nlc3MgYW5kIGVycm9yIGNhc2VzDQotIFsgXSBFeGl0IGNvZGVzIG1hdGNoIHRoZSBub24tSlNPTiBjb21tYW5kDQotIFsgXSBBIHRlc3QgY292ZXJzIHRoZSBgLS1qc29uYCBzdWNjZXNzIG91dHB1dCBhbmQgb25lIGVycm9yIGNhc2UNCi0gWyBdIERlZmF1bHQgKG5vbi1KU09OKSBvdXRwdXQgaXMgYnl0ZS1mb3ItYnl0ZSB1bmNoYW5nZWQNCg0KKipPdXQgb2Ygc2NvcGU6KioNCi0gQWRkaW5nIGAtLWpzb25gIHRvIGFueSBvdGhlciBjb21tYW5kDQotIENoYW5naW5nIHRoZSBKU09OIHNoYXBlIG9mIHRoZSBzdWNjZXNzIHBheWxvYWQgdGhlIFBSIGFscmVhZHkgZGVmaW5lZA0KYGBgDQoNCiMjIyDlnY/nmoQgYWdlbnQgYnJpZWYNCg0KYGBgbWFya2Rvd24NCiMjIEFnZW50IEJyaWVmDQoNCioqU3VtbWFyeToqKiBGaXggdGhlIHRyaWFnZSBidWcNCg0KKipXaGF0IHRvIGRvOioqDQpUaGUgdHJpYWdlIHRoaW5nIGlzIGJyb2tlbi4gTG9vayBhdCB0aGUgbWFpbiBmaWxlIGFuZCBmaXggaXQuDQpUaGUgZnVuY3Rpb24gYXJvdW5kIGxpbmUgMTUwIGhhcyB0aGUgaXNzdWUuDQoNCioqRmlsZXMgdG8gY2hhbmdlOioqDQotIHNyYy90cmlhZ2UvaGFuZGxlci50cyAobGluZSAxNTApDQotIHNyYy90eXBlcy50cyAobGluZSA0MikNCmBgYA0KDQrlroPkuI3lpb3vvIzlm6DkuLrvvJoNCg0KLSDmsqHmnIkgY2F0ZWdvcnkNCi0g5o+P6L+w5ZCr57OK77yI4oCcdGhlIHRyaWFnZSB0aGluZyBpcyBicm9rZW7igJ3vvIkNCi0g5byV55So5LqG5Lya6L+H5pyf55qEIGZpbGUgcGF0aHMg5ZKMIGxpbmUgbnVtYmVycw0KLSDmsqHmnIkgYWNjZXB0YW5jZSBjcml0ZXJpYQ0KLSDmsqHmnIkgc2NvcGUgYm91bmRhcmllcw0KLSDmsqHmnInor7TmmI4gY3VycmVudCB2cyBkZXNpcmVkIGJlaGF2aW9yDQo=
+# 编写 Agent Briefs
+
+Agent brief 是 GitHub issue 或 PR 移动到 `ready-for-agent` 时发布在其上的结构化 comment。它是 AFK agent 后续工作的权威 spec。原始 body 和讨论是 context；agent brief 是 contract。
+
+Brief 说明 **agent 应该做什么**，这延伸到两种 surface：对 issue，是从零构建 change；对 PR，是*在现有 diff 上*还剩什么要做：完成它、补齐缺口、处理 review 意见。两种情况原则相同；下面的 PR 示例展示了差异。
+
+## 原则
+
+### 持久优于精确
+
+Issue 可能会在 `ready-for-agent` 中停留数天或数周。期间 codebase 会变化。写 brief 时要让它在文件被重命名、移动或 refactor 后仍然有用。
+
+- **Do** 描述 interfaces、types 和 behavioral contracts
+- **Do** 命名 agent 应该查找或修改的具体 types、function signatures 或 config shapes
+- **Don't** 引用 file paths；它们会过期
+- **Don't** 引用 line numbers
+- **Don't** 假设当前 implementation structure 会保持不变
+
+### 行为而非过程
+
+描述系统应该做**什么**，而不是**如何**实现。Agent 会重新探索 codebase，并做出自己的 implementation decisions。
+
+- **Good:** "The `SkillConfig` type should accept an optional `schedule` field of type `CronExpression`"
+- **Bad:** "Open src/types/skill.ts and add a schedule field on line 42"
+- **Good:** "When a user runs `/triage` with no arguments, they should see a summary of issues needing attention"
+- **Bad:** "Add a switch statement in the main handler function"
+
+### 完整的 acceptance criteria
+
+Agent 需要知道什么时候算完成。每个 agent brief 都必须有具体、可测试的 acceptance criteria。每条 criterion 都应该能独立验证。
+
+- **Good:** "Running `gh issue list --label needs-triage` returns issues that have been through initial classification"
+- **Bad:** "Triage should work correctly"
+
+### 明确的 scope 边界
+
+说明什么不在范围内。这可以防止 agent gold-plating 或对相邻功能做假设。
+
+## 模板
+
+```markdown
+## Agent Brief
+
+**Category:** bug / enhancement
+**Summary:** one-line description of what needs to happen
+
+**Current behavior:**
+Describe what happens now. For bugs, this is the broken behavior.
+For enhancements, this is the status quo the feature builds on.
+
+**Desired behavior:**
+Describe what should happen after the agent's work is complete.
+Be specific about edge cases and error conditions.
+
+**Key interfaces:**
+- `TypeName`: what needs to change and why
+- `functionName()` return type: what it currently returns vs what it should return
+- Config shape: any new configuration options needed
+
+**Acceptance criteria:**
+- [ ] Specific, testable criterion 1
+- [ ] Specific, testable criterion 2
+- [ ] Specific, testable criterion 3
+
+**Out of scope:**
+- Thing that should NOT be changed or addressed in this issue
+- Adjacent feature that might seem related but is separate
+```
+
+## 示例
+
+### 好的 agent brief（bug）
+
+```markdown
+## Agent Brief
+
+**Category:** bug
+**Summary:** Skill description truncation drops mid-word, producing broken output
+
+**Current behavior:**
+When a skill description exceeds 1024 characters, it is truncated at exactly
+1024 characters regardless of word boundaries. This produces descriptions
+that end mid-word (e.g. "Use when the user wants to confi").
+
+**Desired behavior:**
+Truncation should break at the last word boundary before 1024 characters
+and append "..." to indicate truncation.
+
+**Key interfaces:**
+- The `SkillMetadata` type's `description` field: no type change needed,
+  but the validation/processing logic that populates it needs to respect
+  word boundaries
+- Any function that reads SKILL.md frontmatter and extracts the description
+
+**Acceptance criteria:**
+- [ ] Descriptions under 1024 chars are unchanged
+- [ ] Descriptions over 1024 chars are truncated at the last word boundary
+      before 1024 chars
+- [ ] Truncated descriptions end with "..."
+- [ ] The total length including "..." does not exceed 1024 chars
+
+**Out of scope:**
+- Changing the 1024 char limit itself
+- Multi-line description support
+```
+
+### 好的 agent brief（enhancement）
+
+```markdown
+## Agent Brief
+
+**Category:** enhancement
+**Summary:** Add `.out-of-scope/` directory support for tracking rejected feature requests
+
+**Current behavior:**
+When a feature request is rejected, the issue is closed with a `wontfix` label
+and a comment. There is no persistent record of the decision or reasoning.
+Future similar requests require the maintainer to recall or search for the
+prior discussion.
+
+**Desired behavior:**
+Rejected feature requests should be documented in `.out-of-scope/<concept>.md`
+files that capture the decision, reasoning, and links to all issues that
+requested the feature. When triaging new issues, these files should be
+checked for matches.
+
+**Key interfaces:**
+- Markdown file format in `.out-of-scope/`: each file should have a
+  `# Concept Name` heading, a `**Decision:**` line, a `**Reason:**` line,
+  and a `**Prior requests:**` list with issue links
+- The triage workflow should read all `.out-of-scope/*.md` files early
+  and match incoming issues against them by concept similarity
+
+**Acceptance criteria:**
+- [ ] Closing a feature as wontfix creates/updates a file in `.out-of-scope/`
+- [ ] The file includes the decision, reasoning, and link to the closed issue
+- [ ] If a matching `.out-of-scope/` file already exists, the new issue is
+      appended to its "Prior requests" list rather than creating a duplicate
+- [ ] During triage, existing `.out-of-scope/` files are checked and surfaced
+      when a new issue matches a prior rejection
+
+**Out of scope:**
+- Automated matching (human confirms the match)
+- Reopening previously rejected features
+- Bug reports (only enhancement rejections go to `.out-of-scope/`)
+```
+
+### 好的 agent brief（PR）
+
+对 PR 而言，“Current behavior” 描述的是 diff 的状态，brief 要求 agent 完成或修复它，而不是从零构建。
+
+```markdown
+## Agent Brief
+
+**Category:** enhancement
+**Summary:** Finish the contributor's `--json` output flag for `triage list`
+
+**Current behavior:**
+The PR adds a `--json` flag that serializes the issue list to JSON. The happy
+path works and the diff matches the project's command structure. Two gaps
+remain: errors are still printed as human text (not JSON), and the new flag has
+no test coverage.
+
+**Desired behavior:**
+With `--json`, all output (including errors) is well-formed JSON on stdout,
+and the command's exit codes are unchanged. The existing human-readable output
+is untouched when the flag is absent.
+
+**Key interfaces:**
+- The command's error path should emit `{ "error": string }` under `--json`
+  instead of the plain-text error
+- Reuse the existing serializer the PR already added; don't introduce a second
+
+**Acceptance criteria:**
+- [ ] `triage list --json` emits valid JSON for both success and error cases
+- [ ] Exit codes match the non-JSON command
+- [ ] A test covers the `--json` success output and one error case
+- [ ] Default (non-JSON) output is byte-for-byte unchanged
+
+**Out of scope:**
+- Adding `--json` to any other command
+- Changing the JSON shape of the success payload the PR already defined
+```
+
+### 坏的 agent brief
+
+```markdown
+## Agent Brief
+
+**Summary:** Fix the triage bug
+
+**What to do:**
+The triage thing is broken. Look at the main file and fix it.
+The function around line 150 has the issue.
+
+**Files to change:**
+- src/triage/handler.ts (line 150)
+- src/types.ts (line 42)
+```
+
+它不好，因为：
+
+- 没有 category
+- 描述含糊（“the triage thing is broken”）
+- 引用了会过期的 file paths 和 line numbers
+- 没有 acceptance criteria
+- 没有 scope boundaries
+- 没有说明 current vs desired behavior

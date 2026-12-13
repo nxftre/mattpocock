@@ -1,1 +1,55 @@
-IyBQaGFzZSDovrnnlYwNCg0KKipwaGFzZSoqIOaYryBzZXNzaW9uIOWGheeahOS4gOauteW3peS9nO+8mmdyaWxsaW5n44CBaW1wbGVtZW50YXRpb27jgIFRQeOAgui/meS4quWumuS5ieWIu+aEj+aooeeziu+8muW9k+S9oOWGkuWHuiAi6KGM77yM6L+Z5Liq5YGa5a6M5LqGIiDnmoTmg7Pms5Xml7bvvIzkuIDkuKogcGhhc2Ug5bCx57uT5p2f5LqG44CCDQoNCioqcGhhc2UgYm91bmRhcnkqKiDmmK/kuKTkuKogcGhhc2Ug5LmL6Ze055qE6Ze06ZqZ77yM5Lmf5piv6L+Z5Liq5Yaz5a6a5ZSv5LiA6K+l5Ye6546w55qE5Zyw5pa544CCcGhhc2Ug5Lit6YCU5rKh5pyJ5Yaz5a6a6KaB5YGa77ya6KaB5LmI57un57ut77yM6KaB5LmI5oqK5Ymp5L2Z55qE5bel5L2c5ouG5oiQIHN1YmFnZW50c+OAguWcqCBwaGFzZSDkuK3pgJQgY29tcGFjdCDkvJrorqkgYWdlbnQg5Lii5aSx57q/57Si44CCDQoNCiMjIOS6lOS4qumAiemhuQ0KDQp8IOmAiemhuSAgICAgICAgIHwg5L2c55SoICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfA0KfCAtLS0tLS0tLS0tLS0gfCAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gfA0KfCAqKkNvbnRpbnVlKiogfCDnlZnlnKjlvZPliY0gc2Vzc2lvbuOAguWujOWFqOS4jeWBmiBjb250ZXh0IOWIh+aNouOAgiAgICAgICAgICAgICAgICAgICAgICAgICB8DQp8ICoqYC9jbGVhcmAqKiB8IOa4heepuiBjb250ZXh0IHdpbmRvd++8jOS7jumbtuW8gOWni+OAgiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfA0KfCAqKmAvaGFuZG9mZmAqKiB8IOWGmeWHuuS4gOS7veWPr+aQuuW4pueahCBtYXJrZG93biDmlofku7bvvIznlKjlroPpmo/ml7bpmo/lnLAgc2VlZCDkuIDkuKrmlrAgc2Vzc2lvbuOAgiB8DQp8ICoqU3ViYWdlbnQqKiB8IOaKiuS7u+WKoemAgei/m+Wug+iHquW3seeahCBjb250ZXh0IHdpbmRvd++8jOaLv+WbnuS4gOS7veaKpeWRiuOAgiAgICAgICAgICAgICAgICAgIHwNCnwgKipgL2NvbXBhY3RgKiogfCDljovnvKnlvZPliY0gY29udGV4dO+8jOeUqCBzdW1tYXJ5IHNlZWQg5LiA5Liq5pawIHNlc3Npb27jgIIgICAgICAgICAgICAgICAgfA0KDQojIyDlhrPnrZbmoJENCg0K5ZyoIGJvdW5kYXJ5IOWkhOS7juS4iuWIsOS4i+W3peS9nOOAguesrOS4gOS4qiAqKnllcyoqIOiDnOWHuuOAgg0KDQoqKjEuIOS9oOiDveWcqOi/meS4qiBzZXNzaW9uIOmHjOe7p+e7reWQl++8nyoqIOacieS4pOS4quadoeS7tuiuqeetlOahiOS4uiB5ZXPvvJrkuIvkuIAgcGhhc2Ug6ZyA6KaB5b2T5YmNIHBoYXNlIOS9nOS4uiAqKnByaW1hcnkgc291cmNlKirvvIzmiJbogIXkvaDov5jmnInotrPlpJ/nmoQgW3NtYXJ0IHpvbmVdKGh0dHBzOi8vd3d3LmFpaGVyby5kZXYvYWktY29kaW5nLWRpY3Rpb25hcnkvc21hcnQtem9uZSnvvIjnuqYgMTUwayB0b2tlbnPvvInorqnkuIvkuIAgcGhhc2Ug6KOF5b6X5LiL44CCR3JpbGxpbmcgLT4gaW1wbGVtZW50YXRpb24g5piv5qCH5YeG55qEIHllc++8mmltcGxlbWVudGF0aW9uIOaDs+imgeeahOaYr+mAkOWtl+eahOaOqOeQhui/h+eoi++8jOiAjOS4jeaYr+Wug+eahCBzdW1tYXJ544CCQ29udGludWUg5LiN6Iqx5oiQ5pys5Lmf5LiN5Lii5Lu75L2V5Lic6KW/77yM5omA5Lul5YWI5o6S6Zmk5a6D44CCDQoNCioqMi4g6L+Z5LiqIGNvbnRleHQg5a+55o6l5LiL5p2l6KaB5YGa55qE5LqL5peg5YWz57Sn6KaB5ZCX77yfKiog6L+Z5LiqIHNlc3Npb24g6YeM55qE5LiA5YiH77yI5o6i57Si44CB5Yaz5a6a44CB5q276IOh5ZCM77yJ6YO95Y+v5Lul5Lii5byD5ZCX77yf5aaC5p6c5piv77yMKipgL2NsZWFyYCoq44CC5a6D5piv5pW05byg5qOL55uY5LiK5pyA5L6/5a6c55qE5LiA5q2l77ya5LiN6Iqx5pe26Ze077yM5oqK5pW05LiqIHdpbmRvdyDov5jnu5nkvaDjgIJgL2NsZWFyYCDkuZ/kuI3mmK/nu4jlsYDvvJrml6cgc2Vzc2lvbiDku43nhLblj6/ku6XmgaLlpI3jgIINCg0K6YCJ6ZSZ6L+Z5LiA5q2l55qE5Luj5Lu35piv5Y2V5ZCR55qE44CC5riF5o6J5LiA5LiqICpyZWxldmFudCog55qEIGNvbnRleHTvvIzkvaDlsLHlpLHljrvkuobkvaDmnoTlu7rkuYvnianog4zlkI7nmoQgKip3aHkqKu+8jOWGjeaAjuS5iOWbnuivuyBkaWZmIOS5n+imgeS4jeWbnuadpeOAgg0KDQoqKjMuIOS9oOmcgOimgSBoYW5kIG9mZiDlkJfvvJ8qKiBgL2hhbmRvZmZgIOW+iOeqhOOAguWPquacieS7peS4i+aDheWGteaJjemcgOimgeWug++8mg0KDQotIOaNouWIsCAqKm5ldyBoYXJuZXNzKirvvIhDbGF1ZGUgLT4gQ29kZXjvvInvvIwNCi0g56e75YiwICoqbmV3IGRpcmVjdG9yeSoqIOaIliByZXBv77yMDQotIOaKiuW3peS9nOS6pOe7mSAqKmNvbGxlYWd1ZSoq77yMDQotIOaIluiAheWcqCAqKnBoYXNlIOS4remAlCoqIOWIhuWPieS4gOS4qiBzaWRlIHRhc2vvvIzogIzkuI3miZPkubHkvaDmraPlnKjlgZrnmoTkuovjgIINCg0K6L+Z5Liq5YiX6KGo5bCx5piv5YWo6YOo5p2h5qy+44CCYC9oYW5kb2ZmYCDkubDliLDnmoTmmK8gKipwb3J0YWJpbGl0eSoq77ya5LiA5Lu96IO96ZqP6KGM56e75Yqo55qE5paH5Lu244CC5aaC5p6c5rKh5pyJ5Lic6KW/5Zyo56e75Yqo77yM5L2g5bCx5LiN6ZyA6KaB5a6D44CCDQoNCioqNC4g6L+Z5LiqIHRhc2sg6IO95ZCmIEFGSyDlrozmiJDvvJ8qKiDlroPnmoQgc2NvcGUg5piv5ZCm6Laz5aSf57Sn77yM6IO95Zyo5L2g56a75byA6ZSu55uY44CB5LiN5YGa5Lu75L2VIHN0ZWVyaW5nIOeahOaDheWGteS4i+i/kOihjO+8n+WmguaenOaYr++8jOWwseaKiuWug+WPkee7mSAqKnN1YmFnZW50KirvvIzorqnov5nkuKogc2Vzc2lvbiDkv53mjIHljp/moLfjgILoh6rliqjljJYgcmV2aWV3IOaYr+agh+WHhuWcuuaZr++8mmFnZW50IOivuyBkaWZmIOW5tuaKpeWRiu+8jOacn+mXtOS4jemcgOimgeS9oOOAgg0KDQoqKjUuIOWQpuWIme+8jGAvY29tcGFjdGDjgIIqKiBSZWxldmFudCBjb250ZXh044CB5ZCM5LiAIGhhcm5lc3PjgIHlkIzkuIAgZGlyZWN0b3J577yM6ICM5LiU5L2g6ZyA6KaB55WZ5ZyoIGxvb3Ag5Lit77ya5qCR55qE6JC954K55bCx5Zyo6L+Z6YeM77yM6ICM5LiU57uP5bi46JC95Zyo6L+Z6YeM44CC57uZ5a6D5LiA5p2h5oyH5Luk77yIYC9jb21wYWN0IHdlJ3JlIGdvaW5nIHRvIFFBIHRoaXMgYXJlYWDvvInvvIzorqkgc3VtbWFyeSDkv53nlZnkuIvkuIAgcGhhc2Ug6ZyA6KaB55qE5Lic6KW/44CCDQoNCmAvY29tcGFjdGAg5pivICoqZGVmYXVsdO+8jOS4jeaYr+acgOWFiOS8uOaJi+WPr+WPiueahOmAieaLqSoq44CC5a6D5L2N5LqO5qCR5bqV77yM5piv5Zug5Li65LiK6Z2i5Zub5Liq6Zeu6aKY55qE5oiQ5pys6YO95pu05L2O5oiW5pu057K+56Gu44CC5Lq65Lus5LuO6L+Z6YeM5byA5aeL5pe25YW45Z6L55qEIGZhaWx1cmUgbW9kZSDmmK/vvJrkuIDkuKogZnJlc2ggc2Vzc2lvbiDlr7kgc3VtbWFyeSDljovmiYHov4fnmoTlhrPlrproh6rkv6HlnLDnu5nlh7rplJnor6/nrZTmoYjjgIINCg0KIyMg5LiA5omL5p2l5rqQ5LiO5LqM5omL5p2l5rqQDQoNCumZpOS6hiAqKkNvbnRpbnVlKirvvIzmr4/kuKrliqjkvZzpg73kvJrmioogKipwcmltYXJ5IHNvdXJjZSoqIOWPmOaIkCAqKnNlY29uZGFyeSBzb3VyY2UqKu+8muS7pSBzdW1tYXJ5IOWPluiAjOS7o+S5i+ato+WcqOWPkeeUn+eahCBzZXNzaW9u44CC5p2D6KGh55qE5b2i54q25oC75piv5LiA5qC355qE77yaDQoNCnwg5p2l5rqQICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfCDkv6Hmga/ph48gfCDlmarpn7MgfCDlm57ml4vkvZnlnLAgfA0KfCAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gfCAtLS0tLS0tLS0tLSB8IC0tLS0tIHwgLS0tLS0tLS0tLS0tIHwNCnwg5LiA5omL77yIQ29udGludWXvvIkgICAgICAgICAgICAgICAgICB8IOWujOaVtCAgICB8IOW+iOWkmiAgfCDlvojlsI8gICAgICAgfA0KfCDkuozmiYvvvIhgL2NvbXBhY3Rg44CBYC9oYW5kb2ZmYO+8iSAgICAgfCDmnInmjZ8gICAgfCDovoPlsJEgIHwg5b6I5aSaICAgICAgIHwNCg0K6L+Z5bCx5piv5Li65LuA5LmI6Zeu6aKYIDEg5o6S5Zyo5pyA5YmN44CC5Y+q5pyJ55WZ5Zyo5Y6f5Zyw5q+U55yB5LiL5pu05aSa5pe277yM5L2g5omN5LuYIGxvc3NpbmVzcyDnmoTku6Pku7fjgIINCg0KIyMg6L+Z5Lqb5piv5Li76KeC5Yik5patDQoNCui/meS6m+mXrumimOS4jeaYr+WuouingueahO+8muavj+S4qumDveaOuuedgOWTgeWRs++8jOWQjOS4gOS4qiBib3VuZGFyeSDmmKjlpKnlkozku4rlpKnlj6/og73otbDkuKTkuKrmlrnlkJHjgILku7flgLzlnKjkuo4qKuaMiemhuuW6jyoq44CB5ZyoIGJvdW5kYXJ5IOiAjOS4jeaYr+W3peS9nOS4remAlOaPkOWHuuWug+S7rOOAgg==
+# Phase 边界
+
+**phase** 是 session 内的一段工作：grilling、implementation、QA。这个定义刻意模糊：当你冒出 "行，这个做完了" 的想法时，一个 phase 就结束了。
+
+**phase boundary** 是两个 phase 之间的间隙，也是这个决定唯一该出现的地方。phase 中途没有决定要做：要么继续，要么把剩余的工作拆成 subagents。在 phase 中途 compact 会让 agent 丢失线索。
+
+## 五个选项
+
+| 选项         | 作用                                                            |
+| ------------ | --------------------------------------------------------------- |
+| **Continue** | 留在当前 session。完全不做 context 切换。                         |
+| **`/clear`** | 清空 context window，从零开始。                                   |
+| **`/handoff`** | 写出一份可携带的 markdown 文件，用它随时随地 seed 一个新 session。 |
+| **Subagent** | 把任务送进它自己的 context window，拿回一份报告。                  |
+| **`/compact`** | 压缩当前 context，用 summary seed 一个新 session。                |
+
+## 决策树
+
+在 boundary 处从上到下工作。第一个 **yes** 胜出。
+
+**1. 你能在这个 session 里继续吗？** 有两个条件让答案为 yes：下一 phase 需要当前 phase 作为 **primary source**，或者你还有足够的 [smart zone](https://www.aihero.dev/ai-coding-dictionary/smart-zone)（约 150k tokens）让下一 phase 装得下。Grilling -> implementation 是标准的 yes：implementation 想要的是逐字的推理过程，而不是它的 summary。Continue 不花成本也不丢任何东西，所以先排除它。
+
+**2. 这个 context 对接下来要做的事无关紧要吗？** 这个 session 里的一切（探索、决定、死胡同）都可以丢弃吗？如果是，**`/clear`**。它是整张棋盘上最便宜的一步：不花时间，把整个 window 还给你。`/clear` 也不是终局：旧 session 仍然可以恢复。
+
+选错这一步的代价是单向的。清掉一个 *relevant* 的 context，你就失去了你构建之物背后的 **why**，再怎么回读 diff 也要不回来。
+
+**3. 你需要 hand off 吗？** `/handoff` 很窄。只有以下情况才需要它：
+
+- 换到 **new harness**（Claude -> Codex），
+- 移到 **new directory** 或 repo，
+- 把工作交给 **colleague**，
+- 或者在 **phase 中途** 分叉一个 side task，而不打乱你正在做的事。
+
+这个列表就是全部条款。`/handoff` 买到的是 **portability**：一份能随行移动的文件。如果没有东西在移动，你就不需要它。
+
+**4. 这个 task 能否 AFK 完成？** 它的 scope 是否足够紧，能在你离开键盘、不做任何 steering 的情况下运行？如果是，就把它发给 **subagent**，让这个 session 保持原样。自动化 review 是标准场景：agent 读 diff 并报告，期间不需要你。
+
+**5. 否则，`/compact`。** Relevant context、同一 harness、同一 directory，而且你需要留在 loop 中：树的落点就在这里，而且经常落在这里。给它一条指令（`/compact we're going to QA this area`），让 summary 保留下一 phase 需要的东西。
+
+`/compact` 是 **default，不是最先伸手可及的选择**。它位于树底，是因为上面四个问题的成本都更低或更精确。人们从这里开始时典型的 failure mode 是：一个 fresh session 对 summary 压扁过的决定自信地给出错误答案。
+
+## 一手来源与二手来源
+
+除了 **Continue**，每个动作都会把 **primary source** 变成 **secondary source**：以 summary 取而代之正在发生的 session。权衡的形状总是一样的：
+
+| 来源                              | 信息量 | 噪音 | 回旋余地 |
+| --------------------------------- | ----------- | ----- | ------------ |
+| 一手（Continue）                  | 完整    | 很多  | 很小       |
+| 二手（`/compact`、`/handoff`）     | 有损    | 较少  | 很多       |
+
+这就是为什么问题 1 排在最前。只有留在原地比省下更多时，你才付 lossiness 的代价。
+
+## 这些是主观判断
+
+这些问题不是客观的：每个都掺着品味，同一个 boundary 昨天和今天可能走两个方向。价值在于**按顺序**、在 boundary 而不是工作中途提出它们。

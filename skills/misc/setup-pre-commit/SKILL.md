@@ -1,1 +1,91 @@
-LS0tDQpuYW1lOiBzZXR1cC1wcmUtY29tbWl0DQpkZXNjcmlwdGlvbjog5Zyo5b2T5YmN5LuT5bqT6K6+572uIEh1c2t5IHByZS1jb21taXQgaG9va3PvvIzpm4bmiJAgbGludC1zdGFnZWQgKFByZXR0aWVyKeOAgeexu+Wei+ajgOafpeWSjOa1i+ivleOAgumAgueUqOS6jueUqOaIt+aDs+a3u+WKoCBwcmUtY29tbWl0IGhvb2tz44CB6K6+572uIEh1c2t544CB6YWN572uIGxpbnQtc3RhZ2Vk77yM5oiW5Zyo5o+Q5Lqk5pe26L+Q6KGM5qC85byP5YyW44CB57G75Z6L5qOA5p+l5ZKM5rWL6K+V5pe244CCDQotLS0NCg0KIyDorr7nva4gUHJlLUNvbW1pdCBIb29rcw0KDQojIyDov5nkvJrphY3nva7ku4DkuYgNCg0KLSAqKkh1c2t5KiogcHJlLWNvbW1pdCBob29rDQotICoqbGludC1zdGFnZWQqKiDlr7nmiYDmnIkgc3RhZ2VkIGZpbGVzIOi/kOihjCBQcmV0dGllcg0KLSAqKlByZXR0aWVyKiogY29uZmln77yI5aaC5p6c57y65aSx77yJDQotIHByZS1jb21taXQgaG9vayDkuK3nmoQgKip0eXBlY2hlY2sqKiDlkowgKip0ZXN0Kiogc2NyaXB0cw0KDQojIyDmraXpqqQNCg0KIyMjIDEuIOajgOa1iyBwYWNrYWdlIG1hbmFnZXINCg0K5qOA5p+lIGBwYWNrYWdlLWxvY2suanNvbmAgKG5wbSnjgIFgcG5wbS1sb2NrLnlhbWxgIChwbnBtKeOAgWB5YXJuLmxvY2tgICh5YXJuKeOAgWBidW4ubG9ja2JgIChidW4p44CC5L2/55So5a2Y5Zyo55qE6YKj5Liq44CC5LiN5riF5qWa5pe26buY6K6kIG5wbeOAgg0KDQojIyMgMi4g5a6J6KOF5L6d6LWWDQoNCuS9nOS4uiBkZXZEZXBlbmRlbmNpZXMg5a6J6KOF77yaDQoNCmBgYA0KaHVza3kgbGludC1zdGFnZWQgcHJldHRpZXINCmBgYA0KDQojIyMgMy4g5Yid5aeL5YyWIEh1c2t5DQoNCmBgYGJhc2gNCm5weCBodXNreSBpbml0DQpgYGANCg0K6L+Z5Lya5Yib5bu6IGAuaHVza3kvYCBkaXLvvIzlubblkJEgcGFja2FnZS5qc29uIOa3u+WKoCBgcHJlcGFyZTogImh1c2t5ImDjgIINCg0KIyMjIDQuIOWIm+W7uiBgLmh1c2t5L3ByZS1jb21taXRgDQoNCuWGmeWFpei/meS4quaWh+S7tu+8iEh1c2t5IHY5KyDkuI3pnIDopoEgc2hlYmFuZ++8ie+8mg0KDQpgYGANCm5weCBsaW50LXN0YWdlZA0KbnBtIHJ1biB0eXBlY2hlY2sNCm5wbSBydW4gdGVzdA0KYGBgDQoNCioqQWRhcHQqKu+8muaKiiBgbnBtYCDmm7/mjaLkuLrmo4DmtYvliLDnmoQgcGFja2FnZSBtYW5hZ2Vy44CC5aaC5p6cIHJlcG8g55qEIHBhY2thZ2UuanNvbiDmsqHmnIkgYHR5cGVjaGVja2Ag5oiWIGB0ZXN0YCBzY3JpcHTvvIzlsLHnnIHnlaXlr7nlupTooYzlubblkYrnn6XnlKjmiLfjgIINCg0KIyMjIDUuIOWIm+W7uiBgLmxpbnRzdGFnZWRyY2ANCg0KYGBganNvbg0Kew0KICAiKiI6ICJwcmV0dGllciAtLWlnbm9yZS11bmtub3duIC0td3JpdGUiDQp9DQpgYGANCg0KIyMjIDYuIOWIm+W7uiBgLnByZXR0aWVycmNg77yI5aaC5p6c57y65aSx77yJDQoNCuWPquacieayoeaciSBQcmV0dGllciBjb25maWcg5pe25omN5Yib5bu644CC5L2/55So6L+Z5LqbIGRlZmF1bHRz77yaDQoNCmBgYGpzb24NCnsNCiAgInVzZVRhYnMiOiBmYWxzZSwNCiAgInRhYldpZHRoIjogMiwNCiAgInByaW50V2lkdGgiOiA4MCwNCiAgInNpbmdsZVF1b3RlIjogZmFsc2UsDQogICJ0cmFpbGluZ0NvbW1hIjogImVzNSIsDQogICJzZW1pIjogdHJ1ZSwNCiAgImFycm93UGFyZW5zIjogImFsd2F5cyINCn0NCmBgYA0KDQojIyMgNy4g6aqM6K+BDQoNCi0gWyBdIGAuaHVza3kvcHJlLWNvbW1pdGAg5a2Y5Zyo5LiU5Y+v5omn6KGMDQotIFsgXSBgLmxpbnRzdGFnZWRyY2Ag5a2Y5ZyoDQotIFsgXSBwYWNrYWdlLmpzb24g5Lit55qEIGBwcmVwYXJlYCBzY3JpcHQg5pivIGAiaHVza3kiYA0KLSBbIF0gcHJldHRpZXIgY29uZmlnIOWtmOWcqA0KLSBbIF0g6L+Q6KGMIGBucHggbGludC1zdGFnZWRgIOmqjOivgeWPr+eUqA0KDQojIyMgOC4g5o+Q5LqkDQoNClN0YWdlIOaJgOaciSBjaGFuZ2VkL2NyZWF0ZWQgZmlsZXPvvIzlubbnlKggbWVzc2FnZSDmj5DkuqTvvJpgQWRkIHByZS1jb21taXQgaG9va3MgKGh1c2t5ICsgbGludC1zdGFnZWQgKyBwcmV0dGllcilgDQoNCui/meS8mue7j+i/h+aWsOeahCBwcmUtY29tbWl0IGhvb2tz77yM5piv5LiA5Liq5LiN6ZSZ55qEIHNtb2tlIHRlc3TjgIINCg0KIyMg5aSH5rOoDQoNCi0gSHVza3kgdjkrIOS4jemcgOimgSBob29rIGZpbGVzIOS4reeahCBzaGViYW5ncw0KLSBgcHJldHRpZXIgLS1pZ25vcmUtdW5rbm93bmAg5Lya6Lez6L+HIFByZXR0aWVyIOaXoOazlSBwYXJzZSDnmoQgZmlsZXPvvIhpbWFnZXMg562J77yJDQotIHByZS1jb21taXQg5YWI6L+Q6KGMIGxpbnQtc3RhZ2Vk77yI5b+r77yM5Y+q6ZKI5a+5IHN0YWdlZCBmaWxlc++8ie+8jOWGjei/kOihjOWujOaVtCB0eXBlY2hlY2sg5ZKMIHRlc3RzDQo=
+---
+name: setup-pre-commit
+description: 在当前仓库设置 Husky pre-commit hooks，集成 lint-staged (Prettier)、类型检查和测试。适用于用户想添加 pre-commit hooks、设置 Husky、配置 lint-staged，或在提交时运行格式化、类型检查和测试时。
+---
+
+# 设置 Pre-Commit Hooks
+
+## 这会配置什么
+
+- **Husky** pre-commit hook
+- **lint-staged** 对所有 staged files 运行 Prettier
+- **Prettier** config（如果缺失）
+- pre-commit hook 中的 **typecheck** 和 **test** scripts
+
+## 步骤
+
+### 1. 检测 package manager
+
+检查 `package-lock.json` (npm)、`pnpm-lock.yaml` (pnpm)、`yarn.lock` (yarn)、`bun.lockb` (bun)。使用存在的那个。不清楚时默认 npm。
+
+### 2. 安装依赖
+
+作为 devDependencies 安装：
+
+```
+husky lint-staged prettier
+```
+
+### 3. 初始化 Husky
+
+```bash
+npx husky init
+```
+
+这会创建 `.husky/` dir，并向 package.json 添加 `prepare: "husky"`。
+
+### 4. 创建 `.husky/pre-commit`
+
+写入这个文件（Husky v9+ 不需要 shebang）：
+
+```
+npx lint-staged
+npm run typecheck
+npm run test
+```
+
+**Adapt**：把 `npm` 替换为检测到的 package manager。如果 repo 的 package.json 没有 `typecheck` 或 `test` script，就省略对应行并告知用户。
+
+### 5. 创建 `.lintstagedrc`
+
+```json
+{
+  "*": "prettier --ignore-unknown --write"
+}
+```
+
+### 6. 创建 `.prettierrc`（如果缺失）
+
+只有没有 Prettier config 时才创建。使用这些 defaults：
+
+```json
+{
+  "useTabs": false,
+  "tabWidth": 2,
+  "printWidth": 80,
+  "singleQuote": false,
+  "trailingComma": "es5",
+  "semi": true,
+  "arrowParens": "always"
+}
+```
+
+### 7. 验证
+
+- [ ] `.husky/pre-commit` 存在且可执行
+- [ ] `.lintstagedrc` 存在
+- [ ] package.json 中的 `prepare` script 是 `"husky"`
+- [ ] prettier config 存在
+- [ ] 运行 `npx lint-staged` 验证可用
+
+### 8. 提交
+
+Stage 所有 changed/created files，并用 message 提交：`Add pre-commit hooks (husky + lint-staged + prettier)`
+
+这会经过新的 pre-commit hooks，是一个不错的 smoke test。
+
+## 备注
+
+- Husky v9+ 不需要 hook files 中的 shebangs
+- `prettier --ignore-unknown` 会跳过 Prettier 无法 parse 的 files（images 等）
+- pre-commit 先运行 lint-staged（快，只针对 staged files），再运行完整 typecheck 和 tests

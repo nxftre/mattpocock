@@ -1,1 +1,95 @@
-LS0tDQpuYW1lOiBnaXQtZ3VhcmRyYWlscy1jbGF1ZGUtY29kZQ0KZGVzY3JpcHRpb246IOiuvue9riBDbGF1ZGUgQ29kZSBob29rc++8jOWcqOWNsemZqSBnaXQgY29tbWFuZHPvvIhwdXNo44CBcmVzZXQgLS1oYXJk44CBY2xlYW7jgIFicmFuY2ggLUQg562J77yJ5omn6KGM5YmN6Zi75q2i5a6D5Lus44CC6YCC55So5LqO55So5oi35oOz6Ziy5q2i56C05Z2P5oCnIGdpdCDmk43kvZzjgIHmt7vliqAgZ2l0IHNhZmV0eSBob29rc++8jOaIluWcqCBDbGF1ZGUgQ29kZSDkuK3pmLvmraIgZ2l0IHB1c2gvcmVzZXQg5pe244CCDQotLS0NCg0KIyDorr7nva4gR2l0IEd1YXJkcmFpbHMNCg0K6K6+572u5LiA5LiqIFByZVRvb2xVc2UgaG9va++8jOWcqCBDbGF1ZGUg5omn6KGM5Y2x6ZmpIGdpdCBjb21tYW5kcyDliY3mi6bmiKrlubbpmLvmraLlroPku6zjgIINCg0KIyMg5Lya6KKr6Zi75q2i55qE5ZG95LukDQoNCi0gYGdpdCBwdXNoYO+8iOWMheaLrCBgLS1mb3JjZWAg5Zyo5YaF55qE5omA5pyJIHZhcmlhbnRz77yJDQotIGBnaXQgcmVzZXQgLS1oYXJkYA0KLSBgZ2l0IGNsZWFuIC1mYCAvIGBnaXQgY2xlYW4gLWZkYA0KLSBgZ2l0IGJyYW5jaCAtRGANCi0gYGdpdCBjaGVja291dCAuYCAvIGBnaXQgcmVzdG9yZSAuYA0KDQrooqvpmLvmraLml7bvvIxDbGF1ZGUg5Lya55yL5Yiw5LiA5p2hIG1lc3NhZ2XvvIzor7TmmI7lroPml6DmnYPorr/pl67ov5nkupsgY29tbWFuZHPjgIINCg0KIyMg5q2l6aqkDQoNCiMjIyAxLiDor6Lpl67lronoo4XojIPlm7QNCg0K6K+i6Zeu55So5oi377ya5Y+q5Li6KirlvZPliY0gcHJvamVjdCoqIOWuieijhe+8iGAuY2xhdWRlL3NldHRpbmdzLmpzb25g77yJ77yM6L+Y5piv5Li6KirmiYDmnIkgcHJvamVjdHMqKiDlronoo4XvvIhgfi8uY2xhdWRlL3NldHRpbmdzLmpzb25g77yJ77yfDQoNCiMjIyAyLiDlpI3liLYgaG9vayDohJrmnKwNCg0KYnVuZGxlZCBzY3JpcHQg5L2N5LqO77yaW3NjcmlwdHMvYmxvY2stZGFuZ2Vyb3VzLWdpdC5zaF0oc2NyaXB0cy9ibG9jay1kYW5nZXJvdXMtZ2l0LnNoKQ0KDQrmoLnmja4gc2NvcGUg5aSN5Yi25Yiw55uu5qCH5L2N572u77yaDQoNCi0gKipQcm9qZWN0Kio6IGAuY2xhdWRlL2hvb2tzL2Jsb2NrLWRhbmdlcm91cy1naXQuc2hgDQotICoqR2xvYmFsKio6IGB+Ly5jbGF1ZGUvaG9va3MvYmxvY2stZGFuZ2Vyb3VzLWdpdC5zaGANCg0K55SoIGBjaG1vZCAreGAg6K6p5a6D5Y+v5omn6KGM44CCDQoNCiMjIyAzLiDmioogaG9vayDliqDlhaUgc2V0dGluZ3MNCg0K5re75Yqg5Yiw5a+55bqUIHNldHRpbmdzIGZpbGXvvJoNCg0KKipQcm9qZWN0KiogKGAuY2xhdWRlL3NldHRpbmdzLmpzb25gKToNCg0KYGBganNvbg0Kew0KICAiaG9va3MiOiB7DQogICAgIlByZVRvb2xVc2UiOiBbDQogICAgICB7DQogICAgICAgICJtYXRjaGVyIjogIkJhc2giLA0KICAgICAgICAiaG9va3MiOiBbDQogICAgICAgICAgew0KICAgICAgICAgICAgInR5cGUiOiAiY29tbWFuZCIsDQogICAgICAgICAgICAiY29tbWFuZCI6ICJcIiRDTEFVREVfUFJPSkVDVF9ESVJcIi8uY2xhdWRlL2hvb2tzL2Jsb2NrLWRhbmdlcm91cy1naXQuc2giDQogICAgICAgICAgfQ0KICAgICAgICBdDQogICAgICB9DQogICAgXQ0KICB9DQp9DQpgYGANCg0KKipHbG9iYWwqKiAoYH4vLmNsYXVkZS9zZXR0aW5ncy5qc29uYCk6DQoNCmBgYGpzb24NCnsNCiAgImhvb2tzIjogew0KICAgICJQcmVUb29sVXNlIjogWw0KICAgICAgew0KICAgICAgICAibWF0Y2hlciI6ICJCYXNoIiwNCiAgICAgICAgImhvb2tzIjogWw0KICAgICAgICAgIHsNCiAgICAgICAgICAgICJ0eXBlIjogImNvbW1hbmQiLA0KICAgICAgICAgICAgImNvbW1hbmQiOiAifi8uY2xhdWRlL2hvb2tzL2Jsb2NrLWRhbmdlcm91cy1naXQuc2giDQogICAgICAgICAgfQ0KICAgICAgICBdDQogICAgICB9DQogICAgXQ0KICB9DQp9DQpgYGANCg0K5aaC5p6cIHNldHRpbmdzIGZpbGUg5bey5a2Y5Zyo77yM5oqKIGhvb2sgbWVyZ2Ug5Yiw546w5pyJIGBob29rcy5QcmVUb29sVXNlYCBhcnJheSDkuK3vvIzkuI3opoHopobnm5blhbbku5Ygc2V0dGluZ3PjgIINCg0KIyMjIDQuIOivoumXruaYr+WQpuWumuWItg0KDQror6Lpl67nlKjmiLfmmK/lkKbopoHlnKggYmxvY2tlZCBsaXN0IOS4rea3u+WKoOaIluenu+mZpCBwYXR0ZXJuc+OAguebuOW6lOe8lui+keWkjeWItuWQjueahCBzY3JpcHTjgIINCg0KIyMjIDUuIOmqjOivgQ0KDQrov5DooYzlv6vpgJ/mtYvor5XvvJoNCg0KYGBgYmFzaA0KZWNobyAneyJ0b29sX2lucHV0Ijp7ImNvbW1hbmQiOiJnaXQgcHVzaCBvcmlnaW4gbWFpbiJ9fScgfCA8cGF0aC10by1zY3JpcHQ+DQpgYGANCg0K5bqU5LulIGNvZGUgMiDpgIDlh7rvvIzlubblkJEgc3RkZXJyIOaJk+WNsCBCTE9DS0VEIG1lc3NhZ2XjgIINCg==
+---
+name: git-guardrails-claude-code
+description: 设置 Claude Code hooks，在危险 git commands（push、reset --hard、clean、branch -D 等）执行前阻止它们。适用于用户想防止破坏性 git 操作、添加 git safety hooks，或在 Claude Code 中阻止 git push/reset 时。
+---
+
+# 设置 Git Guardrails
+
+设置一个 PreToolUse hook，在 Claude 执行危险 git commands 前拦截并阻止它们。
+
+## 会被阻止的命令
+
+- `git push`（包括 `--force` 在内的所有 variants）
+- `git reset --hard`
+- `git clean -f` / `git clean -fd`
+- `git branch -D`
+- `git checkout .` / `git restore .`
+
+被阻止时，Claude 会看到一条 message，说明它无权访问这些 commands。
+
+## 步骤
+
+### 1. 询问安装范围
+
+询问用户：只为**当前 project** 安装（`.claude/settings.json`），还是为**所有 projects** 安装（`~/.claude/settings.json`）？
+
+### 2. 复制 hook 脚本
+
+bundled script 位于：[scripts/block-dangerous-git.sh](scripts/block-dangerous-git.sh)
+
+根据 scope 复制到目标位置：
+
+- **Project**: `.claude/hooks/block-dangerous-git.sh`
+- **Global**: `~/.claude/hooks/block-dangerous-git.sh`
+
+用 `chmod +x` 让它可执行。
+
+### 3. 把 hook 加入 settings
+
+添加到对应 settings file：
+
+**Project** (`.claude/settings.json`):
+
+```json
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/block-dangerous-git.sh"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+**Global** (`~/.claude/settings.json`):
+
+```json
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/block-dangerous-git.sh"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+如果 settings file 已存在，把 hook merge 到现有 `hooks.PreToolUse` array 中，不要覆盖其他 settings。
+
+### 4. 询问是否定制
+
+询问用户是否要在 blocked list 中添加或移除 patterns。相应编辑复制后的 script。
+
+### 5. 验证
+
+运行快速测试：
+
+```bash
+echo '{"tool_input":{"command":"git push origin main"}}' | <path-to-script>
+```
+
+应以 code 2 退出，并向 stderr 打印 BLOCKED message。

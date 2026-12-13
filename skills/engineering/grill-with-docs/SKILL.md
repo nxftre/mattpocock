@@ -1,1 +1,7 @@
-LS0tDQpuYW1lOiBncmlsbC13aXRoLWRvY3MNCmRlc2NyaXB0aW9uOiDkuIDkuKrnlKjmnaXmiZPno6jorqHliJLmiJborr7orqHnmoTmjIHnu63ov73pl67lvI/orr/osIjvvIzlubblnKjov4fnqIvkuK3liJvlu7rmlofmoaPvvIhBRFJzIOWSjOivjeaxh+ihqO+8ieOAgg0KZGlzYWJsZS1tb2RlbC1pbnZvY2F0aW9uOiB0cnVlDQotLS0NCg0K6LCD55So5Lik5qyhIFNraWxsIOW3peWFt++8jOWIhuWIq+aMh+WumiBgZ3JpbGxpbmdgIOWSjCBgZG9tYWluLW1vZGVsaW5nYOOAgg0K
+---
+name: grill-with-docs
+description: 一个用来打磨计划或设计的持续追问式访谈，并在过程中创建文档（ADRs 和词汇表）。
+disable-model-invocation: true
+---
+
+调用两次 Skill 工具，分别指定 `grilling` 和 `domain-modeling`。

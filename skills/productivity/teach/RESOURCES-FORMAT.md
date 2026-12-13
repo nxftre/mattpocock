@@ -1,1 +1,32 @@
-IyBSRVNPVVJDRVMubWQg5qC85byPDQoNCmBSRVNPVVJDRVMubWRgIOaYr+i/meS4qiB0b3BpYyDnmoQgdHJ1c3RlZCBzb3VyY2VzIGN1cmF0ZWQgc2V044CCRXhwbGFpbmVycyDkuK3nmoQga25vd2xlZGdlIOW6lOadpeiHqui/memHjO+8jOiAjOS4jeaYryBwYXJhbWV0cmljIGd1ZXNzZXPjgIJXaXNkb20g5p2l6Ieq6L+Z6YeM5YiX5Ye655qEIGNvbW11bml0aWVz44CCDQoNCiMjIOe7k+aehA0KDQpgYGBtZA0KIyB7VG9waWN9IFJlc291cmNlcw0KDQojIyBLbm93bGVkZ2UNCg0KLSBbQm9vazogX1RoZSBTY2llbmNlIGFuZCBQcmFjdGljZSBvZiBTdHJlbmd0aCBUcmFpbmluZ18gYnkgWmF0c2lvcnNreSAmIEtyYWVtZXJdKGh0dHBzOi8vZXhhbXBsZS5jb20pDQogIEZvdW5kYXRpb25hbCB0ZXh0IG9uIHByb2dyYW1taW5nIGFuZCBhZGFwdGF0aW9uLiBVc2UgZm9yOiBhbnl0aGluZyB0byBkbyB3aXRoIHBlcmlvZGlzYXRpb24sIHJlY292ZXJ5LCBpbnRlbnNpdHkgem9uZXMuDQotIFtBcnRpY2xlOiAiSG93IE11Y2ggU2hvdWxkIEkgVHJhaW4/IiBieSBHcmVnIE51Y2tvbHMgKFN0cm9uZ2VyIEJ5IFNjaWVuY2UpXShodHRwczovL2V4YW1wbGUuY29tKQ0KICBFdmlkZW5jZS1iYXNlZCByZXZpZXcgb2Ygdm9sdW1lIGxhbmRtYXJrcy4gVXNlIGZvcjogd2Vla2x5IHNldCB0YXJnZXRzIHBlciBtdXNjbGUgZ3JvdXAuDQoNCiMjIFdpc2RvbSAoQ29tbXVuaXRpZXMpDQoNCi0gW3Ivd2VpZ2h0cm9vbV0oaHR0cHM6Ly9yZWRkaXQuY29tL3Ivd2VpZ2h0cm9vbSkNCiAgSGlnaC1zaWduYWwgc3VicmVkZGl0LCBtb2RlcmF0ZWQgYWdhaW5zdCBicm8tc2NpZW5jZS4gVXNlIGZvcjogcHJvZ3JhbW1lIGNyaXRpcXVlLCBwbGF0ZWF1IHRyb3VibGVzaG9vdGluZy4NCi0gTG9jYWw6IFR1ZXNkYXkgc3RyZW5ndGggY2xhc3MgYXQge2d5bSBuYW1lfQ0KICBVc2UgZm9yOiByZWFsLXRpbWUgY29hY2hpbmcgZmVlZGJhY2sgb24gbGlmdHMuDQpgYGANCg0KIyMg6KeE5YiZDQoNCi0gKipIaWdoLXRydXN0IG9ubHkuKiog5LyY5YWI5L2/55SoIHByaW1hcnkgc291cmNlc+OAgXJlY29nbml6ZWQgZXhwZXJ0c+OAgXBlZXItcmV2aWV3ZWQgd29ya++8jOS7peWPiiBtb2RlcmF0aW9uIOW8uueahCBjb21tdW5pdGllc+OAguWmguaenOS4gOS4qiByZXNvdXJjZSDmmK/miqvnnYDmlZnogrLlpJbooaPnmoQgbWFya2V0aW5n77yM5bCx5LiN6KaB5pS+6L+b5p2l44CCDQotICoqQW5ub3RhdGUgZXZlcnkgZW50cnkuKiog5Y+q5pyJ6KO4IGxpbmvvvIzkuInkuKrmnIjlkI7mr6vml6DnlKjlpITjgILliqDkuIDooYzor7TmmI7vvJrlroPopobnm5bku4DkuYjvvIzku6Xlj4rku4DkuYjml7blgJnkvb/nlKjlroPjgIINCi0gKipHcm91cCBieSBLbm93bGVkZ2UgLyBXaXNkb20uKiog5LiOIFtTS0lMTC5tZF0oLi9TS0lMTC5tZCkg5Lit55qEIHBoaWxvc29waHkg5L+d5oyB5LiA6Ie044CC5LiA5LiqIHJlc291cmNlIOWPquWHuueOsOWcqOWFtuS4reS4gOe7hOS5n+WPr+S7peOAgg0KLSAqKlN1cmZhY2UgZ2FwcyBleHBsaWNpdGx5LioqIOWmguaenCBtaXNzaW9uIOmcgOimgeeahOafkOS4qumihuWfn+ayoeacieWlvSByZXNvdXJjZe+8jOWGmeS4gOS4qiBgIyMgR2Fwc2Agc2VjdGlvbu+8jOWIl+WHuue8uuWkseWGheWuueOAgui/meS8muaOqOWKqCBmdXR1cmUgc2VhcmNo44CCDQotICoqUHJ1bmUgcnV0aGxlc3NseS4qKiDlpoLmnpzkuIDkuKogcmVzb3VyY2Ug5ZCO5p2l6KKr6K+B5piO5piv6ZSZ55qE44CB5rWF55qE5oiW5YGP56a7IG1pc3Npb27vvIzlupTnp7vpmaTlroPvvIzogIzkuI3mmK/ln4vlnKjliJfooajph4zjgILkupTkuKogc2hhcnAgc291cmNlcyDog5zov4fkuInljYHkuKogbWVkaW9jcmUgb25lc+OAgg0KLSAqKlJlY29yZCBjb21tdW5pdHkgcHJlZmVyZW5jZXMuKiog5aaC5p6c55So5oi35bey57uP6YCJ5oup5LiN5Yqg5YWlIGNvbW11bml0aWVz77yM5Zyo6L+Z6YeM6K6w5b2V77yM6YG/5YWNIGZ1dHVyZSBzZXNzaW9ucyDlj43lpI3lu7rorq7jgIINCg==
+# RESOURCES.md 格式
+
+`RESOURCES.md` 是这个 topic 的 trusted sources curated set。Explainers 中的 knowledge 应来自这里，而不是 parametric guesses。Wisdom 来自这里列出的 communities。
+
+## 结构
+
+```md
+# {Topic} Resources
+
+## Knowledge
+
+- [Book: _The Science and Practice of Strength Training_ by Zatsiorsky & Kraemer](https://example.com)
+  Foundational text on programming and adaptation. Use for: anything to do with periodisation, recovery, intensity zones.
+- [Article: "How Much Should I Train?" by Greg Nuckols (Stronger By Science)](https://example.com)
+  Evidence-based review of volume landmarks. Use for: weekly set targets per muscle group.
+
+## Wisdom (Communities)
+
+- [r/weightroom](https://reddit.com/r/weightroom)
+  High-signal subreddit, moderated against bro-science. Use for: programme critique, plateau troubleshooting.
+- Local: Tuesday strength class at {gym name}
+  Use for: real-time coaching feedback on lifts.
+```
+
+## 规则
+
+- **High-trust only.** 优先使用 primary sources、recognized experts、peer-reviewed work，以及 moderation 强的 communities。如果一个 resource 是披着教育外衣的 marketing，就不要放进来。
+- **Annotate every entry.** 只有裸 link，三个月后毫无用处。加一行说明：它覆盖什么，以及什么时候使用它。
+- **Group by Knowledge / Wisdom.** 与 [SKILL.md](./SKILL.md) 中的 philosophy 保持一致。一个 resource 只出现在其中一组也可以。
+- **Surface gaps explicitly.** 如果 mission 需要的某个领域没有好 resource，写一个 `## Gaps` section，列出缺失内容。这会推动 future search。
+- **Prune ruthlessly.** 如果一个 resource 后来被证明是错的、浅的或偏离 mission，应移除它，而不是埋在列表里。五个 sharp sources 胜过三十个 mediocre ones。
+- **Record community preferences.** 如果用户已经选择不加入 communities，在这里记录，避免 future sessions 反复建议。

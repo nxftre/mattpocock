@@ -1,1 +1,3 @@
-aW50ZXJmYWNlOg0KICBkaXNwbGF5X25hbWU6ICJNaWdyYXRlIHRvIFNob2Vob3JuIg0KICBzaG9ydF9kZXNjcmlwdGlvbjogIueUqCBzaG9laG9ybiDmm7/mjaLmtYvor5Xmlq3oqIAiDQo=
+interface:
+  display_name: "Migrate to Shoehorn"
+  short_description: "用 shoehorn 替换测试断言"

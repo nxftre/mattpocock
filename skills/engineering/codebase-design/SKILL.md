@@ -1,1 +1,115 @@
-LS0tDQpuYW1lOiBjb2RlYmFzZS1kZXNpZ24NCmRlc2NyaXB0aW9uOiDnlKjkuo7orr7orqHmt7HmqKHlnZfnmoTlhbHkuqvor43msYfjgILpgILnlKjkuo7nlKjmiLfmg7Porr7orqHmiJbmlLnov5vmqKHlnZfmjqXlj6PjgIHlr7vmib7mt7HljJbmnLrkvJrjgIHlhrPlrpogc2VhbSDmlL7lnKjlk6rph4zjgIHorqnku6PnoIHmm7TlrrnmmJPmtYvor5XmiJbmm7TpgILlkIggQUkg5a+86Iiq77yM5oiW5YW25LuW5oqA6IO96ZyA6KaB5rex5qih5Z2X6K+N5rGH5pe244CCDQotLS0NCg0KIyDku6PnoIHlupPorr7orqENCg0K6K6+6K6hICoqZGVlcCBtb2R1bGVzKirvvJrmiorlpKfph4/ooYzkuLrmlL7lnKjlsI8gaW50ZXJmYWNlIOS5i+WQju+8jOaKiiBpbnRlcmZhY2Ug5pS+5Zyo5riF5pmwIHNlYW0g5LiK77yM5bm26YCa6L+H6K+lIGludGVyZmFjZSDmtYvor5XjgILlh6HmmK/lnKjorr7orqHmiJbph43mnoTku6PnoIHml7bvvIzpg73kvb/nlKjov5nlpZfor63oqIDlkozljp/liJnjgILnm67moIfmmK/nu5kgY2FsbGVycyDluKbmnaUgbGV2ZXJhZ2XvvIznu5kgbWFpbnRhaW5lcnMg5bim5p2lIGxvY2FsaXR577yM5bm26K6p5q+P5Liq5Lq66YO95pu05a655piT5rWL6K+V44CCDQoNCiMjIOacr+ivreihqA0KDQrlh4bnoa7kvb/nlKjov5nkupvmnK/or63vvIzkuI3opoHmm7/mjaLmiJAgImNvbXBvbmVudCLjgIEic2VydmljZSLjgIEiQVBJIiDmiJYgImJvdW5kYXJ5IuOAguS4gOiHtOivreiogOWwseaYr+mHjeeCueOAgg0KDQoqKk1vZHVsZSoqIC0g5Lu75L2V5oul5pyJIGludGVyZmFjZSDlkowgaW1wbGVtZW50YXRpb24g55qE5Lic6KW/44CC5a6D5pWF5oSP5LiN6ZmQ5a6a5bC65bqm77yaZnVuY3Rpb27jgIFjbGFzc+OAgXBhY2thZ2XvvIzmiJbot6jlsYIgc2xpY2Ug6YO95Y+v5Lul44CCX0F2b2lkXzogdW5pdCwgY29tcG9uZW50LCBzZXJ2aWNlLg0KDQoqKkludGVyZmFjZSoqIC0gY2FsbGVyIOS4uuS6huato+ehruS9v+eUqCBtb2R1bGUg5b+F6aG755+l6YGT55qE5LiA5YiH77yadHlwZSBzaWduYXR1cmXvvIzku6Xlj4ogaW52YXJpYW50c+OAgW9yZGVyaW5nIGNvbnN0cmFpbnRz44CBZXJyb3IgbW9kZXPjgIFyZXF1aXJlZCBjb25maWd1cmF0aW9uIOWSjCBwZXJmb3JtYW5jZSBjaGFyYWN0ZXJpc3RpY3PjgIJfQXZvaWRfOiBBUEksIHNpZ25hdHVyZe+8iOWkqueqhO+8jOWPquaMhyB0eXBlLWxldmVsIHN1cmZhY2XvvInjgIINCg0KKipJbXBsZW1lbnRhdGlvbioqIC0gbW9kdWxlIOWGhemDqOeahOS7o+eggeS9k+OAguWug+S4jeWQjOS6jiAqKkFkYXB0ZXIqKu+8muS4gOS4quS4nOilv+WPr+S7peaYr+WwjyBhZGFwdGVyIOS9huacieWkpyBpbXBsZW1lbnRhdGlvbu+8iFBvc3RncmVzIHJlcG/vvInvvIzkuZ/lj6/ku6XmmK/lpKcgYWRhcHRlciDkvYYgaW1wbGVtZW50YXRpb24g5b6I5bCP77yIaW4tbWVtb3J5IGZha2XvvInjgILorqjorrogc2VhbSDml7bor7QgYWRhcHRlcu+8m+WFtuS7luaXtuWAmeivtCBpbXBsZW1lbnRhdGlvbuOAgg0KDQoqKkRlcHRoKiogLSBpbnRlcmZhY2Ug5LiK55qEIGxldmVyYWdl77yaY2FsbGVy77yI5oiWIHRlc3TvvInmr4/lrabkuaDkuIDljZXkvY0gaW50ZXJmYWNl77yM5bCx6IO96Kem6L6+5aSa5bCR6KGM5Li644CC5aSn6YeP6KGM5Li66JeP5Zyo5bCPIGludGVyZmFjZSDlkI7pnaLml7bvvIxtb2R1bGUg5pivICoqZGVlcCoq77ybaW50ZXJmYWNlIOWHoOS5juWSjCBpbXBsZW1lbnRhdGlvbiDkuIDmoLflpI3mnYLml7bvvIxtb2R1bGUg5pivICoqc2hhbGxvdyoq44CCDQoNCioqU2VhbSoq77yITWljaGFlbCBGZWF0aGVyc++8iS0g5L2g5Y+v5Lul5Zyo5LiN57yW6L6R5b2T5YmN5L2N572u55qE5oOF5Ya15LiL5pS55Y+Y6KGM5Li655qE5Zyw5pa577yb5Lmf5bCx5pivIG1vZHVsZSDnmoQgaW50ZXJmYWNlIOaJgOWcqOeahCAqbG9jYXRpb24q44CCc2VhbSDmlL7lnKjlk6rph4zmmK/ni6znq4vorr7orqHlhrPnrZbvvIzkuI3lkIzkuo4gc2VhbSDlkI7pnaLmlL7ku4DkuYjjgIJfQXZvaWRfOiBib3VuZGFyee+8iOWug+WSjCBEREQgYm91bmRlZCBjb250ZXh0IOi/h+i9ve+8ieOAgg0KDQoqKkFkYXB0ZXIqKiAtIOWcqCBzZWFtIOS4iua7oei2s+afkOS4qiBpbnRlcmZhY2Ug55qE5YW35L2T5Lic6KW/44CC5o+P6L+w55qE5pivICpyb2xlKu+8iOWhq+WTquS4quanveS9je+8ie+8jOS4jeaYryBzdWJzdGFuY2XvvIjlhoXpg6jmmK/ku4DkuYjvvInjgIINCg0KKipMZXZlcmFnZSoqIC0gY2FsbGVycyDku44gZGVwdGgg6I635b6X55qE5pS255uK77ya5q+P5a2m5Lmg5LiA5Y2V5L2NIGludGVyZmFjZe+8jOWwseW+l+WIsOabtOWkmuiDveWKm+OAguS4gOS4qiBpbXBsZW1lbnRhdGlvbiDkvJrlnKggTiDkuKogY2FsbCBzaXRlcyDlkowgTSDkuKogdGVzdHMg5Lit5Zue5pys44CCDQoNCioqTG9jYWxpdHkqKiAtIG1haW50YWluZXJzIOS7jiBkZXB0aCDojrflvpfnmoTmlLbnm4rvvJpjaGFuZ2XjgIFidWdz44CBa25vd2xlZGdlIOWSjCB2ZXJpZmljYXRpb24g6ZuG5Lit5Zyo5LiA5Liq5Zyw5pa577yM6ICM5LiN5piv5pWj5YiwIGNhbGxlcnMg6YeM44CC5L+u5LiA5qyh77yM5Yiw5aSE6YO95L+u5aW944CCDQoNCiMjIERlZXAg5LiOIHNoYWxsb3cNCg0KKipEZWVwIG1vZHVsZSoqID0gc21hbGwgaW50ZXJmYWNlICsgbG90cyBvZiBpbXBsZW1lbnRhdGlvbjoNCg0KYGBgdGV4dA0KKy0tLS0tLS0tLS0tLS0tLS0tLSsNCnwgU21hbGwgSW50ZXJmYWNlICB8IC0+IGZldyBtZXRob2RzLCBzaW1wbGUgcGFyYW1zDQorLS0tLS0tLS0tLS0tLS0tLS0tKw0KfCAgICAgICAgICAgICAgICAgIHwNCnwgRGVlcCAgICAgICAgICAgICB8IC0+IGNvbXBsZXggbG9naWMgaGlkZGVuDQp8IEltcGxlbWVudGF0aW9uICAgfA0KfCAgICAgICAgICAgICAgICAgIHwNCistLS0tLS0tLS0tLS0tLS0tLS0rDQpgYGANCg0KKipTaGFsbG93IG1vZHVsZSoqID0gbGFyZ2UgaW50ZXJmYWNlICsgbGl0dGxlIGltcGxlbWVudGF0aW9u77yI6YG/5YWN77yJ77yaDQoNCmBgYHRleHQNCistLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKw0KfCBMYXJnZSBJbnRlcmZhY2UgICAgICAgICAgICAgICB8IC0+IG1hbnkgbWV0aG9kcywgY29tcGxleCBwYXJhbXMNCistLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKw0KfCBUaGluIEltcGxlbWVudGF0aW9uICAgICAgICAgICB8IC0+IG1vc3RseSBwYXNzLXRocm91Z2gNCistLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tKw0KYGBgDQoNCuiuvuiuoSBpbnRlcmZhY2Ug5pe26Zeu77yaDQoNCi0g5oiR6IO95YeP5bCRIG1ldGhvZHMg5pWw6YeP5ZCX77yfDQotIOaIkeiDveeugOWMliBwYXJhbWV0ZXJzIOWQl++8nw0KLSDmiJHog73miormm7TlpJrlpI3mnYLluqbol4/liLDlhoXpg6jlkJfvvJ8NCg0KIyMg5Y6f5YiZDQoNCi0gKipEZXB0aCDmmK8gaW50ZXJmYWNlIOeahOWxnuaAp++8jOS4jeaYryBpbXBsZW1lbnRhdGlvbiDnmoTlsZ7mgKfjgIIqKiBEZWVwIG1vZHVsZSDlhoXpg6jlj6/ku6XnlLHlsI/nmoTjgIFtb2NrYWJsZeOAgXN3YXBwYWJsZSBwYXJ0cyDnu4TmiJDvvIzlj6rmmK/lroPku6zkuI3lsZ7kuo4gaW50ZXJmYWNl44CC5LiA5LiqIG1vZHVsZSDlj6/ku6XlkIzml7bmi6XmnIkgKippbnRlcm5hbCBzZWFtcyoq77yIaW1wbGVtZW50YXRpb24g56eB5pyJ77yM5L6b6Ieq6LqrIHRlc3RzIOS9v+eUqO+8ieWSjOS9jeS6jiBpbnRlcmZhY2Ug55qEICoqZXh0ZXJuYWwgc2VhbSoq44CCDQotICoqRGVsZXRpb24gdGVzdOOAgioqIOaDs+ixoeWIoOmZpOi/meS4qiBtb2R1bGXjgILlpoLmnpzlpI3mnYLluqbmtojlpLHkuobvvIzlroPlj6rmmK8gcGFzcy10aHJvdWdo44CC5aaC5p6c5aSN5p2C5bqm6YeN5paw5pWj6JC95YiwIE4g5LiqIGNhbGxlcnMg6YeM77yM5a6D5bCx5Zyo5Y+R5oyl5Lu35YC844CCDQotICoqSW50ZXJmYWNlIGlzIHRoZSB0ZXN0IHN1cmZhY2XjgIIqKiBDYWxsZXJzIOWSjCB0ZXN0cyDnqb/ov4flkIzkuIDkuKogc2VhbeOAguiLpeS9oOaDs+a1i+ivlSBpbnRlcmZhY2Ug5LmL5ZCO55qE5YaF6YOo57uG6IqC77yM6L+Z5LiqIG1vZHVsZSDlvaLnirblj6/og73kuI3lr7njgIINCi0gKipPbmUgYWRhcHRlciBtZWFucyBhIGh5cG90aGV0aWNhbCBzZWFtLiBUd28gYWRhcHRlcnMgbWVhbnMgYSByZWFsIG9uZS4qKiDpmaTpnZ7noa7lrp7mnInkuJzopb/kvJrot6ggc2VhbSDlj5jljJbvvIzlkKbliJnkuI3opoHlvJXlhaUgc2VhbeOAgg0KDQojIyDkuLrlj6/mtYvor5XmgKfogIzorr7orqENCg0K5aW955qEIGludGVyZmFjZXMg6K6p5rWL6K+V6Ieq54S25Y+R55Sf77yaDQoNCjEuICoqQWNjZXB0IGRlcGVuZGVuY2llcywgZG9uJ3QgY3JlYXRlIHRoZW0uKioNCg0KICAgYGBgdHlwZXNjcmlwdA0KICAgLy8gVGVzdGFibGUNCiAgIGZ1bmN0aW9uIHByb2Nlc3NPcmRlcihvcmRlciwgcGF5bWVudEdhdGV3YXkpIHt9DQoNCiAgIC8vIEhhcmQgdG8gdGVzdA0KICAgZnVuY3Rpb24gcHJvY2Vzc09yZGVyKG9yZGVyKSB7DQogICAgIGNvbnN0IGdhdGV3YXkgPSBuZXcgU3RyaXBlR2F0ZXdheSgpOw0KICAgfQ0KICAgYGBgDQoNCjIuICoqUmV0dXJuIHJlc3VsdHMsIGRvbid0IHByb2R1Y2Ugc2lkZSBlZmZlY3RzLioqDQoNCiAgIGBgYHR5cGVzY3JpcHQNCiAgIC8vIFRlc3RhYmxlDQogICBmdW5jdGlvbiBjYWxjdWxhdGVEaXNjb3VudChjYXJ0KTogRGlzY291bnQge30NCg0KICAgLy8gSGFyZCB0byB0ZXN0DQogICBmdW5jdGlvbiBhcHBseURpc2NvdW50KGNhcnQpOiB2b2lkIHsNCiAgICAgY2FydC50b3RhbCAtPSBkaXNjb3VudDsNCiAgIH0NCiAgIGBgYA0KDQozLiAqKlNtYWxsIHN1cmZhY2UgYXJlYS4qKiDmm7TlsJEgbWV0aG9kcyA9IOmcgOimgeabtOWwkSB0ZXN0c+OAguabtOWwkSBwYXJhbXMgPSDmm7TnroDljZXnmoQgdGVzdCBzZXR1cOOAgg0KDQojIyDlhbPns7sNCg0KLSDkuIDkuKogKipNb2R1bGUqKiDmgbDlpb3mnInkuIDkuKogKipJbnRlcmZhY2UqKu+8iOWug+WRiOeOsOe7mSBjYWxsZXJzIOWSjCB0ZXN0cyDnmoQgc3VyZmFjZe+8ieOAgg0KLSAqKkRlcHRoKiog5pivICoqTW9kdWxlKiog55qE5bGe5oCn77yM5bm25Lul5YW2ICoqSW50ZXJmYWNlKiog6KGh6YeP44CCDQotICoqU2VhbSoqIOaYryAqKk1vZHVsZSoqIOeahCAqKkludGVyZmFjZSoqIOaJgOWcqOeahOS9jee9ruOAgg0KLSAqKkFkYXB0ZXIqKiDkvY3kuo4gKipTZWFtKiog5LiK77yM5bm25ruh6LazICoqSW50ZXJmYWNlKirjgIINCi0gKipEZXB0aCoqIOS4uiBjYWxsZXJzIOS6p+eUnyAqKkxldmVyYWdlKirvvIzkuLogbWFpbnRhaW5lcnMg5Lqn55SfICoqTG9jYWxpdHkqKuOAgg0KDQojIyDkuI3ph4fnlKjnmoTooajov7ANCg0KLSAqKuaKiiBkZXB0aCDlvZPkvZwgaW1wbGVtZW50YXRpb24tbGluZXMg5LiOIGludGVyZmFjZS1saW5lcyDnmoTmr5TkvosqKu+8iE91c3RlcmhvdXTvvInvvJrov5nkvJrlpZblirEgcGFkZGluZyBpbXBsZW1lbnRhdGlvbuOAgui/memHjOS9v+eUqCBkZXB0aC1hcy1sZXZlcmFnZeOAgg0KLSAqKuaKiiAiSW50ZXJmYWNlIiDnkIbop6PkuLogVHlwZVNjcmlwdCBgaW50ZXJmYWNlYCBrZXl3b3JkIOaIliBjbGFzcyBwdWJsaWMgbWV0aG9kcyoq77ya5aSq56qE77yb6L+Z6YeM55qEIGludGVyZmFjZSDljIXmi6wgY2FsbGVyIOW/hemhu+efpemBk+eahOaJgOacieS6i+WunuOAgg0KLSAqKiJCb3VuZGFyeSIqKu+8muS4jiBEREQgYm91bmRlZCBjb250ZXh0IOi/h+i9veOAguivtCAqKnNlYW0qKiDmiJYgKippbnRlcmZhY2UqKuOAgg0KDQojIyDov5vkuIDmraXmt7HljJYNCg0KLSAqKkRlZXBlbmluZyBhIGNsdXN0ZXIgZ2l2ZW4gaXRzIGRlcGVuZGVuY2llcyoqIC0g6KeBIFtERUVQRU5JTkcubWRdKERFRVBFTklORy5tZCnvvJpEZXBlbmRlbmN5IOWIhuexu+OAgVNlYW0g57qq5b6L5ZKM44CM5pu/5o2i77yM6ICM5LiN5piv5Y+g5Yqg44CN55qE5rWL6K+V562W55Wl44CCDQotICoqRXhwbG9yaW5nIGFsdGVybmF0aXZlIGludGVyZmFjZXMqKiAtIOingSBbREVTSUdOLUlULVRXSUNFLm1kXShERVNJR04tSVQtVFdJQ0UubWQp77ya5ZCv5Yqo5bm26KGMIHN1Yi1hZ2VudHPvvIznlKjlh6Dnp43miKrnhLbkuI3lkIznmoTmlrnlvI/orr7orqEgaW50ZXJmYWNl77yM5YaN5oyJIGRlcHRo44CBbG9jYWxpdHkg5ZKMIHNlYW0gcGxhY2VtZW50IOavlOi+g+OAgg0K
+---
+name: codebase-design
+description: 用于设计深模块的共享词汇。适用于用户想设计或改进模块接口、寻找深化机会、决定 seam 放在哪里、让代码更容易测试或更适合 AI 导航，或其他技能需要深模块词汇时。
+---
+
+# 代码库设计
+
+设计 **deep modules**：把大量行为放在小 interface 之后，把 interface 放在清晰 seam 上，并通过该 interface 测试。凡是在设计或重构代码时，都使用这套语言和原则。目标是给 callers 带来 leverage，给 maintainers 带来 locality，并让每个人都更容易测试。
+
+## 术语表
+
+准确使用这些术语，不要替换成 "component"、"service"、"API" 或 "boundary"。一致语言就是重点。
+
+**Module** - 任何拥有 interface 和 implementation 的东西。它故意不限定尺度：function、class、package，或跨层 slice 都可以。_Avoid_: unit, component, service.
+
+**Interface** - caller 为了正确使用 module 必须知道的一切：type signature，以及 invariants、ordering constraints、error modes、required configuration 和 performance characteristics。_Avoid_: API, signature（太窄，只指 type-level surface）。
+
+**Implementation** - module 内部的代码体。它不同于 **Adapter**：一个东西可以是小 adapter 但有大 implementation（Postgres repo），也可以是大 adapter 但 implementation 很小（in-memory fake）。讨论 seam 时说 adapter；其他时候说 implementation。
+
+**Depth** - interface 上的 leverage：caller（或 test）每学习一单位 interface，就能触达多少行为。大量行为藏在小 interface 后面时，module 是 **deep**；interface 几乎和 implementation 一样复杂时，module 是 **shallow**。
+
+**Seam**（Michael Feathers）- 你可以在不编辑当前位置的情况下改变行为的地方；也就是 module 的 interface 所在的 *location*。seam 放在哪里是独立设计决策，不同于 seam 后面放什么。_Avoid_: boundary（它和 DDD bounded context 过载）。
+
+**Adapter** - 在 seam 上满足某个 interface 的具体东西。描述的是 *role*（填哪个槽位），不是 substance（内部是什么）。
+
+**Leverage** - callers 从 depth 获得的收益：每学习一单位 interface，就得到更多能力。一个 implementation 会在 N 个 call sites 和 M 个 tests 中回本。
+
+**Locality** - maintainers 从 depth 获得的收益：change、bugs、knowledge 和 verification 集中在一个地方，而不是散到 callers 里。修一次，到处都修好。
+
+## Deep 与 shallow
+
+**Deep module** = small interface + lots of implementation:
+
+```text
++------------------+
+| Small Interface  | -> few methods, simple params
++------------------+
+|                  |
+| Deep             | -> complex logic hidden
+| Implementation   |
+|                  |
++------------------+
+```
+
+**Shallow module** = large interface + little implementation（避免）：
+
+```text
++-------------------------------+
+| Large Interface               | -> many methods, complex params
++-------------------------------+
+| Thin Implementation           | -> mostly pass-through
++-------------------------------+
+```
+
+设计 interface 时问：
+
+- 我能减少 methods 数量吗？
+- 我能简化 parameters 吗？
+- 我能把更多复杂度藏到内部吗？
+
+## 原则
+
+- **Depth 是 interface 的属性，不是 implementation 的属性。** Deep module 内部可以由小的、mockable、swappable parts 组成，只是它们不属于 interface。一个 module 可以同时拥有 **internal seams**（implementation 私有，供自身 tests 使用）和位于 interface 的 **external seam**。
+- **Deletion test。** 想象删除这个 module。如果复杂度消失了，它只是 pass-through。如果复杂度重新散落到 N 个 callers 里，它就在发挥价值。
+- **Interface is the test surface。** Callers 和 tests 穿过同一个 seam。若你想测试 interface 之后的内部细节，这个 module 形状可能不对。
+- **One adapter means a hypothetical seam. Two adapters means a real one.** 除非确实有东西会跨 seam 变化，否则不要引入 seam。
+
+## 为可测试性而设计
+
+好的 interfaces 让测试自然发生：
+
+1. **Accept dependencies, don't create them.**
+
+   ```typescript
+   // Testable
+   function processOrder(order, paymentGateway) {}
+
+   // Hard to test
+   function processOrder(order) {
+     const gateway = new StripeGateway();
+   }
+   ```
+
+2. **Return results, don't produce side effects.**
+
+   ```typescript
+   // Testable
+   function calculateDiscount(cart): Discount {}
+
+   // Hard to test
+   function applyDiscount(cart): void {
+     cart.total -= discount;
+   }
+   ```
+
+3. **Small surface area.** 更少 methods = 需要更少 tests。更少 params = 更简单的 test setup。
+
+## 关系
+
+- 一个 **Module** 恰好有一个 **Interface**（它呈现给 callers 和 tests 的 surface）。
+- **Depth** 是 **Module** 的属性，并以其 **Interface** 衡量。
+- **Seam** 是 **Module** 的 **Interface** 所在的位置。
+- **Adapter** 位于 **Seam** 上，并满足 **Interface**。
+- **Depth** 为 callers 产生 **Leverage**，为 maintainers 产生 **Locality**。
+
+## 不采用的表述
+
+- **把 depth 当作 implementation-lines 与 interface-lines 的比例**（Ousterhout）：这会奖励 padding implementation。这里使用 depth-as-leverage。
+- **把 "Interface" 理解为 TypeScript `interface` keyword 或 class public methods**：太窄；这里的 interface 包括 caller 必须知道的所有事实。
+- **"Boundary"**：与 DDD bounded context 过载。说 **seam** 或 **interface**。
+
+## 进一步深化
+
+- **Deepening a cluster given its dependencies** - 见 [DEEPENING.md](DEEPENING.md)：Dependency 分类、Seam 纪律和「替换，而不是叠加」的测试策略。
+- **Exploring alternative interfaces** - 见 [DESIGN-IT-TWICE.md](DESIGN-IT-TWICE.md)：启动并行 sub-agents，用几种截然不同的方式设计 interface，再按 depth、locality 和 seam placement 比较。

@@ -1,1 +1,5 @@
-aW50ZXJmYWNlOg0KICBkaXNwbGF5X25hbWU6ICLlrp7njrAgU3BlYyINCiAgc2hvcnRfZGVzY3JpcHRpb246ICLlnKjku6PnoIHkuK3lrp7njrAgL3RvLXNwZWMg5ZKMIC90by10aWNrZXRzIOeahOS6p+WHuuOAgiINCnBvbGljeToNCiAgYWxsb3dfaW1wbGljaXRfaW52b2NhdGlvbjogZmFsc2UNCg==
+interface:
+  display_name: "实现 Spec"
+  short_description: "在代码中实现 /to-spec 和 /to-tickets 的产出。"
+policy:
+  allow_implicit_invocation: false

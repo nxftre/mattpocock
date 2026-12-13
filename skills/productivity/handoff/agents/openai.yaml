@@ -1,1 +1,5 @@
-aW50ZXJmYWNlOg0KICBkaXNwbGF5X25hbWU6ICJIYW5kb2ZmIg0KICBzaG9ydF9kZXNjcmlwdGlvbjogIuaKiuWvueivneWOi+e8qeaIkOS6pOaOpeaWh+ahoyINCnBvbGljeToNCiAgYWxsb3dfaW1wbGljaXRfaW52b2NhdGlvbjogZmFsc2UNCg==
+interface:
+  display_name: "Handoff"
+  short_description: "把对话压缩成交接文档"
+policy:
+  allow_implicit_invocation: false
